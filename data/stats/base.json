@@ -1,4 +1,4 @@
-{"maj": "2026-11-28T15:45:54Z", "origine": "mes relevés Nostradamus", "matchs": 133, "explication": "un cas = une issue d'un match ; départ = cote H-12, arrivée = cote H-45 (Pinnacle)", "dimensions": {"comp": ["BL", "ECL", "EL", "L1", "LDC", "LIGA", "NL", "PL", "SA"], "saison": ["2026-27"], "issue": ["1", "N", "2"], "feu": ["vert", "orange", "rouge", "violet"], "sens": ["baisse", "hausse", "stable"], "tranche": ["moins de 1,50", "de 1,50 à 2,50", "plus de 2,50"], "pari": ["aucun", "1", "N", "2", "1N", "N2", "12"]}, "colonnes": ["comp", "saison", "issue", "feu", "sens", "tranche", "pari", "cas", "sorties", "p_depart", "p_arrivee"],
+{"maj": "2026-11-28T15:55:56Z", "origine": "mes relevés Nostradamus", "matchs": 134, "explication": "un cas = une issue d'un match ; départ = cote H-12, arrivée = cote H-45 (Pinnacle)", "dimensions": {"comp": ["BL", "ECL", "EL", "L1", "LDC", "LIGA", "NL", "PL", "SA"], "saison": ["2026-27"], "issue": ["1", "N", "2"], "feu": ["vert", "orange", "rouge", "violet"], "sens": ["baisse", "hausse", "stable"], "tranche": ["moins de 1,50", "de 1,50 à 2,50", "plus de 2,50"], "pari": ["aucun", "1", "N", "2", "1N", "N2", "12"]}, "colonnes": ["comp", "saison", "issue", "feu", "sens", "tranche", "pari", "cas", "sorties", "p_depart", "p_arrivee"],
 "lignes": [
 [0,0,0,0,1,1,0,1,1,0.391,0.389],
 [0,0,0,0,1,2,4,1,0,0.264,0.263],
@@ -273,6 +273,7 @@
 [8,0,0,0,1,2,0,1,0,0.174,0.172],
 [8,0,0,1,0,2,4,1,0,0.3,0.314],
 [8,0,0,1,1,2,5,1,1,0.26,0.247],
+[8,0,0,2,0,1,1,1,1,0.643,0.684],
 [8,0,0,2,0,1,4,1,1,0.6,0.612],
 [8,0,0,2,1,0,5,1,1,0.705,0.679],
 [8,0,0,2,1,1,5,1,1,0.635,0.62],
@@ -285,6 +286,7 @@
 [8,0,1,0,1,2,5,1,0,0.253,0.249],
 [8,0,1,1,0,2,2,1,0,0.293,0.311],
 [8,0,1,1,0,2,4,1,1,0.248,0.261],
+[8,0,1,1,1,2,1,1,0,0.187,0.18],
 [8,0,1,1,1,2,6,1,0,0.146,0.139],
 [8,0,1,2,0,2,5,1,0,0.178,0.2],
 [8,0,2,0,0,0,6,1,1,0.769,0.78],
@@ -294,5 +296,6 @@
 [8,0,2,1,1,1,4,1,0,0.396,0.378],
 [8,0,2,2,0,2,5,1,0,0.151,0.158],
 [8,0,2,2,1,2,2,1,1,0.352,0.34],
-[8,0,2,2,1,2,4,2,0,0.38,0.352]
+[8,0,2,2,1,2,4,2,0,0.38,0.352],
+[8,0,2,3,1,2,1,1,0,0.169,0.136]
 ]}
