@@ -1598,7 +1598,20 @@
     },
     "H45": {
      "prevu": "2026-11-28T19:00:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-11-28T19:00:54Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 3.45,
+      "N": 3.55,
+      "2": 2.2
+     },
+     "winamax": {
+      "1": 3.05,
+      "N": 3.35,
+      "2": 2.05
+     },
+     "maj_pinnacle": "2026-11-28T19:00:52Z"
     }
    },
    "compos": null,
@@ -1609,43 +1622,41 @@
      "1": {
       "feu": "orange",
       "fleche": "hausse",
-      "pct": 3.0,
-      "ampleur": 2.1,
+      "pct": 3.9,
+      "ampleur": 2.7,
       "raisons": []
      },
      "N": {
-      "feu": "orange",
+      "feu": "vert",
       "fleche": "hausse",
       "pct": 1.4,
       "ampleur": 1.0,
-      "raisons": [
-       "Pinnacle et Winamax en sens opposé"
-      ]
+      "raisons": []
      },
      "2": {
       "feu": "vert",
       "fleche": "baisse",
-      "pct": -1.8,
-      "ampleur": 1.6,
+      "pct": -2.7,
+      "ampleur": 2.4,
       "raisons": []
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
-    "pari": null,
-    "phrase": "Le marché annonce : pas de mouvement net",
+    "pari": "N2",
+    "phrase": "Le marché annonce : Le Havre ne gagne pas (N2)",
     "incoherent": false,
     "deplacement": {
-     "1": -0.72,
-     "N": -0.26,
-     "2": 0.98
+     "1": -1.01,
+     "N": -0.3,
+     "2": 1.31
     },
     "marge": [
      2.94,
-     2.45
+     2.61
     ]
    },
    "score": null
@@ -1694,7 +1705,20 @@
     },
     "H45": {
      "prevu": "2026-11-28T19:00:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-11-28T19:00:54Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 3.68,
+      "N": 3.49,
+      "2": 2.14
+     },
+     "winamax": {
+      "1": 3.3,
+      "N": 3.35,
+      "2": 1.96
+     },
+     "maj_pinnacle": "2026-11-28T19:00:53Z"
     }
    },
    "compos": null,
@@ -1703,43 +1727,48 @@
    "feux": {
     "issues": {
      "1": {
-      "feu": "orange",
-      "fleche": "hausse",
-      "pct": 5.5,
-      "ampleur": 3.6,
-      "raisons": []
+      "feu": "rouge",
+      "fleche": "baisse",
+      "pct": -3.9,
+      "ampleur": 2.7,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      },
      "N": {
-      "feu": "orange",
+      "feu": "vert",
       "fleche": "hausse",
-      "pct": 4.4,
-      "ampleur": 3.0,
+      "pct": 2.6,
+      "ampleur": 1.8,
       "raisons": []
      },
      "2": {
-      "feu": "orange",
-      "fleche": "baisse",
-      "pct": -4.3,
-      "ampleur": 4.2,
-      "raisons": []
+      "feu": "rouge",
+      "fleche": "hausse",
+      "pct": 1.9,
+      "ampleur": 1.8,
+      "raisons": [
+       "Pinnacle et Winamax en sens opposé",
+       "plus de 4 % entre H-3 et H-45"
+      ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
-    "pari": "2",
-    "phrase": "Le marché annonce : Lille gagne (2)",
+    "pari": "1",
+    "phrase": "Le marché annonce : Le Mans FC gagne (1)",
     "incoherent": false,
     "deplacement": {
-     "1": -1.21,
-     "N": -1.08,
-     "2": 2.29
+     "1": 1.18,
+     "N": -0.58,
+     "2": -0.6
     },
     "marge": [
      3.14,
-     2.67
+     2.56
     ]
    },
    "score": null
@@ -1788,7 +1817,20 @@
     },
     "H45": {
      "prevu": "2026-11-28T19:00:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-11-28T19:00:54Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 1.78,
+      "N": 3.93,
+      "2": 4.69
+     },
+     "winamax": {
+      "1": 1.64,
+      "N": 3.7,
+      "2": 4.2
+     },
+     "maj_pinnacle": "2026-11-28T19:00:52Z"
     }
    },
    "compos": null,
@@ -1798,42 +1840,42 @@
     "issues": {
      "1": {
       "feu": "vert",
-      "fleche": "baisse",
-      "pct": -0.6,
-      "ampleur": 0.6,
+      "fleche": "stable",
+      "pct": 0.0,
+      "ampleur": 0.0,
       "raisons": []
      },
      "N": {
       "feu": "orange",
       "fleche": "hausse",
-      "pct": 3.7,
-      "ampleur": 2.5,
+      "pct": 4.8,
+      "ampleur": 3.2,
       "raisons": []
      },
      "2": {
-      "feu": "vert",
+      "feu": "orange",
       "fleche": "baisse",
-      "pct": -2.0,
-      "ampleur": 1.3,
+      "pct": -4.9,
+      "ampleur": 3.2,
       "raisons": []
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
-    "pari": null,
-    "phrase": "Le marché annonce : pas de mouvement net",
+    "pari": "12",
+    "phrase": "Le marché annonce : pas de match nul (12)",
     "incoherent": false,
     "deplacement": {
-     "1": 0.43,
-     "N": -0.88,
-     "2": 0.45
+     "1": 0.1,
+     "N": -1.14,
+     "2": 1.04
     },
     "marge": [
      3.13,
-     2.91
+     2.95
     ]
    },
    "score": null
@@ -1882,7 +1924,20 @@
     },
     "H45": {
      "prevu": "2026-11-28T19:00:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-11-28T19:00:54Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 1.2,
+      "N": 7.78,
+      "2": 14.43
+     },
+     "winamax": {
+      "1": 1.14,
+      "N": 7.5,
+      "2": 11.5
+     },
+     "maj_pinnacle": "2026-11-28T19:00:52Z"
     }
    },
    "compos": null,
@@ -1898,22 +1953,24 @@
       "raisons": []
      },
      "N": {
-      "feu": "vert",
+      "feu": "orange",
       "fleche": "baisse",
-      "pct": -1.7,
-      "ampleur": 1.0,
+      "pct": -3.1,
+      "ampleur": 1.8,
       "raisons": []
      },
      "2": {
-      "feu": "vert",
+      "feu": "rouge",
       "fleche": "hausse",
-      "pct": 1.7,
-      "ampleur": 0.9,
-      "raisons": []
+      "pct": 9.1,
+      "ampleur": 4.8,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
@@ -1921,13 +1978,13 @@
     "phrase": "Le marché annonce : pas de mouvement net",
     "incoherent": false,
     "deplacement": {
-     "1": -0.2,
-     "N": 0.28,
-     "2": -0.08
+     "1": 0.05,
+     "N": 0.5,
+     "2": -0.54
     },
     "marge": [
      4.05,
-     3.44
+     3.12
     ]
    },
    "score": null
@@ -1976,7 +2033,20 @@
     },
     "H45": {
      "prevu": "2026-11-28T19:00:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-11-28T19:00:54Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 1.27,
+      "N": 6.42,
+      "2": 11.24
+     },
+     "winamax": {
+      "1": 1.24,
+      "N": 5.5,
+      "2": 7.75
+     },
+     "maj_pinnacle": "2026-11-28T19:00:48Z"
     }
    },
    "compos": null,
@@ -1985,45 +2055,53 @@
    "feux": {
     "issues": {
      "1": {
-      "feu": "orange",
-      "fleche": "hausse",
-      "pct": 1.6,
-      "ampleur": 3.0,
+      "feu": "rouge",
+      "fleche": "baisse",
+      "pct": -1.6,
+      "ampleur": 3.2,
       "raisons": [
-       "petite cote : mouvement plus fort qu'il n'y paraît"
+       "petite cote : mouvement plus fort qu'il n'y paraît",
+       "Pinnacle et Winamax en sens opposé",
+       "plus de 4 % entre H-3 et H-45"
       ]
      },
      "N": {
-      "feu": "vert",
-      "fleche": "baisse",
-      "pct": -2.3,
-      "ampleur": 1.4,
-      "raisons": []
+      "feu": "rouge",
+      "fleche": "hausse",
+      "pct": 4.4,
+      "ampleur": 2.6,
+      "raisons": [
+       "Pinnacle et Winamax en sens opposé",
+       "plus de 4 % entre H-3 et H-45"
+      ]
      },
      "2": {
-      "feu": "orange",
-      "fleche": "baisse",
-      "pct": -6.0,
-      "ampleur": 3.5,
-      "raisons": []
+      "feu": "rouge",
+      "fleche": "hausse",
+      "pct": 9.1,
+      "ampleur": 4.9,
+      "raisons": [
+       "Pinnacle et Winamax en sens opposé",
+       "plus de 4 % entre H-3 et H-45"
+      ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
-    "pari": "N2",
-    "phrase": "Le marché annonce : Inter Milan ne gagne pas (N2)",
+    "pari": "1",
+    "phrase": "Le marché annonce : Inter Milan gagne (1)",
     "incoherent": false,
     "deplacement": {
-     "1": -1.01,
-     "N": 0.39,
-     "2": 0.62
+     "1": 1.38,
+     "N": -0.62,
+     "2": -0.76
     },
     "marge": [
      3.49,
-     3.31
+     3.21
     ]
    },
    "score": null
@@ -2123,5 +2201,5 @@
    "score": null
   }
  ],
- "maj": "2026-11-28T18:15:55Z"
+ "maj": "2026-11-28T19:00:54Z"
 }
