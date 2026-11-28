@@ -1116,7 +1116,7 @@
   {
    "id": "aec86b479e922f437ba228b9a9d74da1",
    "competition": "SA",
-   "coup_envoi": "2026-11-28T17:00:00Z",
+   "coup_envoi": "2026-11-28T17:05:00Z",
    "domicile": "Torino",
    "exterieur": "Lazio",
    "foot": null,
@@ -2065,5 +2065,5 @@
    "score": null
   }
  ],
- "maj": "2026-11-28T16:55:55Z"
+ "maj": "2026-11-28T16:59:58Z"
 }
