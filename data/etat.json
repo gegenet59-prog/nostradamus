@@ -166,11 +166,11 @@
   }
  ],
  "planning_fait_a": "2026-11-28T10:59:55Z",
- "dernier_passage_utile": "2026-11-28T14:55:56Z",
+ "dernier_passage_utile": "2026-11-28T15:00:58Z",
  "reveil": {
-  "dernier": "2026-11-28T14:45:00Z",
+  "dernier": "2026-11-28T15:00:00Z",
   "muet": false,
-  "verifie_a": "2026-11-28T14:46:01Z"
+  "verifie_a": "2026-11-28T15:00:58Z"
  },
  "scores_odds": {
   "LIGA": "2026-11-28"
