@@ -2050,7 +2050,20 @@
     },
     "H3": {
      "prevu": "2026-11-28T17:00:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-11-28T17:00:58Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 1.14,
+      "N": 9.89,
+      "2": 19.99
+     },
+     "winamax": {
+      "1": 1.1,
+      "N": 9.0,
+      "2": 14.0
+     },
+     "maj_pinnacle": "2026-11-28T17:00:54Z"
     },
     "H45": {
      "prevu": "2026-11-28T19:15:00Z",
@@ -2060,10 +2073,50 @@
    "compos": null,
    "compos_essais": [],
    "absents": null,
-   "feux": null,
-   "marche": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "vert",
+      "fleche": "baisse",
+      "pct": -0.9,
+      "ampleur": 2.8,
+      "raisons": []
+     },
+     "N": {
+      "feu": "rouge",
+      "fleche": "hausse",
+      "pct": 7.7,
+      "ampleur": 4.2,
+      "raisons": []
+     },
+     "2": {
+      "feu": "rouge",
+      "fleche": "hausse",
+      "pct": 14.8,
+      "ampleur": 7.5,
+      "raisons": []
+     }
+    },
+    "base": "H12-H3",
+    "provisoire": true,
+    "partielle": false
+   },
+   "marche": {
+    "pari": "1",
+    "phrase": "Le marché annonce : Real Madrid gagne (1)",
+    "incoherent": false,
+    "deplacement": {
+     "1": 1.36,
+     "N": -0.68,
+     "2": -0.68
+    },
+    "marge": [
+     3.59,
+     2.83
+    ]
+   },
    "score": null
   }
  ],
- "maj": "2026-11-28T16:59:58Z"
+ "maj": "2026-11-28T17:00:58Z"
 }
