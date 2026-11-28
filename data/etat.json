@@ -165,12 +165,12 @@
    "texte": "Réveil Cloudflare muet : aucun lancement « repository_dispatch » depuis plus de 60 min. Le collecteur ne tourne plus qu'au rythme lent de GitHub, les relevés H-45 sont en retard."
   }
  ],
- "planning_fait_a": "2026-11-28T16:59:58Z",
- "dernier_passage_utile": "2026-11-28T20:00:55Z",
+ "planning_fait_a": "2026-11-28T23:29:57Z",
+ "dernier_passage_utile": "2026-11-28T23:29:57Z",
  "reveil": {
-  "dernier": "2026-11-28T20:00:00Z",
+  "dernier": "2026-11-28T23:15:00Z",
   "muet": false,
-  "verifie_a": "2026-11-28T20:00:55Z"
+  "verifie_a": "2026-11-28T23:29:57Z"
  },
  "scores_odds": {
   "LIGA": "2026-11-28",
