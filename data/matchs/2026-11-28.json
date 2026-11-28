@@ -329,7 +329,12 @@
      2.53
     ]
    },
-   "score": null
+   "score": {
+    "domicile": 5,
+    "exterieur": 0,
+    "issue": "1",
+    "statut": "FT"
+   }
   },
   {
    "id": "365e1a00908ab1cd5a51a53ede2b86b2",
@@ -436,7 +441,12 @@
      3.35
     ]
    },
-   "score": null
+   "score": {
+    "domicile": 2,
+    "exterieur": 1,
+    "issue": "1",
+    "statut": "FT"
+   }
   },
   {
    "id": "3b025a029f51fbeb9580a178d0612f50",
@@ -545,7 +555,12 @@
      2.97
     ]
    },
-   "score": null
+   "score": {
+    "domicile": 0,
+    "exterieur": 0,
+    "issue": "N",
+    "statut": "FT"
+   }
   },
   {
    "id": "f84a9da7eedd0ca11a28a1a7a8edddc7",
@@ -1732,5 +1747,5 @@
    "score": null
   }
  ],
- "maj": "2026-11-28T16:15:02Z"
+ "maj": "2026-11-28T16:25:58Z"
 }
