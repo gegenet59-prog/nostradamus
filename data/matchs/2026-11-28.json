@@ -693,7 +693,20 @@
     },
     "H45": {
      "prevu": "2026-11-28T14:15:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-11-28T14:15:57Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 1.5,
+      "N": 4.43,
+      "2": 7.2
+     },
+     "winamax": {
+      "1": 1.41,
+      "N": 4.2,
+      "2": 5.9
+     },
+     "maj_pinnacle": "2026-11-28T14:15:38Z"
     }
    },
    "compos": null,
@@ -703,42 +716,44 @@
     "issues": {
      "1": {
       "feu": "vert",
-      "fleche": "stable",
-      "pct": 0.0,
-      "ampleur": 0.0,
+      "fleche": "baisse",
+      "pct": -0.7,
+      "ampleur": 0.9,
       "raisons": []
      },
      "N": {
-      "feu": "vert",
+      "feu": "orange",
       "fleche": "baisse",
-      "pct": -2.6,
-      "ampleur": 1.7,
+      "pct": -3.9,
+      "ampleur": 2.6,
       "raisons": []
      },
      "2": {
-      "feu": "orange",
+      "feu": "rouge",
       "fleche": "hausse",
-      "pct": 6.2,
-      "ampleur": 3.6,
-      "raisons": []
+      "pct": 11.3,
+      "ampleur": 6.4,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
-    "pari": null,
-    "phrase": "Le marché annonce : pas de mouvement net",
+    "pari": "1N",
+    "phrase": "Le marché annonce : Coventry City ne gagne pas (1N)",
     "incoherent": false,
     "deplacement": {
-     "1": 0.2,
-     "N": 0.63,
-     "2": -0.83
+     "1": 0.58,
+     "N": 0.9,
+     "2": -1.48
     },
     "marge": [
      3.37,
-     3.05
+     3.13
     ]
    },
    "score": null
@@ -787,7 +802,20 @@
     },
     "H45": {
      "prevu": "2026-11-28T14:15:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-11-28T14:15:57Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 2.32,
+      "N": 3.79,
+      "2": 3.03
+     },
+     "winamax": {
+      "1": 2.1,
+      "N": 3.6,
+      "2": 2.7
+     },
+     "maj_pinnacle": "2026-11-28T14:15:38Z"
     }
    },
    "compos": null,
@@ -796,43 +824,43 @@
    "feux": {
     "issues": {
      "1": {
-      "feu": "orange",
+      "feu": "vert",
       "fleche": "hausse",
-      "pct": 3.1,
-      "ampleur": 2.6,
+      "pct": 1.3,
+      "ampleur": 1.1,
       "raisons": []
      },
      "N": {
       "feu": "vert",
       "fleche": "baisse",
-      "pct": -0.5,
-      "ampleur": 0.4,
+      "pct": -0.8,
+      "ampleur": 0.5,
       "raisons": []
      },
      "2": {
       "feu": "vert",
-      "fleche": "baisse",
-      "pct": -1.7,
-      "ampleur": 1.2,
+      "fleche": "hausse",
+      "pct": 0.7,
+      "ampleur": 0.5,
       "raisons": []
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
-    "pari": "N2",
-    "phrase": "Le marché annonce : Manchester United ne gagne pas (N2)",
+    "pari": null,
+    "phrase": "Le marché annonce : pas de mouvement net",
     "incoherent": false,
     "deplacement": {
-     "1": -1.02,
-     "N": 0.28,
-     "2": 0.74
+     "1": -0.31,
+     "N": 0.35,
+     "2": -0.03
     },
     "marge": [
      3.07,
-     2.47
+     2.49
     ]
    },
    "score": null
@@ -1489,5 +1517,5 @@
    "score": null
   }
  ],
- "maj": "2026-11-28T14:00:02Z"
+ "maj": "2026-11-28T14:15:57Z"
 }
