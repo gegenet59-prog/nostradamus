@@ -45,7 +45,20 @@
     },
     "H45": {
      "prevu": "2026-11-29T10:45:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-11-29T10:45:55Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 3.41,
+      "N": 3.45,
+      "2": 2.26
+     },
+     "winamax": {
+      "1": 3.05,
+      "N": 3.2,
+      "2": 2.05
+     },
+     "maj_pinnacle": "2026-11-29T10:45:42Z"
     }
    },
    "compos": null,
@@ -54,29 +67,29 @@
    "feux": {
     "issues": {
      "1": {
-      "feu": "rouge",
+      "feu": "orange",
       "fleche": "hausse",
-      "pct": 8.7,
-      "ampleur": 6.1,
+      "pct": 6.2,
+      "ampleur": 4.4,
       "raisons": []
      },
      "N": {
       "feu": "orange",
       "fleche": "baisse",
-      "pct": -3.1,
-      "ampleur": 2.2,
+      "pct": -4.2,
+      "ampleur": 3.0,
       "raisons": []
      },
      "2": {
       "feu": "vert",
-      "fleche": "baisse",
-      "pct": -2.2,
-      "ampleur": 2.0,
+      "fleche": "stable",
+      "pct": 0.0,
+      "ampleur": 0.0,
       "raisons": []
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
@@ -84,9 +97,9 @@
     "phrase": "Le marché annonce : Udinese ne gagne pas (N2)",
     "incoherent": false,
     "deplacement": {
-     "1": -2.25,
-     "N": 1.02,
-     "2": 1.24
+     "1": -1.6,
+     "N": 1.34,
+     "2": 0.26
     },
     "marge": [
      3.18,
@@ -981,5 +994,5 @@
    "score": null
   }
  ],
- "maj": "2026-11-29T10:00:54Z"
+ "maj": "2026-11-29T10:45:55Z"
 }
