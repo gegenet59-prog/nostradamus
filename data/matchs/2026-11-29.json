@@ -1783,7 +1783,20 @@
     },
     "H45": {
      "prevu": "2026-11-29T17:45:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-11-29T17:45:56Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 2.16,
+      "N": 4.03,
+      "2": 3.18
+     },
+     "winamax": {
+      "1": 2.0,
+      "N": 3.8,
+      "2": 2.85
+     },
+     "maj_pinnacle": "2026-11-29T17:45:50Z"
     }
    },
    "compos": null,
@@ -1794,41 +1807,41 @@
      "1": {
       "feu": "vert",
       "fleche": "baisse",
-      "pct": -2.3,
-      "ampleur": 2.2,
+      "pct": -0.5,
+      "ampleur": 0.4,
       "raisons": []
      },
      "N": {
       "feu": "vert",
-      "fleche": "hausse",
-      "pct": 1.0,
-      "ampleur": 0.6,
+      "fleche": "baisse",
+      "pct": -0.5,
+      "ampleur": 0.3,
       "raisons": []
      },
      "2": {
-      "feu": "orange",
+      "feu": "vert",
       "fleche": "hausse",
-      "pct": 4.2,
-      "ampleur": 3.0,
+      "pct": 2.9,
+      "ampleur": 2.1,
       "raisons": []
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
-    "pari": "1N",
-    "phrase": "Le marché annonce : Bayer Leverkusen ne gagne pas (1N)",
+    "pari": null,
+    "phrase": "Le marché annonce : pas de mouvement net",
     "incoherent": false,
     "deplacement": {
-     "1": 1.26,
-     "N": -0.13,
-     "2": -1.13
+     "1": 0.46,
+     "N": 0.25,
+     "2": -0.72
     },
     "marge": [
      3.14,
-     2.68
+     2.56
     ]
    },
    "score": null
@@ -2116,5 +2129,5 @@
    "score": null
   }
  ],
- "maj": "2026-11-29T17:00:55Z"
+ "maj": "2026-11-29T17:45:56Z"
 }
