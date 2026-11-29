@@ -586,7 +586,20 @@
     },
     "H45": {
      "prevu": "2026-11-29T13:20:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-11-29T13:20:56Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 1.61,
+      "N": 4.45,
+      "2": 5.45
+     },
+     "winamax": {
+      "1": 1.5,
+      "N": 4.1,
+      "2": 4.8
+     },
+     "maj_pinnacle": "2026-11-29T13:20:42Z"
     }
    },
    "compos": null,
@@ -595,43 +608,47 @@
    "feux": {
     "issues": {
      "1": {
-      "feu": "vert",
-      "fleche": "baisse",
-      "pct": -1.9,
-      "ampleur": 2.5,
-      "raisons": []
+      "feu": "rouge",
+      "fleche": "hausse",
+      "pct": 1.3,
+      "ampleur": 1.6,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      },
      "N": {
       "feu": "vert",
       "fleche": "baisse",
-      "pct": -1.5,
-      "ampleur": 1.0,
+      "pct": -2.2,
+      "ampleur": 1.4,
       "raisons": []
      },
      "2": {
       "feu": "rouge",
       "fleche": "hausse",
-      "pct": 11.9,
-      "ampleur": 7.0,
-      "raisons": []
+      "pct": 1.3,
+      "ampleur": 0.8,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
-    "pari": "1N",
-    "phrase": "Le marché annonce : Newcastle United ne gagne pas (1N)",
+    "pari": null,
+    "phrase": "Le marché annonce : pas de mouvement net",
     "incoherent": false,
     "deplacement": {
-     "1": 1.42,
-     "N": 0.42,
-     "2": -1.84
+     "1": -0.45,
+     "N": 0.59,
+     "2": -0.14
     },
     "marge": [
      3.46,
-     3.04
+     2.93
     ]
    },
    "score": null
@@ -680,7 +697,20 @@
     },
     "H45": {
      "prevu": "2026-11-29T13:20:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-11-29T13:20:56Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 1.93,
+      "N": 3.69,
+      "2": 4.21
+     },
+     "winamax": {
+      "1": 1.8,
+      "N": 3.55,
+      "2": 3.55
+     },
+     "maj_pinnacle": "2026-11-29T13:20:42Z"
     }
    },
    "compos": null,
@@ -690,42 +720,44 @@
     "issues": {
      "1": {
       "feu": "vert",
-      "fleche": "hausse",
-      "pct": 2.6,
-      "ampleur": 2.5,
+      "fleche": "baisse",
+      "pct": -1.0,
+      "ampleur": 1.0,
       "raisons": []
      },
      "N": {
       "feu": "vert",
-      "fleche": "hausse",
-      "pct": 0.3,
-      "ampleur": 0.2,
+      "fleche": "baisse",
+      "pct": -1.3,
+      "ampleur": 0.9,
       "raisons": []
      },
      "2": {
-      "feu": "vert",
-      "fleche": "baisse",
-      "pct": -2.3,
-      "ampleur": 1.5,
-      "raisons": []
+      "feu": "rouge",
+      "fleche": "hausse",
+      "pct": 6.6,
+      "ampleur": 4.3,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
-    "pari": null,
-    "phrase": "Le marché annonce : pas de mouvement net",
+    "pari": "1N",
+    "phrase": "Le marché annonce : Hull City ne gagne pas (1N)",
     "incoherent": false,
     "deplacement": {
-     "1": -0.88,
-     "N": 0.12,
-     "2": 0.76
+     "1": 0.84,
+     "N": 0.52,
+     "2": -1.36
     },
     "marge": [
      3.34,
-     2.57
+     2.67
     ]
    },
    "score": null
@@ -774,7 +806,20 @@
     },
     "H45": {
      "prevu": "2026-11-29T13:20:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-11-29T13:20:56Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 2.93,
+      "N": 3.49,
+      "2": 2.52
+     },
+     "winamax": {
+      "1": 2.65,
+      "N": 3.25,
+      "2": 2.3
+     },
+     "maj_pinnacle": "2026-11-29T13:20:42Z"
     }
    },
    "compos": null,
@@ -785,8 +830,8 @@
      "1": {
       "feu": "orange",
       "fleche": "baisse",
-      "pct": -2.4,
-      "ampleur": 1.8,
+      "pct": -1.3,
+      "ampleur": 1.0,
       "raisons": [
        "Pinnacle et Winamax en sens opposé"
       ]
@@ -794,34 +839,34 @@
      "N": {
       "feu": "vert",
       "fleche": "baisse",
-      "pct": -0.9,
-      "ampleur": 0.6,
+      "pct": -0.6,
+      "ampleur": 0.4,
       "raisons": []
      },
      "2": {
-      "feu": "orange",
+      "feu": "vert",
       "fleche": "hausse",
-      "pct": 4.1,
-      "ampleur": 3.3,
+      "pct": 2.9,
+      "ampleur": 2.3,
       "raisons": []
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
-    "pari": "1N",
-    "phrase": "Le marché annonce : Bournemouth ne gagne pas (1N)",
+    "pari": null,
+    "phrase": "Le marché annonce : pas de mouvement net",
     "incoherent": false,
     "deplacement": {
-     "1": 0.97,
-     "N": 0.39,
-     "2": -1.35
+     "1": 0.61,
+     "N": 0.3,
+     "2": -0.91
     },
     "marge": [
      2.98,
-     2.43
+     2.47
     ]
    },
    "score": null
@@ -870,7 +915,20 @@
     },
     "H45": {
      "prevu": "2026-11-29T13:20:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-11-29T13:20:56Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 4.14,
+      "N": 3.47,
+      "2": 2.02
+     },
+     "winamax": {
+      "1": 3.55,
+      "N": 3.25,
+      "2": 1.9
+     },
+     "maj_pinnacle": "2026-11-29T13:20:42Z"
     }
    },
    "compos": null,
@@ -881,41 +939,41 @@
      "1": {
       "feu": "vert",
       "fleche": "baisse",
-      "pct": -0.9,
-      "ampleur": 0.6,
+      "pct": -2.8,
+      "ampleur": 1.9,
       "raisons": []
      },
      "N": {
       "feu": "vert",
       "fleche": "baisse",
-      "pct": -1.4,
-      "ampleur": 1.0,
+      "pct": -1.1,
+      "ampleur": 0.8,
       "raisons": []
      },
      "2": {
-      "feu": "vert",
+      "feu": "orange",
       "fleche": "hausse",
-      "pct": 2.6,
-      "ampleur": 2.5,
+      "pct": 3.6,
+      "ampleur": 3.5,
       "raisons": []
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
-    "pari": null,
-    "phrase": "Le marché annonce : pas de mouvement net",
+    "pari": "1N",
+    "phrase": "Le marché annonce : Tottenham Hotspur ne gagne pas (1N)",
     "incoherent": false,
     "deplacement": {
-     "1": 0.36,
-     "N": 0.58,
-     "2": -0.94
+     "1": 0.83,
+     "N": 0.53,
+     "2": -1.36
     },
     "marge": [
      3.25,
-     2.6
+     2.48
     ]
    },
    "score": null
@@ -1274,7 +1332,20 @@
     },
     "H3": {
      "prevu": "2026-11-29T13:30:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-11-29T13:20:56Z",
+     "retard_min": -9,
+     "pinnacle": {
+      "1": 2.01,
+      "N": 3.72,
+      "2": 3.85
+     },
+     "winamax": {
+      "1": 1.88,
+      "N": 3.5,
+      "2": 3.35
+     },
+     "maj_pinnacle": "2026-11-29T13:20:42Z"
     },
     "H45": {
      "prevu": "2026-11-29T15:45:00Z",
@@ -1284,8 +1355,48 @@
    "compos": null,
    "compos_essais": [],
    "absents": null,
-   "feux": null,
-   "marche": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "vert",
+      "fleche": "hausse",
+      "pct": 0.5,
+      "ampleur": 0.5,
+      "raisons": []
+     },
+     "N": {
+      "feu": "orange",
+      "fleche": "baisse",
+      "pct": -3.1,
+      "ampleur": 2.2,
+      "raisons": []
+     },
+     "2": {
+      "feu": "orange",
+      "fleche": "hausse",
+      "pct": 4.6,
+      "ampleur": 3.1,
+      "raisons": []
+     }
+    },
+    "base": "H12-H3",
+    "provisoire": true,
+    "partielle": false
+   },
+   "marche": {
+    "pari": "1N",
+    "phrase": "Le marché annonce : Manchester City ne gagne pas (1N)",
+    "incoherent": false,
+    "deplacement": {
+     "1": 0.04,
+     "N": 0.97,
+     "2": -1.01
+    },
+    "marge": [
+     3.22,
+     2.61
+    ]
+   },
    "score": null
   },
   {
@@ -1535,5 +1646,5 @@
    "score": null
   }
  ],
- "maj": "2026-11-29T13:15:58Z"
+ "maj": "2026-11-29T13:20:56Z"
 }
