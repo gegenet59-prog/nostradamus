@@ -1,8 +1,8 @@
 {
  "odds": {
   "mode": "complet",
-  "reste": 229,
-  "maj": "2026-11-29T05:01:54Z",
+  "reste": 228,
+  "maj": "2026-11-29T05:30:54Z",
   "jours": {
    "2026-11-23": 363,
    "2026-11-24": 350,
@@ -10,7 +10,7 @@
    "2026-11-26": 327,
    "2026-11-27": 298,
    "2026-11-28": 250,
-   "2026-11-29": 229
+   "2026-11-29": 228
   }
  },
  "foot": {
@@ -166,12 +166,12 @@
    "texte": "API-Football : compte suspendu — plus aucun score, compo ni absent ne rentrera tant qu'il n'est pas réactivé sur dashboard.api-football.com"
   }
  ],
- "planning_fait_a": "2026-11-28T23:29:57Z",
- "dernier_passage_utile": "2026-11-29T05:29:55Z",
+ "planning_fait_a": "2026-11-29T05:30:54Z",
+ "dernier_passage_utile": "2026-11-29T05:30:54Z",
  "reveil": {
-  "dernier": "2026-11-29T05:15:00Z",
+  "dernier": "2026-11-29T05:30:00Z",
   "muet": false,
-  "verifie_a": "2026-11-29T05:29:55Z"
+  "verifie_a": "2026-11-29T05:30:54Z"
  },
  "scores_odds": {
   "LIGA": "2026-11-29",
