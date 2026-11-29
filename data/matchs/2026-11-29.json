@@ -1565,7 +1565,20 @@
     },
     "H45": {
      "prevu": "2026-11-29T16:15:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-11-29T16:15:54Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 1.24,
+      "N": 7.15,
+      "2": 11.5
+     },
+     "winamax": {
+      "1": 1.15,
+      "N": 7.25,
+      "2": 9.5
+     },
+     "maj_pinnacle": "2026-11-29T16:15:52Z"
     }
    },
    "compos": null,
@@ -1576,43 +1589,45 @@
      "1": {
       "feu": "orange",
       "fleche": "hausse",
-      "pct": 1.7,
-      "ampleur": 3.9,
+      "pct": 2.5,
+      "ampleur": 5.8,
       "raisons": [
        "petite cote : mouvement plus fort qu'il n'y paraît"
       ]
      },
      "N": {
-      "feu": "vert",
+      "feu": "rouge",
       "fleche": "baisse",
-      "pct": -1.5,
-      "ampleur": 0.8,
-      "raisons": []
+      "pct": -5.5,
+      "ampleur": 3.3,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      },
      "2": {
-      "feu": "vert",
+      "feu": "orange",
       "fleche": "baisse",
-      "pct": -1.1,
-      "ampleur": 0.6,
+      "pct": -3.8,
+      "ampleur": 2.2,
       "raisons": []
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
-    "pari": null,
-    "phrase": "Le marché annonce : pas de mouvement net",
+    "pari": "N2",
+    "phrase": "Le marché annonce : AS Roma ne gagne pas (N2)",
     "incoherent": false,
     "deplacement": {
-     "1": -0.49,
-     "N": 0.32,
-     "2": 0.17
+     "1": -1.25,
+     "N": 0.86,
+     "2": 0.39
     },
     "marge": [
      4.22,
-     3.16
+     3.33
     ]
    },
    "score": null
@@ -1929,5 +1944,5 @@
    "score": null
   }
  ],
- "maj": "2026-11-29T15:45:54Z"
+ "maj": "2026-11-29T16:15:54Z"
 }
