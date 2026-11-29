@@ -259,7 +259,20 @@
     },
     "H45": {
      "prevu": "2026-11-29T12:15:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-11-29T12:15:54Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 2.2,
+      "N": 3.21,
+      "2": 3.87
+     },
+     "winamax": {
+      "1": 2.0,
+      "N": 3.05,
+      "2": 3.4
+     },
+     "maj_pinnacle": "2026-11-29T12:15:45Z"
     }
    },
    "compos": null,
@@ -268,43 +281,45 @@
    "feux": {
     "issues": {
      "1": {
-      "feu": "orange",
+      "feu": "vert",
       "fleche": "hausse",
-      "pct": 3.2,
-      "ampleur": 2.9,
+      "pct": 1.4,
+      "ampleur": 1.2,
       "raisons": []
      },
      "N": {
       "feu": "vert",
       "fleche": "baisse",
-      "pct": -0.6,
-      "ampleur": 0.4,
+      "pct": -1.5,
+      "ampleur": 1.1,
       "raisons": []
      },
      "2": {
-      "feu": "vert",
-      "fleche": "baisse",
-      "pct": -2.4,
-      "ampleur": 1.6,
-      "raisons": []
+      "feu": "rouge",
+      "fleche": "hausse",
+      "pct": 1.8,
+      "ampleur": 1.2,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
-    "pari": "N2",
-    "phrase": "Le marché annonce : Valencia ne gagne pas (N2)",
+    "pari": null,
+    "phrase": "Le marché annonce : pas de mouvement net",
     "incoherent": false,
     "deplacement": {
-     "1": -1.14,
-     "N": 0.36,
-     "2": 0.78
+     "1": -0.34,
+     "N": 0.65,
+     "2": -0.31
     },
     "marge": [
      3.07,
-     2.46
+     2.45
     ]
    },
    "score": null
@@ -998,7 +1013,20 @@
     },
     "H3": {
      "prevu": "2026-11-29T12:15:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-11-29T12:15:54Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 10.48,
+      "N": 7.17,
+      "2": 1.25
+     },
+     "winamax": {
+      "1": 8.5,
+      "N": 7.0,
+      "2": 1.18
+     },
+     "maj_pinnacle": "2026-11-29T12:15:45Z"
     },
     "H45": {
      "prevu": "2026-11-29T14:30:00Z",
@@ -1008,8 +1036,52 @@
    "compos": null,
    "compos_essais": [],
    "absents": null,
-   "feux": null,
-   "marche": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "orange",
+      "fleche": "hausse",
+      "pct": 4.2,
+      "ampleur": 2.3,
+      "raisons": [
+       "Pinnacle et Winamax en sens opposé"
+      ]
+     },
+     "N": {
+      "feu": "orange",
+      "fleche": "baisse",
+      "pct": -4.4,
+      "ampleur": 2.6,
+      "raisons": []
+     },
+     "2": {
+      "feu": "rouge",
+      "fleche": "hausse",
+      "pct": 5.0,
+      "ampleur": 11.0,
+      "raisons": [
+       "petite cote : mouvement plus fort qu'il n'y paraît"
+      ]
+     }
+    },
+    "base": "H12-H3",
+    "provisoire": true,
+    "partielle": false
+   },
+   "marche": {
+    "pari": "1N",
+    "phrase": "Le marché annonce : Barcelona ne gagne pas (1N)",
+    "incoherent": true,
+    "deplacement": {
+     "1": -0.04,
+     "N": 1.05,
+     "2": -1.01
+    },
+    "marge": [
+     7.31,
+     3.49
+    ]
+   },
    "score": null
   },
   {
@@ -1382,5 +1454,5 @@
    "score": null
   }
  ],
- "maj": "2026-11-29T11:30:54Z"
+ "maj": "2026-11-29T12:15:54Z"
 }
