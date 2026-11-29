@@ -1347,7 +1347,20 @@
     },
     "H45": {
      "prevu": "2026-11-29T15:45:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-11-29T15:45:54Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 1.88,
+      "N": 4.44,
+      "2": 3.7
+     },
+     "winamax": {
+      "1": 1.76,
+      "N": 4.0,
+      "2": 3.3
+     },
+     "maj_pinnacle": "2026-11-29T15:45:52Z"
     }
    },
    "compos": null,
@@ -1358,29 +1371,27 @@
      "1": {
       "feu": "rouge",
       "fleche": "hausse",
-      "pct": 6.9,
-      "ampleur": 7.4,
-      "raisons": [
-       "petite cote : mouvement plus fort qu'il n'y paraît"
-      ]
+      "pct": 7.4,
+      "ampleur": 8.0,
+      "raisons": []
      },
      "N": {
-      "feu": "vert",
+      "feu": "orange",
       "fleche": "baisse",
-      "pct": -1.3,
-      "ampleur": 0.8,
+      "pct": -4.1,
+      "ampleur": 2.7,
       "raisons": []
      },
      "2": {
       "feu": "rouge",
       "fleche": "baisse",
-      "pct": -10.7,
-      "ampleur": 7.9,
+      "pct": -9.8,
+      "ampleur": 7.1,
       "raisons": []
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
@@ -1388,13 +1399,13 @@
     "phrase": "Le marché annonce : TSG Hoffenheim ne gagne pas (N2)",
     "incoherent": false,
     "deplacement": {
-     "1": -3.33,
-     "N": 0.37,
-     "2": 2.96
+     "1": -3.64,
+     "N": 0.98,
+     "2": 2.66
     },
     "marge": [
      3.13,
-     2.68
+     2.74
     ]
    },
    "score": null
@@ -1443,7 +1454,20 @@
     },
     "H45": {
      "prevu": "2026-11-29T15:45:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-11-29T15:45:54Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 2.1,
+      "N": 3.75,
+      "2": 3.55
+     },
+     "winamax": {
+      "1": 1.94,
+      "N": 3.5,
+      "2": 3.25
+     },
+     "maj_pinnacle": "2026-11-29T15:45:38Z"
     }
    },
    "compos": null,
@@ -1452,43 +1476,47 @@
    "feux": {
     "issues": {
      "1": {
-      "feu": "vert",
+      "feu": "rouge",
       "fleche": "hausse",
-      "pct": 0.5,
-      "ampleur": 0.5,
-      "raisons": []
+      "pct": 5.0,
+      "ampleur": 4.7,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      },
      "N": {
-      "feu": "orange",
+      "feu": "vert",
       "fleche": "baisse",
-      "pct": -3.1,
-      "ampleur": 2.2,
+      "pct": -2.3,
+      "ampleur": 1.6,
       "raisons": []
      },
      "2": {
-      "feu": "orange",
-      "fleche": "hausse",
-      "pct": 4.6,
-      "ampleur": 3.1,
-      "raisons": []
+      "feu": "rouge",
+      "fleche": "baisse",
+      "pct": -3.5,
+      "ampleur": 2.5,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
-    "pari": "1N",
-    "phrase": "Le marché annonce : Manchester City ne gagne pas (1N)",
+    "pari": "N2",
+    "phrase": "Le marché annonce : Arsenal ne gagne pas (N2)",
     "incoherent": false,
     "deplacement": {
-     "1": 0.04,
-     "N": 0.97,
-     "2": -1.01
+     "1": -1.96,
+     "N": 0.8,
+     "2": 1.17
     },
     "marge": [
      3.22,
-     2.61
+     2.45
     ]
    },
    "score": null
@@ -1901,5 +1929,5 @@
    "score": null
   }
  ],
- "maj": "2026-11-29T15:30:59Z"
+ "maj": "2026-11-29T15:45:54Z"
 }
