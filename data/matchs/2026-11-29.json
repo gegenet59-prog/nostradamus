@@ -323,7 +323,20 @@
     },
     "H3": {
      "prevu": "2026-11-29T11:00:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-11-29T11:00:54Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 4.1,
+      "N": 3.88,
+      "2": 1.91
+     },
+     "winamax": {
+      "1": 3.5,
+      "N": 3.6,
+      "2": 1.8
+     },
+     "maj_pinnacle": "2026-11-29T11:00:49Z"
     },
     "H45": {
      "prevu": "2026-11-29T13:15:00Z",
@@ -333,8 +346,50 @@
    "compos": null,
    "compos_essais": [],
    "absents": null,
-   "feux": null,
-   "marche": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "rouge",
+      "fleche": "hausse",
+      "pct": 13.6,
+      "ampleur": 8.9,
+      "raisons": []
+     },
+     "N": {
+      "feu": "orange",
+      "fleche": "hausse",
+      "pct": 3.2,
+      "ampleur": 2.1,
+      "raisons": []
+     },
+     "2": {
+      "feu": "rouge",
+      "fleche": "baisse",
+      "pct": -6.8,
+      "ampleur": 7.2,
+      "raisons": [
+       "petite cote : mouvement plus fort qu'il n'y paraît"
+      ]
+     }
+    },
+    "base": "H12-H3",
+    "provisoire": true,
+    "partielle": false
+   },
+   "marche": {
+    "pari": "2",
+    "phrase": "Le marché annonce : Marseille gagne (2)",
+    "incoherent": false,
+    "deplacement": {
+     "1": -3.08,
+     "N": -0.66,
+     "2": 3.75
+    },
+    "marge": [
+     3.08,
+     2.52
+    ]
+   },
    "score": null
   },
   {
@@ -364,7 +419,20 @@
     },
     "H3": {
      "prevu": "2026-11-29T11:00:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-11-29T11:00:54Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 4.77,
+      "N": 4.09,
+      "2": 1.74
+     },
+     "winamax": {
+      "1": 4.0,
+      "N": 3.9,
+      "2": 1.64
+     },
+     "maj_pinnacle": "2026-11-29T11:00:42Z"
     },
     "H45": {
      "prevu": "2026-11-29T13:15:00Z",
@@ -374,8 +442,48 @@
    "compos": null,
    "compos_essais": [],
    "absents": null,
-   "feux": null,
-   "marche": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "vert",
+      "fleche": "hausse",
+      "pct": 0.2,
+      "ampleur": 0.1,
+      "raisons": []
+     },
+     "N": {
+      "feu": "rouge",
+      "fleche": "baisse",
+      "pct": -7.3,
+      "ampleur": 5.0,
+      "raisons": []
+     },
+     "2": {
+      "feu": "orange",
+      "fleche": "hausse",
+      "pct": 3.6,
+      "ampleur": 4.1,
+      "raisons": []
+     }
+    },
+    "base": "H12-H3",
+    "provisoire": true,
+    "partielle": false
+   },
+   "marche": {
+    "pari": "1N",
+    "phrase": "Le marché annonce : Napoli ne gagne pas (1N)",
+    "incoherent": false,
+    "deplacement": {
+     "1": 0.02,
+     "N": 1.79,
+     "2": -1.81
+    },
+    "marge": [
+     3.21,
+     2.89
+    ]
+   },
    "score": null
   },
   {
@@ -994,5 +1102,5 @@
    "score": null
   }
  ],
- "maj": "2026-11-29T10:45:55Z"
+ "maj": "2026-11-29T11:00:54Z"
 }
