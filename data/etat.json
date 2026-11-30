@@ -1,8 +1,8 @@
 {
  "odds": {
   "mode": "complet",
-  "reste": 195,
-  "maj": "2026-11-29T19:15:54Z",
+  "reste": 185,
+  "maj": "2026-11-30T01:08:52Z",
   "jours": {
    "2026-11-23": 363,
    "2026-11-24": 350,
@@ -10,19 +10,16 @@
    "2026-11-26": 327,
    "2026-11-27": 298,
    "2026-11-28": 250,
-   "2026-11-29": 195
+   "2026-11-29": 195,
+   "2026-11-30": 185
   }
  },
  "foot": {
-  "jour": "2026-11-29",
+  "jour": "2026-11-30",
   "reste": null,
-  "suspendu": "2026-11-29"
+  "suspendu": "2026-11-30"
  },
  "jours_foot": {
-  "2026-11-24": {
-   "lien_jour": "2026-11-24",
-   "lien_heure": 18
-  },
   "2026-11-25": {
    "lien_jour": "2026-11-25",
    "lien_heure": 20
@@ -42,9 +39,21 @@
   "2026-11-29": {
    "lien_jour": "2026-11-29",
    "lien_heure": 18
+  },
+  "2026-11-30": {
+   "lien_jour": "2026-11-30",
+   "lien_heure": 1
   }
  },
  "alertes": [
+  {
+   "quand": "2026-11-30T01:08:52Z",
+   "texte": "API-Football : compte suspendu — plus aucun score, compo ni absent ne rentrera tant qu'il n'est pas réactivé sur dashboard.api-football.com"
+  },
+  {
+   "quand": "2026-11-30T01:08:52Z",
+   "texte": "API-Football : matchs du 2026-11-30 indisponibles (Your account is suspended, check on https://dashboard.api-football.com.)"
+  },
   {
    "quand": "2026-11-29T18:00:53Z",
    "texte": "API-Football : matchs du 2026-11-29 indisponibles (Your account is suspended, check on https://dashboard.api-football.com.)"
@@ -156,28 +165,20 @@
   {
    "quand": "2026-11-24T06:45:03Z",
    "texte": "API-Football : matchs du 2026-11-24 indisponibles (Your account is suspended, check on https://dashboard.api-football.com.)"
-  },
-  {
-   "quand": "2026-11-24T00:17:10Z",
-   "texte": "API-Football : compte suspendu — plus aucun score, compo ni absent ne rentrera tant qu'il n'est pas réactivé sur dashboard.api-football.com"
-  },
-  {
-   "quand": "2026-11-24T00:17:10Z",
-   "texte": "API-Football : matchs du 2026-11-24 indisponibles (Your account is suspended, check on https://dashboard.api-football.com.)"
   }
  ],
- "planning_fait_a": "2026-11-29T17:30:55Z",
- "dernier_passage_utile": "2026-11-29T20:01:01Z",
+ "planning_fait_a": "2026-11-30T01:08:52Z",
+ "dernier_passage_utile": "2026-11-30T01:08:52Z",
  "reveil": {
   "dernier": "2026-11-29T20:00:00Z",
   "muet": false,
   "verifie_a": "2026-11-29T20:01:01Z"
  },
  "scores_odds": {
-  "LIGA": "2026-11-29",
-  "SA": "2026-11-29",
-  "BL": "2026-11-29",
-  "PL": "2026-11-29",
-  "L1": "2026-11-29"
+  "LIGA": "2026-11-30",
+  "SA": "2026-11-30",
+  "BL": "2026-11-30",
+  "PL": "2026-11-30",
+  "L1": "2026-11-30"
  }
 }
