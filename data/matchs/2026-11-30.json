@@ -148,7 +148,20 @@
     },
     "H45": {
      "prevu": "2026-11-30T19:00:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-11-30T19:00:01Z",
+     "retard_min": 0,
+     "pinnacle": {
+      "1": 5.22,
+      "N": 3.78,
+      "2": 1.74
+     },
+     "winamax": {
+      "1": 4.4,
+      "N": 3.65,
+      "2": 1.62
+     },
+     "maj_pinnacle": "2026-11-30T18:59:50Z"
     }
    },
    "compos": null,
@@ -157,45 +170,47 @@
    "feux": {
     "issues": {
      "1": {
-      "feu": "orange",
+      "feu": "rouge",
       "fleche": "hausse",
-      "pct": 2.7,
-      "ampleur": 1.7,
+      "pct": 9.7,
+      "ampleur": 5.9,
       "raisons": [
-       "Pinnacle et Winamax en sens opposé"
+       "plus de 4 % entre H-3 et H-45"
       ]
      },
      "N": {
       "feu": "vert",
       "fleche": "baisse",
-      "pct": -2.9,
-      "ampleur": 2.0,
+      "pct": -0.8,
+      "ampleur": 0.5,
       "raisons": []
      },
      "2": {
-      "feu": "vert",
-      "fleche": "hausse",
-      "pct": 1.7,
-      "ampleur": 1.8,
-      "raisons": []
+      "feu": "rouge",
+      "fleche": "baisse",
+      "pct": -2.2,
+      "ampleur": 2.6,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
-    "pari": null,
-    "phrase": "Le marché annonce : pas de mouvement net",
+    "pari": "N2",
+    "phrase": "Le marché annonce : Cagliari ne gagne pas (N2)",
     "incoherent": false,
     "deplacement": {
-     "1": -0.4,
-     "N": 0.93,
-     "2": -0.53
+     "1": -1.73,
+     "N": 0.29,
+     "2": 1.44
     },
     "marge": [
      3.43,
-     2.73
+     3.08
     ]
    },
    "score": null
@@ -295,5 +310,5 @@
    "score": null
   }
  ],
- "maj": "2026-11-30T17:00:56Z"
+ "maj": "2026-11-30T19:00:01Z"
 }
