@@ -227,7 +227,20 @@
     },
     "H3": {
      "prevu": "2026-11-30T17:00:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-11-30T17:00:56Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 2.14,
+      "N": 3.17,
+      "2": 4.12
+     },
+     "winamax": {
+      "1": 1.96,
+      "N": 3.0,
+      "2": 3.65
+     },
+     "maj_pinnacle": "2026-11-30T17:00:48Z"
     },
     "H45": {
      "prevu": "2026-11-30T19:15:00Z",
@@ -237,10 +250,50 @@
    "compos": null,
    "compos_essais": [],
    "absents": null,
-   "feux": null,
-   "marche": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "rouge",
+      "fleche": "hausse",
+      "pct": 7.0,
+      "ampleur": 6.6,
+      "raisons": []
+     },
+     "N": {
+      "feu": "orange",
+      "fleche": "baisse",
+      "pct": -3.1,
+      "ampleur": 2.2,
+      "raisons": []
+     },
+     "2": {
+      "feu": "orange",
+      "fleche": "baisse",
+      "pct": -6.6,
+      "ampleur": 4.5,
+      "raisons": []
+     }
+    },
+    "base": "H12-H3",
+    "provisoire": true,
+    "partielle": false
+   },
+   "marche": {
+    "pari": "N2",
+    "phrase": "Le marché annonce : Espanyol ne gagne pas (N2)",
+    "incoherent": false,
+    "deplacement": {
+     "1": -2.85,
+     "N": 1.15,
+     "2": 1.71
+    },
+    "marge": [
+     3.26,
+     2.55
+    ]
+   },
    "score": null
   }
  ],
- "maj": "2026-11-30T16:45:56Z"
+ "maj": "2026-11-30T17:00:56Z"
 }
