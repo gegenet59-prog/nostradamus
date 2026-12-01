@@ -45,7 +45,20 @@
     },
     "H45": {
      "prevu": "2026-12-01T19:15:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-01T19:15:57Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 2.42,
+      "N": 3.55,
+      "2": 3.04
+     },
+     "winamax": {
+      "1": 2.2,
+      "N": 3.35,
+      "2": 2.7
+     },
+     "maj_pinnacle": "2026-12-01T19:15:57Z"
     }
    },
    "compos": null,
@@ -54,29 +67,33 @@
    "feux": {
     "issues": {
      "1": {
-      "feu": "orange",
-      "fleche": "hausse",
-      "pct": 3.3,
-      "ampleur": 2.7,
-      "raisons": []
+      "feu": "rouge",
+      "fleche": "baisse",
+      "pct": -1.2,
+      "ampleur": 1.0,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      },
      "N": {
       "feu": "vert",
       "fleche": "hausse",
-      "pct": 0.3,
-      "ampleur": 0.2,
+      "pct": 1.4,
+      "ampleur": 1.0,
       "raisons": []
      },
      "2": {
-      "feu": "vert",
-      "fleche": "baisse",
-      "pct": -2.0,
-      "ampleur": 1.5,
-      "raisons": []
+      "feu": "rouge",
+      "fleche": "hausse",
+      "pct": 2.4,
+      "ampleur": 1.7,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
@@ -84,17 +101,17 @@
     "phrase": "Le marché annonce : pas de mouvement net",
     "incoherent": false,
     "deplacement": {
-     "1": -1.0,
-     "N": 0.1,
-     "2": 0.89
+     "1": 0.75,
+     "N": -0.21,
+     "2": -0.54
     },
     "marge": [
      3.06,
-     2.38
+     2.39
     ]
    },
    "score": null
   }
  ],
- "maj": "2026-12-01T17:01:57Z"
+ "maj": "2026-12-01T19:15:57Z"
 }
