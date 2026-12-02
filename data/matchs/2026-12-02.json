@@ -126,7 +126,20 @@
     },
     "H3": {
      "prevu": "2026-12-02T16:30:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-02T16:35:29Z",
+     "retard_min": 5,
+     "pinnacle": {
+      "1": 1.61,
+      "N": 4.47,
+      "2": 5.32
+     },
+     "winamax": {
+      "1": 1.5,
+      "N": 4.4,
+      "2": 4.9
+     },
+     "maj_pinnacle": "2026-12-02T16:35:22Z"
     },
     "H45": {
      "prevu": "2026-12-02T18:45:00Z",
@@ -136,8 +149,48 @@
    "compos": null,
    "compos_essais": [],
    "absents": null,
-   "feux": null,
-   "marche": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "vert",
+      "fleche": "baisse",
+      "pct": -1.8,
+      "ampleur": 2.3,
+      "raisons": []
+     },
+     "N": {
+      "feu": "vert",
+      "fleche": "hausse",
+      "pct": 0.4,
+      "ampleur": 0.3,
+      "raisons": []
+     },
+     "2": {
+      "feu": "orange",
+      "fleche": "hausse",
+      "pct": 5.1,
+      "ampleur": 3.1,
+      "raisons": []
+     }
+    },
+    "base": "H12-H3",
+    "provisoire": true,
+    "partielle": false
+   },
+   "marche": {
+    "pari": "1N",
+    "phrase": "Le marché annonce : Crystal Palace ne gagne pas (1N)",
+    "incoherent": false,
+    "deplacement": {
+     "1": 1.06,
+     "N": -0.11,
+     "2": -0.95
+    },
+    "marge": [
+     3.21,
+     3.28
+    ]
+   },
    "score": null
   },
   {
@@ -167,7 +220,20 @@
     },
     "H3": {
      "prevu": "2026-12-02T16:30:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-02T16:35:29Z",
+     "retard_min": 5,
+     "pinnacle": {
+      "1": 4.34,
+      "N": 3.56,
+      "2": 1.94
+     },
+     "winamax": {
+      "1": 3.75,
+      "N": 3.35,
+      "2": 1.82
+     },
+     "maj_pinnacle": "2026-12-02T16:35:22Z"
     },
     "H45": {
      "prevu": "2026-12-02T18:45:00Z",
@@ -177,8 +243,48 @@
    "compos": null,
    "compos_essais": [],
    "absents": null,
-   "feux": null,
-   "marche": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "orange",
+      "fleche": "hausse",
+      "pct": 5.9,
+      "ampleur": 3.8,
+      "raisons": []
+     },
+     "N": {
+      "feu": "vert",
+      "fleche": "baisse",
+      "pct": -1.1,
+      "ampleur": 0.8,
+      "raisons": []
+     },
+     "2": {
+      "feu": "vert",
+      "fleche": "baisse",
+      "pct": -1.0,
+      "ampleur": 1.0,
+      "raisons": []
+     }
+    },
+    "base": "H12-H3",
+    "provisoire": true,
+    "partielle": false
+   },
+   "marche": {
+    "pari": "N2",
+    "phrase": "Le marché annonce : Hull City ne gagne pas (N2)",
+    "incoherent": false,
+    "deplacement": {
+     "1": -1.2,
+     "N": 0.44,
+     "2": 0.76
+    },
+    "marge": [
+     3.19,
+     2.68
+    ]
+   },
    "score": null
   },
   {
@@ -208,7 +314,20 @@
     },
     "H3": {
      "prevu": "2026-12-02T16:30:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-02T16:35:29Z",
+     "retard_min": 5,
+     "pinnacle": {
+      "1": 1.29,
+      "N": 5.92,
+      "2": 11.65
+     },
+     "winamax": {
+      "1": 1.2,
+      "N": 5.8,
+      "2": 10.0
+     },
+     "maj_pinnacle": "2026-12-02T16:35:22Z"
     },
     "H45": {
      "prevu": "2026-12-02T18:45:00Z",
@@ -218,8 +337,50 @@
    "compos": null,
    "compos_essais": [],
    "absents": null,
-   "feux": null,
-   "marche": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "orange",
+      "fleche": "baisse",
+      "pct": -2.3,
+      "ampleur": 4.6,
+      "raisons": [
+       "petite cote : mouvement plus fort qu'il n'y paraît"
+      ]
+     },
+     "N": {
+      "feu": "vert",
+      "fleche": "hausse",
+      "pct": 3.0,
+      "ampleur": 1.8,
+      "raisons": []
+     },
+     "2": {
+      "feu": "violet",
+      "fleche": "hausse",
+      "pct": 18.4,
+      "ampleur": 9.7,
+      "raisons": []
+     }
+    },
+    "base": "H12-H3",
+    "provisoire": true,
+    "partielle": false
+   },
+   "marche": {
+    "pari": "1N",
+    "phrase": "Le marché annonce : Sunderland ne gagne pas (1N)",
+    "incoherent": false,
+    "deplacement": {
+     "1": 1.94,
+     "N": -0.43,
+     "2": -1.5
+    },
+    "marge": [
+     3.31,
+     2.99
+    ]
+   },
    "score": null
   },
   {
@@ -249,7 +410,20 @@
     },
     "H3": {
      "prevu": "2026-12-02T16:30:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-02T16:35:29Z",
+     "retard_min": 5,
+     "pinnacle": {
+      "1": 1.66,
+      "N": 4.26,
+      "2": 5.19
+     },
+     "winamax": {
+      "1": 1.55,
+      "N": 4.25,
+      "2": 4.75
+     },
+     "maj_pinnacle": "2026-12-02T16:35:22Z"
     },
     "H45": {
      "prevu": "2026-12-02T18:45:00Z",
@@ -259,8 +433,50 @@
    "compos": null,
    "compos_essais": [],
    "absents": null,
-   "feux": null,
-   "marche": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "orange",
+      "fleche": "baisse",
+      "pct": -2.9,
+      "ampleur": 3.6,
+      "raisons": [
+       "petite cote : mouvement plus fort qu'il n'y paraît"
+      ]
+     },
+     "N": {
+      "feu": "vert",
+      "fleche": "hausse",
+      "pct": 2.4,
+      "ampleur": 1.6,
+      "raisons": []
+     },
+     "2": {
+      "feu": "rouge",
+      "fleche": "hausse",
+      "pct": 7.5,
+      "ampleur": 4.6,
+      "raisons": []
+     }
+    },
+    "base": "H12-H3",
+    "provisoire": true,
+    "partielle": false
+   },
+   "marche": {
+    "pari": "1N",
+    "phrase": "Le marché annonce : Leeds United ne gagne pas (1N)",
+    "incoherent": false,
+    "deplacement": {
+     "1": 1.84,
+     "N": -0.49,
+     "2": -1.35
+    },
+    "marge": [
+     3.22,
+     2.98
+    ]
+   },
    "score": null
   },
   {
@@ -469,5 +685,5 @@
    "score": null
   }
  ],
- "maj": "2026-12-02T15:01:01Z"
+ "maj": "2026-12-02T16:35:29Z"
 }
