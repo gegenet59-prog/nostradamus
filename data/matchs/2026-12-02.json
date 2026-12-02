@@ -28,7 +28,20 @@
     },
     "H3": {
      "prevu": "2026-12-02T15:00:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-02T15:01:01Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 6.45,
+      "N": 5.62,
+      "2": 1.43
+     },
+     "winamax": {
+      "1": 5.6,
+      "N": 5.6,
+      "2": 1.33
+     },
+     "maj_pinnacle": "2026-12-02T15:00:37Z"
     },
     "H45": {
      "prevu": "2026-12-02T17:15:00Z",
@@ -38,8 +51,52 @@
    "compos": null,
    "compos_essais": [],
    "absents": null,
-   "feux": null,
-   "marche": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "orange",
+      "fleche": "baisse",
+      "pct": -6.4,
+      "ampleur": 3.9,
+      "raisons": []
+     },
+     "N": {
+      "feu": "orange",
+      "fleche": "baisse",
+      "pct": -1.6,
+      "ampleur": 1.0,
+      "raisons": [
+       "Pinnacle et Winamax en sens opposé"
+      ]
+     },
+     "2": {
+      "feu": "orange",
+      "fleche": "hausse",
+      "pct": 2.1,
+      "ampleur": 3.4,
+      "raisons": [
+       "petite cote : mouvement plus fort qu'il n'y paraît"
+      ]
+     }
+    },
+    "base": "H12-H3",
+    "provisoire": true,
+    "partielle": false
+   },
+   "marche": {
+    "pari": "1N",
+    "phrase": "Le marché annonce : Real Madrid ne gagne pas (1N)",
+    "incoherent": false,
+    "deplacement": {
+     "1": 0.99,
+     "N": 0.31,
+     "2": -1.3
+    },
+    "marge": [
+     3.46,
+     3.23
+    ]
+   },
    "score": null
   },
   {
@@ -412,5 +469,5 @@
    "score": null
   }
  ],
- "maj": "2026-12-02T08:30:56Z"
+ "maj": "2026-12-02T15:01:01Z"
 }
