@@ -560,7 +560,63 @@
    "feux": null,
    "marche": null,
    "score": null
+  },
+  {
+   "id": "a6378d2226c38068085412dcfe6ed2c9",
+   "competition": "LIGA",
+   "coup_envoi": "2026-12-05T20:00:00Z",
+   "domicile": "Barcelona",
+   "exterieur": "Celta Vigo",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-05T08:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-05T17:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-05T19:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "0914c4bf6d6a0d17ddd946b34b4e8912",
+   "competition": "PL",
+   "coup_envoi": "2026-12-05T20:00:00Z",
+   "domicile": "Brentford",
+   "exterieur": "Manchester City",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-05T08:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-05T17:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-05T19:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
   }
  ],
- "maj": "2026-12-03T07:59:56Z"
+ "maj": "2026-12-03T17:00:05Z"
 }
