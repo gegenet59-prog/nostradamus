@@ -28,7 +28,20 @@
     },
     "H3": {
      "prevu": "2026-12-04T16:30:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-04T16:30:59Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 1.17,
+      "N": 8.48,
+      "2": 15.18
+     },
+     "winamax": {
+      "1": 1.1,
+      "N": 8.5,
+      "2": 12.5
+     },
+     "maj_pinnacle": "2026-12-04T16:30:58Z"
     },
     "H45": {
      "prevu": "2026-12-04T18:45:00Z",
@@ -38,8 +51,50 @@
    "compos": null,
    "compos_essais": [],
    "absents": null,
-   "feux": null,
-   "marche": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "orange",
+      "fleche": "hausse",
+      "pct": 1.7,
+      "ampleur": 5.3,
+      "raisons": [
+       "petite cote : mouvement plus fort qu'il n'y paraît"
+      ]
+     },
+     "N": {
+      "feu": "rouge",
+      "fleche": "baisse",
+      "pct": -10.5,
+      "ampleur": 6.4,
+      "raisons": []
+     },
+     "2": {
+      "feu": "rouge",
+      "fleche": "baisse",
+      "pct": -9.5,
+      "ampleur": 5.5,
+      "raisons": []
+     }
+    },
+    "base": "H12-H3",
+    "provisoire": true,
+    "partielle": false
+   },
+   "marche": {
+    "pari": "N2",
+    "phrase": "Le marché annonce : Bayern Munich ne gagne pas (N2)",
+    "incoherent": false,
+    "deplacement": {
+     "1": -1.74,
+     "N": 1.16,
+     "2": 0.58
+    },
+    "marge": [
+     3.46,
+     3.85
+    ]
+   },
    "score": null
   },
   {
@@ -125,5 +180,5 @@
    "score": null
   }
  ],
- "maj": "2026-12-04T08:00:54Z"
+ "maj": "2026-12-04T16:30:59Z"
 }
