@@ -1117,120 +1117,6 @@
    "score": null
   },
   {
-   "id": "fead8c029f933d58e55e0bd36236e87e",
-   "competition": "PL",
-   "coup_envoi": "2026-12-05T15:00:00Z",
-   "domicile": "Manchester United",
-   "exterieur": "Coventry City",
-   "foot": null,
-   "releves": {
-    "H12": {
-     "prevu": "2026-12-05T03:00:00Z",
-     "etat": "fait",
-     "fait_a": "2026-12-05T03:00:58Z",
-     "retard_min": 1,
-     "pinnacle": {
-      "1": 1.59,
-      "N": 4.58,
-      "2": 5.34
-     },
-     "winamax": {
-      "1": 1.49,
-      "N": 4.4,
-      "2": 4.6
-     },
-     "maj_pinnacle": "2026-12-05T03:00:53Z"
-    },
-    "H3": {
-     "prevu": "2026-12-05T12:00:00Z",
-     "etat": "fait",
-     "fait_a": "2026-12-05T12:00:54Z",
-     "retard_min": 1,
-     "pinnacle": {
-      "1": 1.6,
-      "N": 4.57,
-      "2": 5.3
-     },
-     "winamax": {
-      "1": 1.5,
-      "N": 4.5,
-      "2": 4.75
-     },
-     "maj_pinnacle": "2026-12-05T12:00:41Z"
-    },
-    "H45": {
-     "prevu": "2026-12-05T14:15:00Z",
-     "etat": "fait",
-     "fait_a": "2026-12-05T14:15:54Z",
-     "retard_min": 1,
-     "pinnacle": {
-      "1": 1.63,
-      "N": 4.23,
-      "2": 5.22
-     },
-     "winamax": {
-      "1": 1.5,
-      "N": 4.5,
-      "2": 4.75
-     },
-     "maj_pinnacle": "2026-12-05T14:15:42Z"
-    }
-   },
-   "compos": null,
-   "compos_essais": [],
-   "absents": null,
-   "feux": {
-    "issues": {
-     "1": {
-      "feu": "orange",
-      "fleche": "hausse",
-      "pct": 2.5,
-      "ampleur": 3.2,
-      "raisons": [
-       "petite cote : mouvement plus fort qu'il n'y paraît"
-      ]
-     },
-     "N": {
-      "feu": "rouge",
-      "fleche": "baisse",
-      "pct": -7.6,
-      "ampleur": 5.2,
-      "raisons": [
-       "Pinnacle et Winamax en sens opposé",
-       "plus de 4 % entre H-3 et H-45"
-      ]
-     },
-     "2": {
-      "feu": "orange",
-      "fleche": "baisse",
-      "pct": -2.2,
-      "ampleur": 1.4,
-      "raisons": [
-       "Pinnacle et Winamax en sens opposé"
-      ]
-     }
-    },
-    "base": "H12-H45",
-    "provisoire": false,
-    "partielle": false
-   },
-   "marche": {
-    "pari": "N2",
-    "phrase": "Le marché annonce : Manchester United ne gagne pas (N2)",
-    "incoherent": false,
-    "deplacement": {
-     "1": -1.89,
-     "N": 1.59,
-     "2": 0.29
-    },
-    "marge": [
-     3.45,
-     4.15
-    ]
-   },
-   "score": null
-  },
-  {
    "id": "188e30796d25595e117480df1cfb19b8",
    "competition": "LIGA",
    "coup_envoi": "2026-12-05T15:15:00Z",
@@ -1444,6 +1330,120 @@
     "marge": [
      3.53,
      3.09
+    ]
+   },
+   "score": null
+  },
+  {
+   "id": "fead8c029f933d58e55e0bd36236e87e",
+   "competition": "PL",
+   "coup_envoi": "2026-12-05T16:37:00Z",
+   "domicile": "Manchester United",
+   "exterieur": "Coventry City",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-05T03:00:00Z",
+     "etat": "fait",
+     "fait_a": "2026-12-05T03:00:58Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 1.59,
+      "N": 4.58,
+      "2": 5.34
+     },
+     "winamax": {
+      "1": 1.49,
+      "N": 4.4,
+      "2": 4.6
+     },
+     "maj_pinnacle": "2026-12-05T03:00:53Z"
+    },
+    "H3": {
+     "prevu": "2026-12-05T12:00:00Z",
+     "etat": "fait",
+     "fait_a": "2026-12-05T12:00:54Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 1.6,
+      "N": 4.57,
+      "2": 5.3
+     },
+     "winamax": {
+      "1": 1.5,
+      "N": 4.5,
+      "2": 4.75
+     },
+     "maj_pinnacle": "2026-12-05T12:00:41Z"
+    },
+    "H45": {
+     "prevu": "2026-12-05T14:15:00Z",
+     "etat": "fait",
+     "fait_a": "2026-12-05T14:15:54Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 1.63,
+      "N": 4.23,
+      "2": 5.22
+     },
+     "winamax": {
+      "1": 1.5,
+      "N": 4.5,
+      "2": 4.75
+     },
+     "maj_pinnacle": "2026-12-05T14:15:42Z"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "orange",
+      "fleche": "hausse",
+      "pct": 2.5,
+      "ampleur": 3.2,
+      "raisons": [
+       "petite cote : mouvement plus fort qu'il n'y paraît"
+      ]
+     },
+     "N": {
+      "feu": "rouge",
+      "fleche": "baisse",
+      "pct": -7.6,
+      "ampleur": 5.2,
+      "raisons": [
+       "Pinnacle et Winamax en sens opposé",
+       "plus de 4 % entre H-3 et H-45"
+      ]
+     },
+     "2": {
+      "feu": "orange",
+      "fleche": "baisse",
+      "pct": -2.2,
+      "ampleur": 1.4,
+      "raisons": [
+       "Pinnacle et Winamax en sens opposé"
+      ]
+     }
+    },
+    "base": "H12-H45",
+    "provisoire": false,
+    "partielle": false
+   },
+   "marche": {
+    "pari": "N2",
+    "phrase": "Le marché annonce : Manchester United ne gagne pas (N2)",
+    "incoherent": false,
+    "deplacement": {
+     "1": -1.89,
+     "N": 1.59,
+     "2": 0.29
+    },
+    "marge": [
+     3.45,
+     4.15
     ]
    },
    "score": null
@@ -2342,5 +2342,5 @@
    "score": null
   }
  ],
- "maj": "2026-12-05T17:00:55Z"
+ "maj": "2026-12-05T17:35:55Z"
 }
