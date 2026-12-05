@@ -172,12 +172,12 @@
    "texte": "API-Football : matchs du 2026-11-28 indisponibles (Your account is suspended, check on https://dashboard.api-football.com.)"
   }
  ],
- "planning_fait_a": "2026-12-04T23:28:14Z",
- "dernier_passage_utile": "2026-12-05T04:15:55Z",
+ "planning_fait_a": "2026-12-05T05:29:55Z",
+ "dernier_passage_utile": "2026-12-05T05:29:55Z",
  "reveil": {
-  "dernier": "2026-12-05T04:15:00Z",
+  "dernier": "2026-12-05T05:15:00Z",
   "muet": false,
-  "verifie_a": "2026-12-05T04:15:55Z"
+  "verifie_a": "2026-12-05T05:29:55Z"
  },
  "scores_odds": {}
 }
