@@ -1332,7 +1332,12 @@
      3.09
     ]
    },
-   "score": null
+   "score": {
+    "domicile": 1,
+    "exterieur": 1,
+    "issue": "N",
+    "statut": "FT"
+   }
   },
   {
    "id": "fead8c029f933d58e55e0bd36236e87e",
@@ -2342,5 +2347,5 @@
    "score": null
   }
  ],
- "maj": "2026-12-05T17:35:55Z"
+ "maj": "2026-12-05T18:15:58Z"
 }
