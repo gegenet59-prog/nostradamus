@@ -1254,7 +1254,20 @@
     },
     "H45": {
      "prevu": "2026-12-05T14:30:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-05T14:30:57Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 1.85,
+      "N": 3.83,
+      "2": 4.4
+     },
+     "winamax": {
+      "1": 1.72,
+      "N": 3.6,
+      "2": 3.9
+     },
+     "maj_pinnacle": "2026-12-05T14:30:43Z"
     }
    },
    "compos": null,
@@ -1264,42 +1277,42 @@
     "issues": {
      "1": {
       "feu": "vert",
-      "fleche": "stable",
-      "pct": 0.0,
-      "ampleur": 0.0,
+      "fleche": "hausse",
+      "pct": 2.2,
+      "ampleur": 2.4,
       "raisons": []
      },
      "N": {
       "feu": "vert",
-      "fleche": "hausse",
-      "pct": 0.8,
-      "ampleur": 0.5,
+      "fleche": "baisse",
+      "pct": -1.8,
+      "ampleur": 1.2,
       "raisons": []
      },
      "2": {
       "feu": "vert",
-      "fleche": "hausse",
-      "pct": 0.4,
-      "ampleur": 0.3,
+      "fleche": "baisse",
+      "pct": -2.0,
+      "ampleur": 1.3,
       "raisons": []
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
-    "pari": null,
-    "phrase": "Le marché annonce : pas de mouvement net",
+    "pari": "N2",
+    "phrase": "Le marché annonce : Rayo Vallecano ne gagne pas (N2)",
     "incoherent": false,
     "deplacement": {
-     "1": 0.15,
-     "N": -0.12,
-     "2": -0.03
+     "1": -1.02,
+     "N": 0.52,
+     "2": 0.5
     },
     "marge": [
      3.16,
-     2.87
+     2.89
     ]
    },
    "score": null
@@ -1425,7 +1438,20 @@
     },
     "H3": {
      "prevu": "2026-12-05T14:30:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-05T14:30:57Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 2.08,
+      "N": 4.08,
+      "2": 3.35
+     },
+     "winamax": {
+      "1": 1.92,
+      "N": 3.8,
+      "2": 3.0
+     },
+     "maj_pinnacle": "2026-12-05T14:30:43Z"
     },
     "H45": {
      "prevu": "2026-12-05T16:45:00Z",
@@ -1435,8 +1461,48 @@
    "compos": null,
    "compos_essais": [],
    "absents": null,
-   "feux": null,
-   "marche": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "vert",
+      "fleche": "baisse",
+      "pct": -1.4,
+      "ampleur": 1.3,
+      "raisons": []
+     },
+     "N": {
+      "feu": "orange",
+      "fleche": "hausse",
+      "pct": 3.6,
+      "ampleur": 2.3,
+      "raisons": []
+     },
+     "2": {
+      "feu": "vert",
+      "fleche": "hausse",
+      "pct": 1.5,
+      "ampleur": 1.1,
+      "raisons": []
+     }
+    },
+    "base": "H12-H3",
+    "provisoire": true,
+    "partielle": false
+   },
+   "marche": {
+    "pari": null,
+    "phrase": "Le marché annonce : pas de mouvement net",
+    "incoherent": false,
+    "deplacement": {
+     "1": 0.95,
+     "N": -0.7,
+     "2": -0.26
+    },
+    "marge": [
+     3.08,
+     2.44
+    ]
+   },
    "score": null
   },
   {
@@ -1466,7 +1532,20 @@
     },
     "H3": {
      "prevu": "2026-12-05T14:30:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-05T14:30:57Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 2.07,
+      "N": 4.12,
+      "2": 3.35
+     },
+     "winamax": {
+      "1": 1.9,
+      "N": 3.9,
+      "2": 3.0
+     },
+     "maj_pinnacle": "2026-12-05T14:30:43Z"
     },
     "H45": {
      "prevu": "2026-12-05T16:45:00Z",
@@ -1476,8 +1555,48 @@
    "compos": null,
    "compos_essais": [],
    "absents": null,
-   "feux": null,
-   "marche": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "orange",
+      "fleche": "hausse",
+      "pct": 6.2,
+      "ampleur": 5.9,
+      "raisons": []
+     },
+     "N": {
+      "feu": "orange",
+      "fleche": "baisse",
+      "pct": -3.3,
+      "ampleur": 2.2,
+      "raisons": []
+     },
+     "2": {
+      "feu": "orange",
+      "fleche": "baisse",
+      "pct": -4.8,
+      "ampleur": 3.5,
+      "raisons": []
+     }
+    },
+    "base": "H12-H3",
+    "provisoire": true,
+    "partielle": false
+   },
+   "marche": {
+    "pari": "N2",
+    "phrase": "Le marché annonce : Villarreal ne gagne pas (N2)",
+    "incoherent": false,
+    "deplacement": {
+     "1": -2.55,
+     "N": 0.94,
+     "2": 1.6
+    },
+    "marge": [
+     3.17,
+     2.43
+    ]
+   },
    "score": null
   },
   {
@@ -1507,7 +1626,20 @@
     },
     "H3": {
      "prevu": "2026-12-05T14:30:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-05T14:30:57Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 3.37,
+      "N": 3.32,
+      "2": 2.34
+     },
+     "winamax": {
+      "1": 2.95,
+      "N": 3.2,
+      "2": 2.15
+     },
+     "maj_pinnacle": "2026-12-05T14:30:53Z"
     },
     "H45": {
      "prevu": "2026-12-05T16:45:00Z",
@@ -1517,8 +1649,48 @@
    "compos": null,
    "compos_essais": [],
    "absents": null,
-   "feux": null,
-   "marche": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "rouge",
+      "fleche": "hausse",
+      "pct": 7.7,
+      "ampleur": 5.4,
+      "raisons": []
+     },
+     "N": {
+      "feu": "vert",
+      "fleche": "baisse",
+      "pct": -0.9,
+      "ampleur": 0.6,
+      "raisons": []
+     },
+     "2": {
+      "feu": "orange",
+      "fleche": "baisse",
+      "pct": -3.7,
+      "ampleur": 3.2,
+      "raisons": []
+     }
+    },
+    "base": "H12-H3",
+    "provisoire": true,
+    "partielle": false
+   },
+   "marche": {
+    "pari": "N2",
+    "phrase": "Le marché annonce : Nottingham Forest ne gagne pas (N2)",
+    "incoherent": false,
+    "deplacement": {
+     "1": -2.09,
+     "N": 0.38,
+     "2": 1.71
+    },
+    "marge": [
+     2.95,
+     2.53
+    ]
+   },
    "score": null
   },
   {
@@ -1768,5 +1940,5 @@
    "score": null
   }
  ],
- "maj": "2026-12-05T14:15:54Z"
+ "maj": "2026-12-05T14:30:57Z"
 }
