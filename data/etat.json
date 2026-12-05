@@ -1,8 +1,8 @@
 {
  "odds": {
   "mode": "complet",
-  "reste": 440,
-  "maj": "2026-12-05T10:00:54Z",
+  "reste": 439,
+  "maj": "2026-12-05T11:30:59Z",
   "jours": {
    "2026-11-23": 363,
    "2026-11-24": 350,
@@ -16,7 +16,7 @@
    "2026-12-02": 478,
    "2026-12-03": 471,
    "2026-12-04": 454,
-   "2026-12-05": 440
+   "2026-12-05": 439
   }
  },
  "foot": {
@@ -172,12 +172,12 @@
    "texte": "API-Football : matchs du 2026-11-28 indisponibles (Your account is suspended, check on https://dashboard.api-football.com.)"
   }
  ],
- "planning_fait_a": "2026-12-05T05:29:55Z",
- "dernier_passage_utile": "2026-12-05T11:15:53Z",
+ "planning_fait_a": "2026-12-05T11:30:59Z",
+ "dernier_passage_utile": "2026-12-05T11:30:59Z",
  "reveil": {
-  "dernier": "2026-12-05T11:15:00Z",
+  "dernier": "2026-12-05T11:30:00Z",
   "muet": false,
-  "verifie_a": "2026-12-05T11:15:53Z"
+  "verifie_a": "2026-12-05T11:30:59Z"
  },
  "scores_odds": {}
 }
