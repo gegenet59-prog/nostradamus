@@ -1144,7 +1144,20 @@
     },
     "H45": {
      "prevu": "2026-12-06T19:00:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-06T19:00:58Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 2.07,
+      "N": 3.71,
+      "2": 3.65
+     },
+     "winamax": {
+      "1": 1.96,
+      "N": 3.6,
+      "2": 3.35
+     },
+     "maj_pinnacle": "2026-12-06T19:00:55Z"
     }
    },
    "compos": null,
@@ -1162,20 +1175,22 @@
      "N": {
       "feu": "vert",
       "fleche": "hausse",
-      "pct": 0.3,
-      "ampleur": 0.2,
+      "pct": 1.1,
+      "ampleur": 0.7,
       "raisons": []
      },
      "2": {
-      "feu": "vert",
+      "feu": "orange",
       "fleche": "baisse",
-      "pct": -0.3,
-      "ampleur": 0.2,
-      "raisons": []
+      "pct": -1.1,
+      "ampleur": 0.7,
+      "raisons": [
+       "Pinnacle et Winamax en sens opposé"
+      ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
@@ -1184,8 +1199,8 @@
     "incoherent": false,
     "deplacement": {
      "1": -0.24,
-     "N": 0.05,
-     "2": 0.19
+     "N": -0.17,
+     "2": 0.41
     },
     "marge": [
      3.13,
@@ -1289,5 +1304,5 @@
    "score": null
   }
  ],
- "maj": "2026-12-06T17:00:58Z"
+ "maj": "2026-12-06T19:00:58Z"
 }
