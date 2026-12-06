@@ -56,7 +56,203 @@
    "feux": null,
    "marche": null,
    "score": null
+  },
+  {
+   "id": "9aeb221243f84003c1857479e76c7c09",
+   "competition": "LDC",
+   "coup_envoi": "2026-12-08T20:00:00Z",
+   "domicile": "AEK Athens",
+   "exterieur": "Galatasaray",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-08T08:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-08T17:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-08T19:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "c9c3058395e023c35505d79c505f7c23",
+   "competition": "LDC",
+   "coup_envoi": "2026-12-08T20:00:00Z",
+   "domicile": "AS Roma",
+   "exterieur": "Sporting Lisbon",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-08T08:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-08T17:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-08T19:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "c37eddcccf96c6e365db48d92361243e",
+   "competition": "LDC",
+   "coup_envoi": "2026-12-08T20:00:00Z",
+   "domicile": "Aston Villa",
+   "exterieur": "Paris Saint Germain",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-08T08:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-08T17:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-08T19:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "2f13c5da1a2d2a94e4ceb59feca66992",
+   "competition": "LDC",
+   "coup_envoi": "2026-12-08T20:00:00Z",
+   "domicile": "Barcelona",
+   "exterieur": "Manchester City",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-08T08:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-08T17:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-08T19:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "87632464088d5ba058a6778feb2dc1a7",
+   "competition": "LDC",
+   "coup_envoi": "2026-12-08T20:00:00Z",
+   "domicile": "Bayern Munich",
+   "exterieur": "Slavia Praha",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-08T08:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-08T17:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-08T19:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "afc6d69dfe736e86d3cab235f91c2c27",
+   "competition": "LDC",
+   "coup_envoi": "2026-12-08T20:00:00Z",
+   "domicile": "Manchester United",
+   "exterieur": "RB Leipzig",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-08T08:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-08T17:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-08T19:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "be2b45def43d95fa2344420b4290e22c",
+   "competition": "LDC",
+   "coup_envoi": "2026-12-08T20:00:00Z",
+   "domicile": "Napoli",
+   "exterieur": "Club Brugge",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-08T08:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-08T17:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-08T19:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
   }
  ],
- "maj": "2026-12-06T07:44:54Z"
+ "maj": "2026-12-06T13:44:57Z"
 }
