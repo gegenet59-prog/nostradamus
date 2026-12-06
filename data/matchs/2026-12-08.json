@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-08",
+ "matchs": [
+  {
+   "id": "85c1782488b30523109ebc391efbd6b0",
+   "competition": "LDC",
+   "coup_envoi": "2026-12-08T17:45:00Z",
+   "domicile": "Viking FK",
+   "exterieur": "Feyenoord",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-08T05:45:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-08T14:45:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-08T17:00:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "0e4ac9baa85b97d437b08b2f6a66e633",
+   "competition": "LDC",
+   "coup_envoi": "2026-12-08T17:45:00Z",
+   "domicile": "Villarreal",
+   "exterieur": "Sabah FK",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-08T05:45:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-08T14:45:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-08T17:00:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  }
+ ],
+ "maj": "2026-12-06T07:44:54Z"
+}
