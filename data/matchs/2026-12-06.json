@@ -28,7 +28,20 @@
     },
     "H3": {
      "prevu": "2026-12-06T10:00:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-06T10:00:01Z",
+     "retard_min": 0,
+     "pinnacle": {
+      "1": 2.0,
+      "N": 3.45,
+      "2": 4.26
+     },
+     "winamax": {
+      "1": 1.84,
+      "N": 3.3,
+      "2": 3.75
+     },
+     "maj_pinnacle": "2026-12-06T09:59:42Z"
     },
     "H45": {
      "prevu": "2026-12-06T12:15:00Z",
@@ -38,8 +51,50 @@
    "compos": null,
    "compos_essais": [],
    "absents": null,
-   "feux": null,
-   "marche": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "vert",
+      "fleche": "baisse",
+      "pct": -1.5,
+      "ampleur": 1.4,
+      "raisons": []
+     },
+     "N": {
+      "feu": "orange",
+      "fleche": "baisse",
+      "pct": -2.8,
+      "ampleur": 2.0,
+      "raisons": [
+       "Pinnacle et Winamax en sens opposé"
+      ]
+     },
+     "2": {
+      "feu": "rouge",
+      "fleche": "hausse",
+      "pct": 9.8,
+      "ampleur": 6.3,
+      "raisons": []
+     }
+    },
+    "base": "H12-H3",
+    "provisoire": true,
+    "partielle": false
+   },
+   "marche": {
+    "pari": "1N",
+    "phrase": "Le marché annonce : Elche CF ne gagne pas (1N)",
+    "incoherent": false,
+    "deplacement": {
+     "1": 1.07,
+     "N": 0.99,
+     "2": -2.06
+    },
+    "marge": [
+     3.2,
+     2.46
+    ]
+   },
    "score": null
   },
   {
@@ -494,5 +549,5 @@
    "score": null
   }
  ],
- "maj": "2026-12-06T08:00:54Z"
+ "maj": "2026-12-06T10:00:01Z"
 }
