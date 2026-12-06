@@ -708,7 +708,20 @@
     },
     "H45": {
      "prevu": "2026-12-06T15:30:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-06T15:30:58Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 1.99,
+      "N": 3.93,
+      "2": 3.71
+     },
+     "winamax": {
+      "1": 1.86,
+      "N": 3.65,
+      "2": 3.25
+     },
+     "maj_pinnacle": "2026-12-06T15:30:46Z"
     }
    },
    "compos": null,
@@ -717,11 +730,13 @@
    "feux": {
     "issues": {
      "1": {
-      "feu": "vert",
-      "fleche": "hausse",
-      "pct": 0.5,
-      "ampleur": 0.5,
-      "raisons": []
+      "feu": "rouge",
+      "fleche": "baisse",
+      "pct": -3.9,
+      "ampleur": 3.8,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      },
      "N": {
       "feu": "vert",
@@ -731,29 +746,31 @@
       "raisons": []
      },
      "2": {
-      "feu": "vert",
-      "fleche": "baisse",
-      "pct": -0.6,
-      "ampleur": 0.4,
-      "raisons": []
+      "feu": "rouge",
+      "fleche": "hausse",
+      "pct": 6.6,
+      "ampleur": 4.5,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
-    "pari": null,
-    "phrase": "Le marché annonce : pas de mouvement net",
+    "pari": "1",
+    "phrase": "Le marché annonce : Rennes gagne (1)",
     "incoherent": false,
     "deplacement": {
-     "1": 0.11,
-     "N": -0.47,
-     "2": 0.36
+     "1": 2.12,
+     "N": -0.52,
+     "2": -1.6
     },
     "marge": [
      3.15,
-     2.42
+     2.65
     ]
    },
    "score": null
@@ -1123,5 +1140,5 @@
    "score": null
   }
  ],
- "maj": "2026-12-06T14:30:57Z"
+ "maj": "2026-12-06T15:30:58Z"
 }
