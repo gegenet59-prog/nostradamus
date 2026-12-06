@@ -124,7 +124,20 @@
     },
     "H3": {
      "prevu": "2026-12-06T11:00:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-06T11:00:54Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 3.74,
+      "N": 3.56,
+      "2": 2.1
+     },
+     "winamax": {
+      "1": 3.35,
+      "N": 3.45,
+      "2": 1.9
+     },
+     "maj_pinnacle": "2026-12-06T11:00:39Z"
     },
     "H45": {
      "prevu": "2026-12-06T13:15:00Z",
@@ -134,8 +147,48 @@
    "compos": null,
    "compos_essais": [],
    "absents": null,
-   "feux": null,
-   "marche": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "vert",
+      "fleche": "baisse",
+      "pct": -0.3,
+      "ampleur": 0.2,
+      "raisons": []
+     },
+     "N": {
+      "feu": "orange",
+      "fleche": "baisse",
+      "pct": -4.8,
+      "ampleur": 3.4,
+      "raisons": []
+     },
+     "2": {
+      "feu": "orange",
+      "fleche": "hausse",
+      "pct": 4.5,
+      "ampleur": 4.2,
+      "raisons": []
+     }
+    },
+    "base": "H12-H3",
+    "provisoire": true,
+    "partielle": false
+   },
+   "marche": {
+    "pari": "1N",
+    "phrase": "Le marché annonce : Lyon ne gagne pas (1N)",
+    "incoherent": false,
+    "deplacement": {
+     "1": 0.25,
+     "N": 1.5,
+     "2": -1.75
+    },
+    "marge": [
+     3.16,
+     2.45
+    ]
+   },
    "score": null
   },
   {
@@ -165,7 +218,20 @@
     },
     "H3": {
      "prevu": "2026-12-06T11:00:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-06T11:00:54Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 2.47,
+      "N": 3.28,
+      "2": 3.18
+     },
+     "winamax": {
+      "1": 2.2,
+      "N": 3.15,
+      "2": 2.9
+     },
+     "maj_pinnacle": "2026-12-06T11:00:51Z"
     },
     "H45": {
      "prevu": "2026-12-06T13:15:00Z",
@@ -175,8 +241,48 @@
    "compos": null,
    "compos_essais": [],
    "absents": null,
-   "feux": null,
-   "marche": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "vert",
+      "fleche": "hausse",
+      "pct": 2.9,
+      "ampleur": 2.4,
+      "raisons": []
+     },
+     "N": {
+      "feu": "orange",
+      "fleche": "baisse",
+      "pct": -4.7,
+      "ampleur": 3.4,
+      "raisons": []
+     },
+     "2": {
+      "feu": "vert",
+      "fleche": "hausse",
+      "pct": 2.6,
+      "ampleur": 1.9,
+      "raisons": []
+     }
+    },
+    "base": "H12-H3",
+    "provisoire": true,
+    "partielle": false
+   },
+   "marche": {
+    "pari": "N",
+    "phrase": "Le marché annonce : match nul (N)",
+    "incoherent": false,
+    "deplacement": {
+     "1": -0.93,
+     "N": 1.54,
+     "2": -0.62
+    },
+    "marge": [
+     2.99,
+     2.42
+    ]
+   },
    "score": null
   },
   {
@@ -206,7 +312,20 @@
     },
     "H3": {
      "prevu": "2026-12-06T11:00:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-06T11:00:54Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 1.81,
+      "N": 3.62,
+      "2": 5.0
+     },
+     "winamax": {
+      "1": 1.68,
+      "N": 3.45,
+      "2": 4.3
+     },
+     "maj_pinnacle": "2026-12-06T11:00:51Z"
     },
     "H45": {
      "prevu": "2026-12-06T13:15:00Z",
@@ -216,8 +335,48 @@
    "compos": null,
    "compos_essais": [],
    "absents": null,
-   "feux": null,
-   "marche": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "vert",
+      "fleche": "hausse",
+      "pct": 0.6,
+      "ampleur": 0.6,
+      "raisons": []
+     },
+     "N": {
+      "feu": "vert",
+      "fleche": "baisse",
+      "pct": -2.7,
+      "ampleur": 1.9,
+      "raisons": []
+     },
+     "2": {
+      "feu": "orange",
+      "fleche": "hausse",
+      "pct": 4.6,
+      "ampleur": 2.8,
+      "raisons": []
+     }
+    },
+    "base": "H12-H3",
+    "provisoire": true,
+    "partielle": false
+   },
+   "marche": {
+    "pari": null,
+    "phrase": "Le marché annonce : pas de mouvement net",
+    "incoherent": false,
+    "deplacement": {
+     "1": -0.05,
+     "N": 0.84,
+     "2": -0.8
+    },
+    "marge": [
+     3.36,
+     2.87
+    ]
+   },
    "score": null
   },
   {
@@ -549,5 +708,5 @@
    "score": null
   }
  ],
- "maj": "2026-12-06T10:00:01Z"
+ "maj": "2026-12-06T11:00:54Z"
 }
