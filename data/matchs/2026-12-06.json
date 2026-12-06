@@ -819,7 +819,20 @@
     },
     "H45": {
      "prevu": "2026-12-06T15:45:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-06T15:45:54Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 3.38,
+      "N": 4.07,
+      "2": 2.06
+     },
+     "winamax": {
+      "1": 3.0,
+      "N": 3.75,
+      "2": 1.94
+     },
+     "maj_pinnacle": "2026-12-06T15:45:53Z"
     }
    },
    "compos": null,
@@ -828,29 +841,29 @@
    "feux": {
     "issues": {
      "1": {
-      "feu": "rouge",
+      "feu": "orange",
       "fleche": "baisse",
-      "pct": -7.5,
-      "ampleur": 5.6,
+      "pct": -5.6,
+      "ampleur": 4.1,
       "raisons": []
      },
      "N": {
-      "feu": "orange",
+      "feu": "rouge",
       "fleche": "baisse",
-      "pct": -6.3,
-      "ampleur": 4.3,
+      "pct": -8.1,
+      "ampleur": 5.6,
       "raisons": []
      },
      "2": {
       "feu": "rouge",
       "fleche": "hausse",
-      "pct": 9.5,
-      "ampleur": 9.3,
+      "pct": 9.0,
+      "ampleur": 8.8,
       "raisons": []
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
@@ -858,13 +871,13 @@
     "phrase": "Le marché annonce : VfB Stuttgart ne gagne pas (1N)",
     "incoherent": false,
     "deplacement": {
-     "1": 2.43,
-     "N": 1.65,
-     "2": -4.09
+     "1": 1.8,
+     "N": 2.1,
+     "2": -3.89
     },
     "marge": [
      3.42,
-     2.62
+     2.7
     ]
    },
    "score": null
@@ -913,7 +926,20 @@
     },
     "H45": {
      "prevu": "2026-12-06T15:45:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-06T15:45:54Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 4.58,
+      "N": 3.62,
+      "2": 1.88
+     },
+     "winamax": {
+      "1": 4.0,
+      "N": 3.45,
+      "2": 1.76
+     },
+     "maj_pinnacle": "2026-12-06T15:45:51Z"
     }
    },
    "compos": null,
@@ -922,43 +948,47 @@
    "feux": {
     "issues": {
      "1": {
-      "feu": "orange",
+      "feu": "rouge",
       "fleche": "hausse",
-      "pct": 3.9,
-      "ampleur": 2.5,
-      "raisons": []
+      "pct": 11.7,
+      "ampleur": 7.4,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      },
      "N": {
       "feu": "vert",
-      "fleche": "baisse",
-      "pct": -2.2,
-      "ampleur": 1.6,
+      "fleche": "hausse",
+      "pct": 0.3,
+      "ampleur": 0.2,
       "raisons": []
      },
      "2": {
-      "feu": "vert",
-      "fleche": "hausse",
-      "pct": 0.5,
-      "ampleur": 0.5,
-      "raisons": []
+      "feu": "rouge",
+      "fleche": "baisse",
+      "pct": -4.1,
+      "ampleur": 4.3,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
-    "pari": null,
-    "phrase": "Le marché annonce : pas de mouvement net",
+    "pari": "N2",
+    "phrase": "Le marché annonce : Tottenham Hotspur ne gagne pas (N2)",
     "incoherent": false,
     "deplacement": {
-     "1": -0.77,
-     "N": 0.76,
-     "2": 0.01
+     "1": -2.38,
+     "N": 0.05,
+     "2": 2.34
     },
     "marge": [
      3.11,
-     2.56
+     2.65
     ]
    },
    "score": null
@@ -1140,5 +1170,5 @@
    "score": null
   }
  ],
- "maj": "2026-12-06T15:30:58Z"
+ "maj": "2026-12-06T15:45:54Z"
 }
