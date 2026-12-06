@@ -45,7 +45,20 @@
     },
     "H45": {
      "prevu": "2026-12-06T12:15:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-06T12:15:53Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 1.88,
+      "N": 3.63,
+      "2": 4.59
+     },
+     "winamax": {
+      "1": 1.78,
+      "N": 3.45,
+      "2": 3.85
+     },
+     "maj_pinnacle": "2026-12-06T12:15:40Z"
     }
    },
    "compos": null,
@@ -54,31 +67,35 @@
    "feux": {
     "issues": {
      "1": {
-      "feu": "vert",
+      "feu": "rouge",
       "fleche": "baisse",
-      "pct": -1.5,
-      "ampleur": 1.4,
-      "raisons": []
+      "pct": -7.4,
+      "ampleur": 7.9,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      },
      "N": {
-      "feu": "orange",
-      "fleche": "baisse",
-      "pct": -2.8,
-      "ampleur": 2.0,
+      "feu": "rouge",
+      "fleche": "hausse",
+      "pct": 2.3,
+      "ampleur": 1.5,
       "raisons": [
-       "Pinnacle et Winamax en sens opposé"
+       "plus de 4 % entre H-3 et H-45"
       ]
      },
      "2": {
-      "feu": "rouge",
+      "feu": "violet",
       "fleche": "hausse",
-      "pct": 9.8,
-      "ampleur": 6.3,
-      "raisons": []
+      "pct": 18.3,
+      "ampleur": 11.5,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
@@ -86,13 +103,13 @@
     "phrase": "Le marché annonce : Elche CF ne gagne pas (1N)",
     "incoherent": false,
     "deplacement": {
-     "1": 1.07,
-     "N": 0.99,
-     "2": -2.06
+     "1": 4.15,
+     "N": -0.43,
+     "2": -3.72
     },
     "marge": [
      3.2,
-     2.46
+     2.53
     ]
    },
    "score": null
@@ -504,7 +521,20 @@
     },
     "H3": {
      "prevu": "2026-12-06T12:15:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-06T12:15:53Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 6.1,
+      "N": 4.82,
+      "2": 1.51
+     },
+     "winamax": {
+      "1": 5.5,
+      "N": 4.8,
+      "2": 1.4
+     },
+     "maj_pinnacle": "2026-12-06T12:15:40Z"
     },
     "H45": {
      "prevu": "2026-12-06T14:30:00Z",
@@ -514,8 +544,50 @@
    "compos": null,
    "compos_essais": [],
    "absents": null,
-   "feux": null,
-   "marche": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "orange",
+      "fleche": "hausse",
+      "pct": 6.6,
+      "ampleur": 3.9,
+      "raisons": []
+     },
+     "N": {
+      "feu": "orange",
+      "fleche": "baisse",
+      "pct": -1.4,
+      "ampleur": 0.9,
+      "raisons": [
+       "Pinnacle et Winamax en sens opposé"
+      ]
+     },
+     "2": {
+      "feu": "vert",
+      "fleche": "baisse",
+      "pct": -1.3,
+      "ampleur": 1.8,
+      "raisons": []
+     }
+    },
+    "base": "H12-H3",
+    "provisoire": true,
+    "partielle": false
+   },
+   "marche": {
+    "pari": "N2",
+    "phrase": "Le marché annonce : Athletic Bilbao ne gagne pas (N2)",
+    "incoherent": false,
+    "deplacement": {
+     "1": -1.07,
+     "N": 0.27,
+     "2": 0.79
+    },
+    "marge": [
+     3.29,
+     3.37
+    ]
+   },
    "score": null
   },
   {
@@ -765,5 +837,5 @@
    "score": null
   }
  ],
- "maj": "2026-12-06T11:30:59Z"
+ "maj": "2026-12-06T12:15:53Z"
 }
