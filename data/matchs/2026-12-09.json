@@ -56,7 +56,203 @@
    "feux": null,
    "marche": null,
    "score": null
+  },
+  {
+   "id": "90941f0ac4b961cf3e119d5dce65ccfa",
+   "competition": "LDC",
+   "coup_envoi": "2026-12-09T20:00:00Z",
+   "domicile": "Arsenal",
+   "exterieur": "Real Madrid",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-09T08:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-09T17:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-09T19:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "035ff956c73ea2a9700fef5aaa880268",
+   "competition": "LDC",
+   "coup_envoi": "2026-12-09T20:00:00Z",
+   "domicile": "Borussia Dortmund",
+   "exterieur": "Inter Milan",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-09T08:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-09T17:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-09T19:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "1acb765b628f5ee04071df556d5fe842",
+   "competition": "LDC",
+   "coup_envoi": "2026-12-09T20:00:00Z",
+   "domicile": "LASK",
+   "exterieur": "Fenerbahce",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-09T08:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-09T17:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-09T19:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "d4ac366d8f949adc772695474ea5487e",
+   "competition": "LDC",
+   "coup_envoi": "2026-12-09T20:00:00Z",
+   "domicile": "Liverpool",
+   "exterieur": "Porto",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-09T08:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-09T17:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-09T19:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "30e99708798a975dc6d3c7ae8f72062f",
+   "competition": "LDC",
+   "coup_envoi": "2026-12-09T20:00:00Z",
+   "domicile": "PSV Eindhoven",
+   "exterieur": "Atlético Madrid",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-09T08:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-09T17:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-09T19:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "a0b196dc9126e2ff5b24e07f0b7cbad1",
+   "competition": "LDC",
+   "coup_envoi": "2026-12-09T20:00:00Z",
+   "domicile": "RC Lens",
+   "exterieur": "Bodø/Glimt",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-09T08:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-09T17:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-09T19:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "2de9daab886f1298c62e23c7439b5a81",
+   "competition": "LDC",
+   "coup_envoi": "2026-12-09T20:00:00Z",
+   "domicile": "VfB Stuttgart",
+   "exterieur": "Lille",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-09T08:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-09T17:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-09T19:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
   }
  ],
- "maj": "2026-12-07T07:59:57Z"
+ "maj": "2026-12-07T16:59:58Z"
 }
