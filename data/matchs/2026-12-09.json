@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-09",
+ "matchs": [
+  {
+   "id": "8742d72bd33f03a724809542a766f7d4",
+   "competition": "LDC",
+   "coup_envoi": "2026-12-09T17:45:00Z",
+   "domicile": "Real Betis",
+   "exterieur": "Como",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-09T05:45:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-09T14:45:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-09T17:00:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "02ef18ded1d7ed2c53c83802f1b260a4",
+   "competition": "LDC",
+   "coup_envoi": "2026-12-09T17:45:00Z",
+   "domicile": "ŠK Slovan Bratislava",
+   "exterieur": "Shakhtar Donetsk",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-09T05:45:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-09T14:45:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-09T17:00:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  }
+ ],
+ "maj": "2026-12-07T07:59:57Z"
+}
