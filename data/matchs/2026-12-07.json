@@ -45,7 +45,20 @@
     },
     "H45": {
      "prevu": "2026-12-07T19:15:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-07T19:44:34Z",
+     "retard_min": 30,
+     "pinnacle": {
+      "1": 1.46,
+      "N": 4.73,
+      "2": 7.45
+     },
+     "winamax": {
+      "1": 1.35,
+      "N": 4.6,
+      "2": 7.0
+     },
+     "maj_pinnacle": "2026-12-07T19:44:20Z"
     }
    },
    "compos": null,
@@ -54,47 +67,49 @@
    "feux": {
     "issues": {
      "1": {
-      "feu": "orange",
+      "feu": "vert",
       "fleche": "baisse",
-      "pct": -3.4,
-      "ampleur": 5.3,
+      "pct": -1.4,
+      "ampleur": 2.0,
       "raisons": []
      },
      "N": {
       "feu": "orange",
       "fleche": "hausse",
-      "pct": 5.5,
-      "ampleur": 3.5,
+      "pct": 4.9,
+      "ampleur": 3.1,
       "raisons": []
      },
      "2": {
       "feu": "rouge",
       "fleche": "hausse",
-      "pct": 10.5,
-      "ampleur": 5.9,
-      "raisons": []
+      "pct": 1.9,
+      "ampleur": 1.1,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
-    "pari": "1",
-    "phrase": "Le marché annonce : Sevilla gagne (1)",
+    "pari": "12",
+    "phrase": "Le marché annonce : pas de match nul (12)",
     "incoherent": false,
     "deplacement": {
-     "1": 2.35,
-     "N": -1.11,
-     "2": -1.25
+     "1": 1.13,
+     "N": -0.93,
+     "2": -0.2
     },
     "marge": [
      3.42,
-     3.31
+     3.06
     ]
    },
    "score": null
   }
  ],
- "maj": "2026-12-07T17:01:04Z"
+ "maj": "2026-12-07T19:44:34Z"
 }
