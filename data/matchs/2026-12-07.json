@@ -28,7 +28,20 @@
     },
     "H3": {
      "prevu": "2026-12-07T17:00:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-07T17:01:04Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 1.43,
+      "N": 4.76,
+      "2": 8.08
+     },
+     "winamax": {
+      "1": 1.35,
+      "N": 4.6,
+      "2": 7.0
+     },
+     "maj_pinnacle": "2026-12-07T17:00:48Z"
     },
     "H45": {
      "prevu": "2026-12-07T19:15:00Z",
@@ -38,10 +51,50 @@
    "compos": null,
    "compos_essais": [],
    "absents": null,
-   "feux": null,
-   "marche": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "orange",
+      "fleche": "baisse",
+      "pct": -3.4,
+      "ampleur": 5.3,
+      "raisons": []
+     },
+     "N": {
+      "feu": "orange",
+      "fleche": "hausse",
+      "pct": 5.5,
+      "ampleur": 3.5,
+      "raisons": []
+     },
+     "2": {
+      "feu": "rouge",
+      "fleche": "hausse",
+      "pct": 10.5,
+      "ampleur": 5.9,
+      "raisons": []
+     }
+    },
+    "base": "H12-H3",
+    "provisoire": true,
+    "partielle": false
+   },
+   "marche": {
+    "pari": "1",
+    "phrase": "Le marché annonce : Sevilla gagne (1)",
+    "incoherent": false,
+    "deplacement": {
+     "1": 2.35,
+     "N": -1.11,
+     "2": -1.25
+    },
+    "marge": [
+     3.42,
+     3.31
+    ]
+   },
    "score": null
   }
  ],
- "maj": "2026-12-07T08:00:55Z"
+ "maj": "2026-12-07T17:01:04Z"
 }
