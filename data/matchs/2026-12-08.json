@@ -335,119 +335,6 @@
    "score": null
   },
   {
-   "id": "c9c3058395e023c35505d79c505f7c23",
-   "competition": "LDC",
-   "coup_envoi": "2026-12-08T20:00:00Z",
-   "domicile": "AS Roma",
-   "exterieur": "Sporting Lisbon",
-   "foot": null,
-   "releves": {
-    "H12": {
-     "prevu": "2026-12-08T08:00:00Z",
-     "etat": "fait",
-     "fait_a": "2026-12-08T08:00:55Z",
-     "retard_min": 1,
-     "pinnacle": {
-      "1": 1.54,
-      "N": 4.75,
-      "2": 5.75
-     },
-     "winamax": {
-      "1": 1.42,
-      "N": 4.7,
-      "2": 5.25
-     },
-     "maj_pinnacle": "2026-12-08T08:00:38Z"
-    },
-    "H3": {
-     "prevu": "2026-12-08T17:00:00Z",
-     "etat": "fait",
-     "fait_a": "2026-12-08T17:00:01Z",
-     "retard_min": 0,
-     "pinnacle": {
-      "1": 1.56,
-      "N": 4.67,
-      "2": 5.53
-     },
-     "winamax": {
-      "1": 1.45,
-      "N": 4.75,
-      "2": 4.9
-     },
-     "maj_pinnacle": "2026-12-08T16:59:44Z"
-    },
-    "H45": {
-     "prevu": "2026-12-08T19:15:00Z",
-     "etat": "fait",
-     "fait_a": "2026-12-08T19:15:00Z",
-     "retard_min": 0,
-     "pinnacle": {
-      "1": 1.49,
-      "N": 5.0,
-      "2": 6.25
-     },
-     "winamax": {
-      "1": 1.4,
-      "N": 5.0,
-      "2": 5.35
-     },
-     "maj_pinnacle": "2026-12-08T19:14:44Z"
-    }
-   },
-   "compos": null,
-   "compos_essais": [],
-   "absents": null,
-   "feux": {
-    "issues": {
-     "1": {
-      "feu": "rouge",
-      "fleche": "baisse",
-      "pct": -3.2,
-      "ampleur": 4.7,
-      "raisons": [
-       "plus de 4 % entre H-3 et H-45"
-      ]
-     },
-     "N": {
-      "feu": "rouge",
-      "fleche": "hausse",
-      "pct": 5.3,
-      "ampleur": 3.3,
-      "raisons": [
-       "plus de 4 % entre H-3 et H-45"
-      ]
-     },
-     "2": {
-      "feu": "rouge",
-      "fleche": "hausse",
-      "pct": 8.7,
-      "ampleur": 5.1,
-      "raisons": [
-       "plus de 4 % entre H-3 et H-45"
-      ]
-     }
-    },
-    "base": "H12-H45",
-    "provisoire": false,
-    "partielle": false
-   },
-   "marche": {
-    "pari": "1",
-    "phrase": "Le marché annonce : AS Roma gagne (1)",
-    "incoherent": false,
-    "deplacement": {
-     "1": 2.27,
-     "N": -0.97,
-     "2": -1.31
-    },
-    "marge": [
-     3.38,
-     3.11
-    ]
-   },
-   "score": null
-  },
-  {
    "id": "c37eddcccf96c6e365db48d92361243e",
    "competition": "LDC",
    "coup_envoi": "2026-12-08T20:00:00Z",
@@ -779,9 +666,122 @@
    "score": null
   },
   {
+   "id": "c9c3058395e023c35505d79c505f7c23",
+   "competition": "LDC",
+   "coup_envoi": "2026-12-08T20:01:00Z",
+   "domicile": "AS Roma",
+   "exterieur": "Sporting Lisbon",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-08T08:00:00Z",
+     "etat": "fait",
+     "fait_a": "2026-12-08T08:00:55Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 1.54,
+      "N": 4.75,
+      "2": 5.75
+     },
+     "winamax": {
+      "1": 1.42,
+      "N": 4.7,
+      "2": 5.25
+     },
+     "maj_pinnacle": "2026-12-08T08:00:38Z"
+    },
+    "H3": {
+     "prevu": "2026-12-08T17:00:00Z",
+     "etat": "fait",
+     "fait_a": "2026-12-08T17:00:01Z",
+     "retard_min": 0,
+     "pinnacle": {
+      "1": 1.56,
+      "N": 4.67,
+      "2": 5.53
+     },
+     "winamax": {
+      "1": 1.45,
+      "N": 4.75,
+      "2": 4.9
+     },
+     "maj_pinnacle": "2026-12-08T16:59:44Z"
+    },
+    "H45": {
+     "prevu": "2026-12-08T19:15:00Z",
+     "etat": "fait",
+     "fait_a": "2026-12-08T19:15:00Z",
+     "retard_min": 0,
+     "pinnacle": {
+      "1": 1.49,
+      "N": 5.0,
+      "2": 6.25
+     },
+     "winamax": {
+      "1": 1.4,
+      "N": 5.0,
+      "2": 5.35
+     },
+     "maj_pinnacle": "2026-12-08T19:14:44Z"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "rouge",
+      "fleche": "baisse",
+      "pct": -3.2,
+      "ampleur": 4.7,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
+     },
+     "N": {
+      "feu": "rouge",
+      "fleche": "hausse",
+      "pct": 5.3,
+      "ampleur": 3.3,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
+     },
+     "2": {
+      "feu": "rouge",
+      "fleche": "hausse",
+      "pct": 8.7,
+      "ampleur": 5.1,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
+     }
+    },
+    "base": "H12-H45",
+    "provisoire": false,
+    "partielle": false
+   },
+   "marche": {
+    "pari": "1",
+    "phrase": "Le marché annonce : AS Roma gagne (1)",
+    "incoherent": false,
+    "deplacement": {
+     "1": 2.27,
+     "N": -0.97,
+     "2": -1.31
+    },
+    "marge": [
+     3.38,
+     3.11
+    ]
+   },
+   "score": null
+  },
+  {
    "id": "afc6d69dfe736e86d3cab235f91c2c27",
    "competition": "LDC",
-   "coup_envoi": "2026-12-08T20:00:00Z",
+   "coup_envoi": "2026-12-08T20:01:00Z",
    "domicile": "Manchester United",
    "exterieur": "RB Leipzig",
    "foot": null,
@@ -890,7 +890,7 @@
   {
    "id": "be2b45def43d95fa2344420b4290e22c",
    "competition": "LDC",
-   "coup_envoi": "2026-12-08T20:00:00Z",
+   "coup_envoi": "2026-12-08T20:01:00Z",
    "domicile": "Napoli",
    "exterieur": "Club Brugge",
    "foot": null,
@@ -999,5 +999,5 @@
    "score": null
   }
  ],
- "maj": "2026-12-08T19:15:00Z"
+ "maj": "2026-12-08T20:52:38Z"
 }
