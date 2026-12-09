@@ -28,7 +28,20 @@
     },
     "H3": {
      "prevu": "2026-12-09T14:45:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-09T14:46:58Z",
+     "retard_min": 2,
+     "pinnacle": {
+      "1": 2.73,
+      "N": 3.77,
+      "2": 2.54
+     },
+     "winamax": {
+      "1": 2.5,
+      "N": 3.75,
+      "2": 2.35
+     },
+     "maj_pinnacle": "2026-12-09T14:46:47Z"
     },
     "H45": {
      "prevu": "2026-12-09T17:00:00Z",
@@ -38,8 +51,50 @@
    "compos": null,
    "compos_essais": [],
    "absents": null,
-   "feux": null,
-   "marche": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "rouge",
+      "fleche": "hausse",
+      "pct": 7.1,
+      "ampleur": 5.5,
+      "raisons": []
+     },
+     "N": {
+      "feu": "orange",
+      "fleche": "baisse",
+      "pct": -2.8,
+      "ampleur": 1.9,
+      "raisons": [
+       "Pinnacle et Winamax en sens opposé"
+      ]
+     },
+     "2": {
+      "feu": "orange",
+      "fleche": "baisse",
+      "pct": -3.4,
+      "ampleur": 2.8,
+      "raisons": []
+     }
+    },
+    "base": "H12-H3",
+    "provisoire": true,
+    "partielle": false
+   },
+   "marche": {
+    "pari": "N2",
+    "phrase": "Le marché annonce : Real Betis ne gagne pas (N2)",
+    "incoherent": false,
+    "deplacement": {
+     "1": -2.34,
+     "N": 0.85,
+     "2": 1.49
+    },
+    "marge": [
+     3.01,
+     2.53
+    ]
+   },
    "score": null
   },
   {
@@ -69,7 +124,20 @@
     },
     "H3": {
      "prevu": "2026-12-09T14:45:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-09T14:46:58Z",
+     "retard_min": 2,
+     "pinnacle": {
+      "1": 5.54,
+      "N": 3.98,
+      "2": 1.65
+     },
+     "winamax": {
+      "1": 5.25,
+      "N": 4.0,
+      "2": 1.55
+     },
+     "maj_pinnacle": "2026-12-09T14:46:47Z"
     },
     "H45": {
      "prevu": "2026-12-09T17:00:00Z",
@@ -79,8 +147,50 @@
    "compos": null,
    "compos_essais": [],
    "absents": null,
-   "feux": null,
-   "marche": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "rouge",
+      "fleche": "hausse",
+      "pct": 10.1,
+      "ampleur": 6.1,
+      "raisons": []
+     },
+     "N": {
+      "feu": "orange",
+      "fleche": "baisse",
+      "pct": -3.4,
+      "ampleur": 2.3,
+      "raisons": [
+       "Pinnacle et Winamax en sens opposé"
+      ]
+     },
+     "2": {
+      "feu": "vert",
+      "fleche": "baisse",
+      "pct": -2.4,
+      "ampleur": 2.9,
+      "raisons": []
+     }
+    },
+    "base": "H12-H3",
+    "provisoire": true,
+    "partielle": false
+   },
+   "marche": {
+    "pari": "N2",
+    "phrase": "Le marché annonce : ŠK Slovan Bratislava ne gagne pas (N2)",
+    "incoherent": false,
+    "deplacement": {
+     "1": -1.85,
+     "N": 0.72,
+     "2": 1.13
+    },
+    "marge": [
+     3.32,
+     3.78
+    ]
+   },
    "score": null
   },
   {
@@ -371,5 +481,5 @@
    "score": null
   }
  ],
- "maj": "2026-12-09T08:00:57Z"
+ "maj": "2026-12-09T14:46:58Z"
 }
