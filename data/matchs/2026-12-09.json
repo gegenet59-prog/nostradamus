@@ -45,7 +45,20 @@
     },
     "H45": {
      "prevu": "2026-12-09T17:00:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-09T17:01:03Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 2.88,
+      "N": 3.8,
+      "2": 2.41
+     },
+     "winamax": {
+      "1": 2.6,
+      "N": 3.6,
+      "2": 2.35
+     },
+     "maj_pinnacle": "2026-12-09T17:00:55Z"
     }
    },
    "compos": null,
@@ -56,29 +69,31 @@
      "1": {
       "feu": "rouge",
       "fleche": "hausse",
-      "pct": 7.1,
-      "ampleur": 5.5,
-      "raisons": []
-     },
-     "N": {
-      "feu": "orange",
-      "fleche": "baisse",
-      "pct": -2.8,
-      "ampleur": 1.9,
+      "pct": 12.9,
+      "ampleur": 10.0,
       "raisons": [
-       "Pinnacle et Winamax en sens opposé"
+       "plus de 4 % entre H-3 et H-45"
       ]
      },
-     "2": {
-      "feu": "orange",
+     "N": {
+      "feu": "vert",
       "fleche": "baisse",
-      "pct": -3.4,
-      "ampleur": 2.8,
+      "pct": -2.1,
+      "ampleur": 1.4,
       "raisons": []
+     },
+     "2": {
+      "feu": "rouge",
+      "fleche": "baisse",
+      "pct": -8.4,
+      "ampleur": 7.4,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
@@ -86,9 +101,9 @@
     "phrase": "Le marché annonce : Real Betis ne gagne pas (N2)",
     "incoherent": false,
     "deplacement": {
-     "1": -2.34,
-     "N": 0.85,
-     "2": 1.49
+     "1": -4.2,
+     "N": 0.65,
+     "2": 3.56
     },
     "marge": [
      3.01,
@@ -141,7 +156,20 @@
     },
     "H45": {
      "prevu": "2026-12-09T17:00:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-09T17:01:03Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 6.0,
+      "N": 4.1,
+      "2": 1.61
+     },
+     "winamax": {
+      "1": 5.4,
+      "N": 4.0,
+      "2": 1.54
+     },
+     "maj_pinnacle": "2026-12-09T17:00:55Z"
     }
    },
    "compos": null,
@@ -150,31 +178,31 @@
    "feux": {
     "issues": {
      "1": {
-      "feu": "rouge",
+      "feu": "violet",
       "fleche": "hausse",
-      "pct": 10.1,
-      "ampleur": 6.1,
-      "raisons": []
-     },
-     "N": {
-      "feu": "orange",
-      "fleche": "baisse",
-      "pct": -3.4,
-      "ampleur": 2.3,
+      "pct": 19.3,
+      "ampleur": 11.3,
       "raisons": [
-       "Pinnacle et Winamax en sens opposé"
+       "plus de 4 % entre H-3 et H-45"
       ]
      },
-     "2": {
+     "N": {
       "feu": "vert",
       "fleche": "baisse",
-      "pct": -2.4,
-      "ampleur": 2.9,
+      "pct": -0.5,
+      "ampleur": 0.3,
+      "raisons": []
+     },
+     "2": {
+      "feu": "orange",
+      "fleche": "baisse",
+      "pct": -4.7,
+      "ampleur": 6.0,
       "raisons": []
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
@@ -182,13 +210,13 @@
     "phrase": "Le marché annonce : ŠK Slovan Bratislava ne gagne pas (N2)",
     "incoherent": false,
     "deplacement": {
-     "1": -1.85,
-     "N": 0.72,
-     "2": 1.13
+     "1": -3.09,
+     "N": 0.15,
+     "2": 2.94
     },
     "marge": [
      3.32,
-     3.78
+     3.17
     ]
    },
    "score": null
@@ -220,7 +248,20 @@
     },
     "H3": {
      "prevu": "2026-12-09T17:00:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-09T17:01:03Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 2.28,
+      "N": 3.91,
+      "2": 2.97
+     },
+     "winamax": {
+      "1": 2.15,
+      "N": 3.9,
+      "2": 2.75
+     },
+     "maj_pinnacle": "2026-12-09T17:00:55Z"
     },
     "H45": {
      "prevu": "2026-12-09T19:15:00Z",
@@ -230,8 +271,48 @@
    "compos": null,
    "compos_essais": [],
    "absents": null,
-   "feux": null,
-   "marche": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "vert",
+      "fleche": "baisse",
+      "pct": -1.7,
+      "ampleur": 1.5,
+      "raisons": []
+     },
+     "N": {
+      "feu": "vert",
+      "fleche": "hausse",
+      "pct": 1.6,
+      "ampleur": 1.0,
+      "raisons": []
+     },
+     "2": {
+      "feu": "vert",
+      "fleche": "hausse",
+      "pct": 1.4,
+      "ampleur": 1.0,
+      "raisons": []
+     }
+    },
+    "base": "H12-H3",
+    "provisoire": true,
+    "partielle": false
+   },
+   "marche": {
+    "pari": null,
+    "phrase": "Le marché annonce : pas de mouvement net",
+    "incoherent": false,
+    "deplacement": {
+     "1": 0.77,
+     "N": -0.36,
+     "2": -0.41
+    },
+    "marge": [
+     3.21,
+     3.11
+    ]
+   },
    "score": null
   },
   {
@@ -261,7 +342,20 @@
     },
     "H3": {
      "prevu": "2026-12-09T17:00:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-09T17:01:03Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 2.81,
+      "N": 3.79,
+      "2": 2.47
+     },
+     "winamax": {
+      "1": 2.6,
+      "N": 3.75,
+      "2": 2.3
+     },
+     "maj_pinnacle": "2026-12-09T17:00:55Z"
     },
     "H45": {
      "prevu": "2026-12-09T19:15:00Z",
@@ -271,8 +365,48 @@
    "compos": null,
    "compos_essais": [],
    "absents": null,
-   "feux": null,
-   "marche": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "rouge",
+      "fleche": "hausse",
+      "pct": 7.7,
+      "ampleur": 5.9,
+      "raisons": []
+     },
+     "N": {
+      "feu": "vert",
+      "fleche": "stable",
+      "pct": 0.0,
+      "ampleur": 0.0,
+      "raisons": []
+     },
+     "2": {
+      "feu": "orange",
+      "fleche": "baisse",
+      "pct": -5.4,
+      "ampleur": 4.6,
+      "raisons": []
+     }
+    },
+    "base": "H12-H3",
+    "provisoire": true,
+    "partielle": false
+   },
+   "marche": {
+    "pari": "N2",
+    "phrase": "Le marché annonce : Borussia Dortmund ne gagne pas (N2)",
+    "incoherent": false,
+    "deplacement": {
+     "1": -2.46,
+     "N": 0.14,
+     "2": 2.32
+    },
+    "marge": [
+     3.01,
+     2.46
+    ]
+   },
    "score": null
   },
   {
@@ -302,7 +436,20 @@
     },
     "H3": {
      "prevu": "2026-12-09T17:00:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-09T17:01:03Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 2.98,
+      "N": 3.86,
+      "2": 2.33
+     },
+     "winamax": {
+      "1": 2.7,
+      "N": 3.85,
+      "2": 2.15
+     },
+     "maj_pinnacle": "2026-12-09T17:00:55Z"
     },
     "H45": {
      "prevu": "2026-12-09T19:15:00Z",
@@ -312,8 +459,48 @@
    "compos": null,
    "compos_essais": [],
    "absents": null,
-   "feux": null,
-   "marche": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "vert",
+      "fleche": "hausse",
+      "pct": 2.8,
+      "ampleur": 2.1,
+      "raisons": []
+     },
+     "N": {
+      "feu": "vert",
+      "fleche": "hausse",
+      "pct": 0.3,
+      "ampleur": 0.2,
+      "raisons": []
+     },
+     "2": {
+      "feu": "vert",
+      "fleche": "baisse",
+      "pct": -0.9,
+      "ampleur": 0.7,
+      "raisons": []
+     }
+    },
+    "base": "H12-H3",
+    "provisoire": true,
+    "partielle": false
+   },
+   "marche": {
+    "pari": null,
+    "phrase": "Le marché annonce : pas de mouvement net",
+    "incoherent": false,
+    "deplacement": {
+     "1": -0.7,
+     "N": 0.09,
+     "2": 0.61
+    },
+    "marge": [
+     3.01,
+     2.38
+    ]
+   },
    "score": null
   },
   {
@@ -343,7 +530,20 @@
     },
     "H3": {
      "prevu": "2026-12-09T17:00:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-09T17:01:03Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 1.63,
+      "N": 4.37,
+      "2": 5.04
+     },
+     "winamax": {
+      "1": 1.5,
+      "N": 4.4,
+      "2": 4.7
+     },
+     "maj_pinnacle": "2026-12-09T17:00:55Z"
     },
     "H45": {
      "prevu": "2026-12-09T19:15:00Z",
@@ -353,8 +553,48 @@
    "compos": null,
    "compos_essais": [],
    "absents": null,
-   "feux": null,
-   "marche": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "rouge",
+      "fleche": "hausse",
+      "pct": 9.4,
+      "ampleur": 12.5,
+      "raisons": []
+     },
+     "N": {
+      "feu": "rouge",
+      "fleche": "baisse",
+      "pct": -8.0,
+      "ampleur": 5.4,
+      "raisons": []
+     },
+     "2": {
+      "feu": "violet",
+      "fleche": "baisse",
+      "pct": -22.1,
+      "ampleur": 16.2,
+      "raisons": []
+     }
+    },
+    "base": "H12-H3",
+    "provisoire": true,
+    "partielle": false
+   },
+   "marche": {
+    "pari": "N2",
+    "phrase": "Le marché annonce : Liverpool ne gagne pas (N2)",
+    "incoherent": false,
+    "deplacement": {
+     "1": -5.82,
+     "N": 1.67,
+     "2": 4.15
+    },
+    "marge": [
+     3.62,
+     4.07
+    ]
+   },
    "score": null
   },
   {
@@ -384,7 +624,20 @@
     },
     "H3": {
      "prevu": "2026-12-09T17:00:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-09T17:01:03Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 4.31,
+      "N": 4.2,
+      "2": 1.79
+     },
+     "winamax": {
+      "1": 3.85,
+      "N": 4.2,
+      "2": 1.7
+     },
+     "maj_pinnacle": "2026-12-09T17:00:55Z"
     },
     "H45": {
      "prevu": "2026-12-09T19:15:00Z",
@@ -394,8 +647,48 @@
    "compos": null,
    "compos_essais": [],
    "absents": null,
-   "feux": null,
-   "marche": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "rouge",
+      "fleche": "hausse",
+      "pct": 8.3,
+      "ampleur": 5.3,
+      "raisons": []
+     },
+     "N": {
+      "feu": "vert",
+      "fleche": "baisse",
+      "pct": -0.7,
+      "ampleur": 0.5,
+      "raisons": []
+     },
+     "2": {
+      "feu": "vert",
+      "fleche": "baisse",
+      "pct": -2.2,
+      "ampleur": 2.4,
+      "raisons": []
+     }
+    },
+    "base": "H12-H3",
+    "provisoire": true,
+    "partielle": false
+   },
+   "marche": {
+    "pari": "N2",
+    "phrase": "Le marché annonce : PSV Eindhoven ne gagne pas (N2)",
+    "incoherent": false,
+    "deplacement": {
+     "1": -1.74,
+     "N": 0.28,
+     "2": 1.46
+    },
+    "marge": [
+     3.41,
+     2.88
+    ]
+   },
    "score": null
   },
   {
@@ -425,7 +718,20 @@
     },
     "H3": {
      "prevu": "2026-12-09T17:00:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-09T17:01:03Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 2.46,
+      "N": 3.9,
+      "2": 2.76
+     },
+     "winamax": {
+      "1": 2.3,
+      "N": 3.9,
+      "2": 2.5
+     },
+     "maj_pinnacle": "2026-12-09T17:00:55Z"
     },
     "H45": {
      "prevu": "2026-12-09T19:15:00Z",
@@ -435,8 +741,48 @@
    "compos": null,
    "compos_essais": [],
    "absents": null,
-   "feux": null,
-   "marche": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "vert",
+      "fleche": "baisse",
+      "pct": -0.8,
+      "ampleur": 0.7,
+      "raisons": []
+     },
+     "N": {
+      "feu": "vert",
+      "fleche": "hausse",
+      "pct": 1.0,
+      "ampleur": 0.7,
+      "raisons": []
+     },
+     "2": {
+      "feu": "vert",
+      "fleche": "hausse",
+      "pct": 1.5,
+      "ampleur": 1.1,
+      "raisons": []
+     }
+    },
+    "base": "H12-H3",
+    "provisoire": true,
+    "partielle": false
+   },
+   "marche": {
+    "pari": null,
+    "phrase": "Le marché annonce : pas de mouvement net",
+    "incoherent": false,
+    "deplacement": {
+     "1": 0.5,
+     "N": -0.14,
+     "2": -0.36
+    },
+    "marge": [
+     2.99,
+     2.52
+    ]
+   },
    "score": null
   },
   {
@@ -466,7 +812,20 @@
     },
     "H3": {
      "prevu": "2026-12-09T17:00:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-09T17:01:03Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 2.08,
+      "N": 3.93,
+      "2": 3.44
+     },
+     "winamax": {
+      "1": 1.95,
+      "N": 3.85,
+      "2": 3.2
+     },
+     "maj_pinnacle": "2026-12-09T17:00:55Z"
     },
     "H45": {
      "prevu": "2026-12-09T19:15:00Z",
@@ -476,10 +835,50 @@
    "compos": null,
    "compos_essais": [],
    "absents": null,
-   "feux": null,
-   "marche": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "orange",
+      "fleche": "hausse",
+      "pct": 4.5,
+      "ampleur": 4.3,
+      "raisons": []
+     },
+     "N": {
+      "feu": "vert",
+      "fleche": "baisse",
+      "pct": -0.5,
+      "ampleur": 0.3,
+      "raisons": []
+     },
+     "2": {
+      "feu": "orange",
+      "fleche": "baisse",
+      "pct": -5.0,
+      "ampleur": 3.6,
+      "raisons": []
+     }
+    },
+    "base": "H12-H3",
+    "provisoire": true,
+    "partielle": false
+   },
+   "marche": {
+    "pari": "N2",
+    "phrase": "Le marché annonce : VfB Stuttgart ne gagne pas (N2)",
+    "incoherent": false,
+    "deplacement": {
+     "1": -1.83,
+     "N": 0.27,
+     "2": 1.57
+    },
+    "marge": [
+     3.19,
+     2.59
+    ]
+   },
    "score": null
   }
  ],
- "maj": "2026-12-09T14:46:58Z"
+ "maj": "2026-12-09T17:01:03Z"
 }
