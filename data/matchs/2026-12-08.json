@@ -111,7 +111,12 @@
      2.48
     ]
    },
-   "score": null
+   "score": {
+    "domicile": 3,
+    "exterieur": 2,
+    "issue": "1",
+    "statut": "FT"
+   }
   },
   {
    "id": "0e4ac9baa85b97d437b08b2f6a66e633",
@@ -225,7 +230,12 @@
      2.84
     ]
    },
-   "score": null
+   "score": {
+    "domicile": 4,
+    "exterieur": 2,
+    "issue": "1",
+    "statut": "FT"
+   }
   },
   {
    "id": "9aeb221243f84003c1857479e76c7c09",
@@ -332,7 +342,12 @@
      2.52
     ]
    },
-   "score": null
+   "score": {
+    "domicile": 3,
+    "exterieur": 3,
+    "issue": "N",
+    "statut": "FT"
+   }
   },
   {
    "id": "c37eddcccf96c6e365db48d92361243e",
@@ -441,7 +456,12 @@
      2.49
     ]
    },
-   "score": null
+   "score": {
+    "domicile": 1,
+    "exterieur": 1,
+    "issue": "N",
+    "statut": "FT"
+   }
   },
   {
    "id": "2f13c5da1a2d2a94e4ceb59feca66992",
@@ -550,7 +570,12 @@
      2.72
     ]
    },
-   "score": null
+   "score": {
+    "domicile": 2,
+    "exterieur": 1,
+    "issue": "1",
+    "statut": "FT"
+   }
   },
   {
    "id": "87632464088d5ba058a6778feb2dc1a7",
@@ -663,7 +688,12 @@
      2.64
     ]
    },
-   "score": null
+   "score": {
+    "domicile": 3,
+    "exterieur": 5,
+    "issue": "2",
+    "statut": "FT"
+   }
   },
   {
    "id": "c9c3058395e023c35505d79c505f7c23",
@@ -776,7 +806,12 @@
      3.11
     ]
    },
-   "score": null
+   "score": {
+    "domicile": 0,
+    "exterieur": 0,
+    "issue": "N",
+    "statut": "FT"
+   }
   },
   {
    "id": "afc6d69dfe736e86d3cab235f91c2c27",
@@ -885,7 +920,12 @@
      2.46
     ]
    },
-   "score": null
+   "score": {
+    "domicile": 1,
+    "exterieur": 1,
+    "issue": "N",
+    "statut": "FT"
+   }
   },
   {
    "id": "be2b45def43d95fa2344420b4290e22c",
@@ -996,8 +1036,13 @@
      3.59
     ]
    },
-   "score": null
+   "score": {
+    "domicile": 2,
+    "exterieur": 1,
+    "issue": "1",
+    "statut": "FT"
+   }
   }
  ],
- "maj": "2026-12-08T20:52:38Z"
+ "maj": "2026-12-09T05:17:48Z"
 }
