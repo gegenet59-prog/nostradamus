@@ -1,8 +1,8 @@
 {
  "odds": {
   "mode": "complet",
-  "reste": 347,
-  "maj": "2026-12-09T19:15:59Z",
+  "reste": 345,
+  "maj": "2026-12-10T05:44:56Z",
   "jours": {
    "2026-11-23": 363,
    "2026-11-24": 350,
@@ -20,19 +20,16 @@
    "2026-12-06": 374,
    "2026-12-07": 363,
    "2026-12-08": 354,
-   "2026-12-09": 347
+   "2026-12-09": 347,
+   "2026-12-10": 345
   }
  },
  "foot": {
-  "jour": "2026-12-09",
+  "jour": "2026-12-10",
   "reste": null,
-  "suspendu": "2026-12-09"
+  "suspendu": "2026-12-10"
  },
  "jours_foot": {
-  "2026-12-04": {
-   "lien_jour": "2026-12-04",
-   "lien_heure": 23
-  },
   "2026-12-05": {
    "lien_jour": "2026-12-05",
    "lien_heure": 19
@@ -52,9 +49,21 @@
   "2026-12-09": {
    "lien_jour": "2026-12-09",
    "lien_heure": 20
+  },
+  "2026-12-10": {
+   "lien_jour": "2026-12-10",
+   "lien_heure": 5
   }
  },
  "alertes": [
+  {
+   "quand": "2026-12-10T05:44:56Z",
+   "texte": "API-Football : compte suspendu — plus aucun score, compo ni absent ne rentrera tant qu'il n'est pas réactivé sur dashboard.api-football.com"
+  },
+  {
+   "quand": "2026-12-10T05:44:56Z",
+   "texte": "API-Football : matchs du 2026-12-10 indisponibles (Your account is suspended, check on https://dashboard.api-football.com.)"
+  },
   {
    "quand": "2026-12-09T20:01:01Z",
    "texte": "API-Football : matchs du 2026-12-09 indisponibles (Your account is suspended, check on https://dashboard.api-football.com.)"
@@ -166,24 +175,16 @@
   {
    "quand": "2026-12-03T17:00:05Z",
    "texte": "API-Football : matchs du 2026-12-03 indisponibles (Your account is suspended, check on https://dashboard.api-football.com.)"
-  },
-  {
-   "quand": "2026-12-03T07:59:56Z",
-   "texte": "API-Football : compte suspendu — plus aucun score, compo ni absent ne rentrera tant qu'il n'est pas réactivé sur dashboard.api-football.com"
-  },
-  {
-   "quand": "2026-12-03T07:59:56Z",
-   "texte": "API-Football : matchs du 2026-12-03 indisponibles (Your account is suspended, check on https://dashboard.api-football.com.)"
   }
  ],
- "planning_fait_a": "2026-12-09T14:44:58Z",
- "dernier_passage_utile": "2026-12-09T20:01:01Z",
+ "planning_fait_a": "2026-12-10T05:44:56Z",
+ "dernier_passage_utile": "2026-12-10T05:44:56Z",
  "reveil": {
-  "dernier": "2026-12-09T20:00:00Z",
+  "dernier": "2026-12-10T05:30:00Z",
   "muet": false,
-  "verifie_a": "2026-12-09T20:01:01Z"
+  "verifie_a": "2026-12-10T05:44:56Z"
  },
  "scores_odds": {
-  "LDC": "2026-12-09"
+  "LDC": "2026-12-10"
  }
 }
