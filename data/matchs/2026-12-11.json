@@ -28,7 +28,20 @@
     },
     "H3": {
      "prevu": "2026-12-11T16:30:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-11T16:30:01Z",
+     "retard_min": 0,
+     "pinnacle": {
+      "1": 2.26,
+      "N": 3.64,
+      "2": 3.26
+     },
+     "winamax": {
+      "1": 2.15,
+      "N": 3.5,
+      "2": 2.8
+     },
+     "maj_pinnacle": "2026-12-11T16:29:38Z"
     },
     "H45": {
      "prevu": "2026-12-11T18:45:00Z",
@@ -38,8 +51,50 @@
    "compos": null,
    "compos_essais": [],
    "absents": null,
-   "feux": null,
-   "marche": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "vert",
+      "fleche": "baisse",
+      "pct": -0.4,
+      "ampleur": 0.4,
+      "raisons": []
+     },
+     "N": {
+      "feu": "vert",
+      "fleche": "hausse",
+      "pct": 0.3,
+      "ampleur": 0.2,
+      "raisons": []
+     },
+     "2": {
+      "feu": "orange",
+      "fleche": "hausse",
+      "pct": 2.8,
+      "ampleur": 2.0,
+      "raisons": [
+       "Pinnacle et Winamax en sens opposé"
+      ]
+     }
+    },
+    "base": "H12-H3",
+    "provisoire": true,
+    "partielle": false
+   },
+   "marche": {
+    "pari": null,
+    "phrase": "Le marché annonce : pas de mouvement net",
+    "incoherent": false,
+    "deplacement": {
+     "1": 0.5,
+     "N": 0.12,
+     "2": -0.63
+    },
+    "marge": [
+     3.15,
+     2.4
+    ]
+   },
    "score": null
   },
   {
@@ -125,5 +180,5 @@
    "score": null
   }
  ],
- "maj": "2026-12-11T08:00:02Z"
+ "maj": "2026-12-11T16:30:01Z"
 }
