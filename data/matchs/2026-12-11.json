@@ -45,7 +45,20 @@
     },
     "H45": {
      "prevu": "2026-12-11T18:45:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-11T18:45:57Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 2.23,
+      "N": 3.6,
+      "2": 3.34
+     },
+     "winamax": {
+      "1": 2.1,
+      "N": 3.45,
+      "2": 2.95
+     },
+     "maj_pinnacle": "2026-12-11T18:45:36Z"
     }
    },
    "compos": null,
@@ -56,43 +69,41 @@
      "1": {
       "feu": "vert",
       "fleche": "baisse",
-      "pct": -0.4,
-      "ampleur": 0.4,
+      "pct": -1.8,
+      "ampleur": 1.6,
       "raisons": []
      },
      "N": {
       "feu": "vert",
-      "fleche": "hausse",
-      "pct": 0.3,
-      "ampleur": 0.2,
+      "fleche": "baisse",
+      "pct": -0.8,
+      "ampleur": 0.6,
       "raisons": []
      },
      "2": {
       "feu": "orange",
       "fleche": "hausse",
-      "pct": 2.8,
-      "ampleur": 2.0,
-      "raisons": [
-       "Pinnacle et Winamax en sens opposé"
-      ]
+      "pct": 5.4,
+      "ampleur": 3.8,
+      "raisons": []
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
-    "pari": null,
-    "phrase": "Le marché annonce : pas de mouvement net",
+    "pari": "1N",
+    "phrase": "Le marché annonce : FC Schalke 04 ne gagne pas (1N)",
     "incoherent": false,
     "deplacement": {
-     "1": 0.5,
-     "N": 0.12,
-     "2": -0.63
+     "1": 1.01,
+     "N": 0.38,
+     "2": -1.39
     },
     "marge": [
      3.15,
-     2.4
+     2.56
     ]
    },
    "score": null
@@ -288,5 +299,5 @@
    "score": null
   }
  ],
- "maj": "2026-12-11T17:01:01Z"
+ "maj": "2026-12-11T18:45:57Z"
 }
