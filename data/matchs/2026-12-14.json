@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-14",
+ "matchs": [
+  {
+   "id": "1d1a2c119065ac2e071edcbb245bed65",
+   "competition": "LIGA",
+   "coup_envoi": "2026-12-14T20:00:00Z",
+   "domicile": "Espanyol",
+   "exterieur": "Celta Vigo",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-14T08:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-14T17:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-14T19:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "3687b7421ae896a7d4f204ac3a424207",
+   "competition": "PL",
+   "coup_envoi": "2026-12-14T20:00:00Z",
+   "domicile": "Hull City",
+   "exterieur": "Tottenham Hotspur",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-14T08:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-14T17:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-14T19:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  }
+ ],
+ "maj": "2026-12-12T13:44:56Z"
+}
