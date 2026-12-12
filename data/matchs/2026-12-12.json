@@ -592,7 +592,20 @@
     },
     "H45": {
      "prevu": "2026-12-12T14:15:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-12T14:15:00Z",
+     "retard_min": 0,
+     "pinnacle": {
+      "1": 3.14,
+      "N": 3.53,
+      "2": 2.36
+     },
+     "winamax": {
+      "1": 2.8,
+      "N": 3.4,
+      "2": 2.2
+     },
+     "maj_pinnacle": "2026-12-12T14:14:40Z"
     }
    },
    "compos": null,
@@ -601,45 +614,45 @@
    "feux": {
     "issues": {
      "1": {
-      "feu": "orange",
-      "fleche": "hausse",
-      "pct": 1.2,
-      "ampleur": 0.9,
+      "feu": "rouge",
+      "fleche": "baisse",
+      "pct": -3.4,
+      "ampleur": 2.5,
       "raisons": [
-       "Pinnacle et Winamax en sens opposé"
+       "plus de 4 % entre H-3 et H-45"
       ]
      },
      "N": {
       "feu": "vert",
-      "fleche": "stable",
-      "pct": 0.0,
-      "ampleur": 0.0,
+      "fleche": "baisse",
+      "pct": -0.3,
+      "ampleur": 0.2,
       "raisons": []
      },
      "2": {
-      "feu": "vert",
+      "feu": "orange",
       "fleche": "hausse",
-      "pct": 0.4,
-      "ampleur": 0.4,
+      "pct": 4.0,
+      "ampleur": 3.4,
       "raisons": []
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
-    "pari": null,
-    "phrase": "Le marché annonce : pas de mouvement net",
+    "pari": "1N",
+    "phrase": "Le marché annonce : Brentford ne gagne pas (1N)",
     "incoherent": false,
     "deplacement": {
-     "1": -0.2,
-     "N": 0.15,
-     "2": 0.05
+     "1": 1.2,
+     "N": 0.22,
+     "2": -1.42
     },
     "marge": [
      3.07,
-     2.5
+     2.55
     ]
    },
    "score": null
@@ -688,7 +701,20 @@
     },
     "H45": {
      "prevu": "2026-12-12T14:15:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-12T14:15:00Z",
+     "retard_min": 0,
+     "pinnacle": {
+      "1": 3.85,
+      "N": 3.65,
+      "2": 2.03
+     },
+     "winamax": {
+      "1": 3.35,
+      "N": 3.5,
+      "2": 1.9
+     },
+     "maj_pinnacle": "2026-12-12T14:14:40Z"
     }
    },
    "compos": null,
@@ -699,27 +725,27 @@
      "1": {
       "feu": "vert",
       "fleche": "hausse",
-      "pct": 0.3,
-      "ampleur": 0.2,
+      "pct": 1.9,
+      "ampleur": 1.2,
       "raisons": []
      },
      "N": {
       "feu": "vert",
       "fleche": "hausse",
-      "pct": 2.5,
-      "ampleur": 1.7,
+      "pct": 2.0,
+      "ampleur": 1.3,
       "raisons": []
      },
      "2": {
       "feu": "vert",
       "fleche": "baisse",
-      "pct": -0.5,
-      "ampleur": 0.5,
+      "pct": -1.0,
+      "ampleur": 0.9,
       "raisons": []
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
@@ -727,13 +753,13 @@
     "phrase": "Le marché annonce : pas de mouvement net",
     "incoherent": false,
     "deplacement": {
-     "1": 0.06,
-     "N": -0.53,
-     "2": 0.47
+     "1": -0.33,
+     "N": -0.38,
+     "2": 0.72
     },
     "marge": [
      3.17,
-     2.65
+     2.63
     ]
    },
    "score": null
@@ -782,7 +808,20 @@
     },
     "H45": {
      "prevu": "2026-12-12T14:15:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-12T14:15:00Z",
+     "retard_min": 0,
+     "pinnacle": {
+      "1": 1.99,
+      "N": 3.75,
+      "2": 3.88
+     },
+     "winamax": {
+      "1": 1.88,
+      "N": 3.6,
+      "2": 3.45
+     },
+     "maj_pinnacle": "2026-12-12T14:14:40Z"
     }
    },
    "compos": null,
@@ -792,30 +831,30 @@
     "issues": {
      "1": {
       "feu": "vert",
-      "fleche": "hausse",
-      "pct": 1.0,
-      "ampleur": 1.0,
+      "fleche": "baisse",
+      "pct": -0.5,
+      "ampleur": 0.5,
       "raisons": []
      },
      "N": {
       "feu": "vert",
-      "fleche": "baisse",
-      "pct": -1.3,
-      "ampleur": 0.9,
+      "fleche": "stable",
+      "pct": 0.0,
+      "ampleur": 0.0,
       "raisons": []
      },
      "2": {
       "feu": "orange",
       "fleche": "hausse",
-      "pct": 2.1,
-      "ampleur": 1.4,
+      "pct": 2.9,
+      "ampleur": 1.9,
       "raisons": [
        "Pinnacle et Winamax en sens opposé"
       ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
@@ -823,13 +862,13 @@
     "phrase": "Le marché annonce : pas de mouvement net",
     "incoherent": false,
     "deplacement": {
-     "1": -0.16,
-     "N": 0.52,
-     "2": -0.37
+     "1": 0.48,
+     "N": 0.13,
+     "2": -0.61
     },
     "marge": [
      3.19,
-     2.51
+     2.69
     ]
    },
    "score": null
@@ -1351,5 +1390,5 @@
    "score": null
   }
  ],
- "maj": "2026-12-12T13:45:55Z"
+ "maj": "2026-12-12T14:15:00Z"
 }
