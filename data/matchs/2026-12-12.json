@@ -1470,7 +1470,20 @@
     },
     "H45": {
      "prevu": "2026-12-12T19:00:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-12T19:00:53Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 4.05,
+      "N": 3.59,
+      "2": 2.0
+     },
+     "winamax": {
+      "1": 3.85,
+      "N": 3.55,
+      "2": 1.8
+     },
+     "maj_pinnacle": "2026-12-12T19:00:46Z"
     }
    },
    "compos": null,
@@ -1479,43 +1492,45 @@
    "feux": {
     "issues": {
      "1": {
-      "feu": "vert",
+      "feu": "orange",
       "fleche": "hausse",
-      "pct": 2.8,
-      "ampleur": 1.8,
+      "pct": 3.3,
+      "ampleur": 2.2,
       "raisons": []
      },
      "N": {
       "feu": "orange",
       "fleche": "baisse",
-      "pct": -3.2,
-      "ampleur": 2.2,
+      "pct": -4.0,
+      "ampleur": 2.8,
       "raisons": []
      },
      "2": {
-      "feu": "vert",
+      "feu": "orange",
       "fleche": "hausse",
-      "pct": 1.5,
-      "ampleur": 1.5,
-      "raisons": []
+      "pct": 2.0,
+      "ampleur": 2.0,
+      "raisons": [
+       "Pinnacle et Winamax en sens opposé"
+      ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
-    "pari": "N2",
-    "phrase": "Le marché annonce : Angers ne gagne pas (N2)",
+    "pari": "N",
+    "phrase": "Le marché annonce : match nul (N)",
     "incoherent": false,
     "deplacement": {
-     "1": -0.54,
-     "N": 1.01,
-     "2": -0.47
+     "1": -0.62,
+     "N": 1.27,
+     "2": -0.65
     },
     "marge": [
      3.27,
-     2.69
+     2.55
     ]
    },
    "score": null
@@ -1564,7 +1579,20 @@
     },
     "H45": {
      "prevu": "2026-12-12T19:00:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-12T19:00:53Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 1.85,
+      "N": 3.91,
+      "2": 4.37
+     },
+     "winamax": {
+      "1": 1.72,
+      "N": 3.8,
+      "2": 3.95
+     },
+     "maj_pinnacle": "2026-12-12T19:00:46Z"
     }
    },
    "compos": null,
@@ -1575,16 +1603,18 @@
      "1": {
       "feu": "orange",
       "fleche": "hausse",
-      "pct": 4.0,
-      "ampleur": 4.3,
+      "pct": 5.1,
+      "ampleur": 5.5,
       "raisons": []
      },
      "N": {
-      "feu": "vert",
+      "feu": "orange",
       "fleche": "baisse",
-      "pct": -0.5,
-      "ampleur": 0.3,
-      "raisons": []
+      "pct": -1.5,
+      "ampleur": 1.0,
+      "raisons": [
+       "Pinnacle et Winamax en sens opposé"
+      ]
      },
      "2": {
       "feu": "rouge",
@@ -1594,8 +1624,8 @@
       "raisons": []
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
@@ -1603,13 +1633,13 @@
     "phrase": "Le marché annonce : Brest ne gagne pas (N2)",
     "incoherent": false,
     "deplacement": {
-     "1": -1.95,
-     "N": 0.2,
-     "2": 1.75
+     "1": -2.35,
+     "N": 0.53,
+     "2": 1.83
     },
     "marge": [
      3.15,
-     2.84
+     2.51
     ]
    },
    "score": null
@@ -1658,7 +1688,20 @@
     },
     "H45": {
      "prevu": "2026-12-12T19:00:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-12T19:00:53Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 2.85,
+      "N": 3.31,
+      "2": 2.69
+     },
+     "winamax": {
+      "1": 2.6,
+      "N": 3.25,
+      "2": 2.45
+     },
+     "maj_pinnacle": "2026-12-12T19:00:46Z"
     }
    },
    "compos": null,
@@ -1669,27 +1712,27 @@
      "1": {
       "feu": "orange",
       "fleche": "hausse",
-      "pct": 3.4,
-      "ampleur": 2.6,
+      "pct": 6.3,
+      "ampleur": 4.9,
       "raisons": []
      },
      "N": {
       "feu": "vert",
-      "fleche": "hausse",
-      "pct": 0.9,
-      "ampleur": 0.6,
+      "fleche": "baisse",
+      "pct": -0.6,
+      "ampleur": 0.4,
       "raisons": []
      },
      "2": {
-      "feu": "vert",
+      "feu": "orange",
       "fleche": "baisse",
-      "pct": -2.5,
-      "ampleur": 2.0,
+      "pct": -3.9,
+      "ampleur": 3.1,
       "raisons": []
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
@@ -1697,13 +1740,13 @@
     "phrase": "Le marché annonce : Le Havre ne gagne pas (N2)",
     "incoherent": false,
     "deplacement": {
-     "1": -0.98,
-     "N": -0.1,
-     "2": 1.08
+     "1": -1.97,
+     "N": 0.34,
+     "2": 1.62
     },
     "marge": [
      3.06,
-     2.49
+     2.47
     ]
    },
    "score": null
@@ -1752,7 +1795,20 @@
     },
     "H45": {
      "prevu": "2026-12-12T19:00:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-12T19:00:53Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 2.37,
+      "N": 3.67,
+      "2": 3.02
+     },
+     "winamax": {
+      "1": 2.25,
+      "N": 3.55,
+      "2": 2.65
+     },
+     "maj_pinnacle": "2026-12-12T19:00:46Z"
     }
    },
    "compos": null,
@@ -1763,27 +1819,27 @@
      "1": {
       "feu": "vert",
       "fleche": "baisse",
-      "pct": -0.8,
-      "ampleur": 0.7,
+      "pct": -1.7,
+      "ampleur": 1.4,
       "raisons": []
      },
      "N": {
       "feu": "vert",
-      "fleche": "stable",
-      "pct": 0.0,
-      "ampleur": 0.0,
+      "fleche": "hausse",
+      "pct": 0.3,
+      "ampleur": 0.2,
       "raisons": []
      },
      "2": {
-      "feu": "vert",
+      "feu": "orange",
       "fleche": "hausse",
-      "pct": 2.7,
-      "ampleur": 2.0,
+      "pct": 3.1,
+      "ampleur": 2.3,
       "raisons": []
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
@@ -1791,13 +1847,13 @@
     "phrase": "Le marché annonce : pas de mouvement net",
     "incoherent": false,
     "deplacement": {
-     "1": 0.56,
-     "N": 0.15,
-     "2": -0.7
+     "1": 0.84,
+     "N": 0.03,
+     "2": -0.87
     },
     "marge": [
      2.95,
-     2.39
+     2.55
     ]
    },
    "score": null
@@ -1897,5 +1953,5 @@
    "score": null
   }
  ],
- "maj": "2026-12-12T17:00:55Z"
+ "maj": "2026-12-12T19:00:53Z"
 }
