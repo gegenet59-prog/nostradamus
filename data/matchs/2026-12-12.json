@@ -1427,6 +1427,113 @@
    "score": null
   },
   {
+   "id": "bec1ad503aced23244a12656112a1292",
+   "competition": "L1",
+   "coup_envoi": "2026-12-12T19:44:00Z",
+   "domicile": "Nice",
+   "exterieur": "RC Lens",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-12T07:45:00Z",
+     "etat": "fait",
+     "fait_a": "2026-12-12T07:45:55Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 2.41,
+      "N": 3.66,
+      "2": 2.93
+     },
+     "winamax": {
+      "1": 2.25,
+      "N": 3.45,
+      "2": 2.65
+     },
+     "maj_pinnacle": "2026-12-12T07:45:55Z"
+    },
+    "H3": {
+     "prevu": "2026-12-12T16:45:00Z",
+     "etat": "fait",
+     "fait_a": "2026-12-12T16:45:01Z",
+     "retard_min": 0,
+     "pinnacle": {
+      "1": 2.39,
+      "N": 3.66,
+      "2": 3.01
+     },
+     "winamax": {
+      "1": 2.2,
+      "N": 3.55,
+      "2": 2.75
+     },
+     "maj_pinnacle": "2026-12-12T16:44:44Z"
+    },
+    "H45": {
+     "prevu": "2026-12-12T19:00:00Z",
+     "etat": "fait",
+     "fait_a": "2026-12-12T19:00:53Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 2.37,
+      "N": 3.67,
+      "2": 3.02
+     },
+     "winamax": {
+      "1": 2.25,
+      "N": 3.55,
+      "2": 2.65
+     },
+     "maj_pinnacle": "2026-12-12T19:00:46Z"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "vert",
+      "fleche": "baisse",
+      "pct": -1.7,
+      "ampleur": 1.4,
+      "raisons": []
+     },
+     "N": {
+      "feu": "vert",
+      "fleche": "hausse",
+      "pct": 0.3,
+      "ampleur": 0.2,
+      "raisons": []
+     },
+     "2": {
+      "feu": "orange",
+      "fleche": "hausse",
+      "pct": 3.1,
+      "ampleur": 2.3,
+      "raisons": []
+     }
+    },
+    "base": "H12-H45",
+    "provisoire": false,
+    "partielle": false
+   },
+   "marche": {
+    "pari": null,
+    "phrase": "Le marché annonce : pas de mouvement net",
+    "incoherent": false,
+    "deplacement": {
+     "1": 0.84,
+     "N": 0.03,
+     "2": -0.87
+    },
+    "marge": [
+     2.95,
+     2.55
+    ]
+   },
+   "score": null
+  },
+  {
    "id": "937d5d2a271843f9e36240ad5adde19d",
    "competition": "L1",
    "coup_envoi": "2026-12-12T19:45:00Z",
@@ -1752,113 +1859,6 @@
    "score": null
   },
   {
-   "id": "bec1ad503aced23244a12656112a1292",
-   "competition": "L1",
-   "coup_envoi": "2026-12-12T19:45:00Z",
-   "domicile": "Nice",
-   "exterieur": "RC Lens",
-   "foot": null,
-   "releves": {
-    "H12": {
-     "prevu": "2026-12-12T07:45:00Z",
-     "etat": "fait",
-     "fait_a": "2026-12-12T07:45:55Z",
-     "retard_min": 1,
-     "pinnacle": {
-      "1": 2.41,
-      "N": 3.66,
-      "2": 2.93
-     },
-     "winamax": {
-      "1": 2.25,
-      "N": 3.45,
-      "2": 2.65
-     },
-     "maj_pinnacle": "2026-12-12T07:45:55Z"
-    },
-    "H3": {
-     "prevu": "2026-12-12T16:45:00Z",
-     "etat": "fait",
-     "fait_a": "2026-12-12T16:45:01Z",
-     "retard_min": 0,
-     "pinnacle": {
-      "1": 2.39,
-      "N": 3.66,
-      "2": 3.01
-     },
-     "winamax": {
-      "1": 2.2,
-      "N": 3.55,
-      "2": 2.75
-     },
-     "maj_pinnacle": "2026-12-12T16:44:44Z"
-    },
-    "H45": {
-     "prevu": "2026-12-12T19:00:00Z",
-     "etat": "fait",
-     "fait_a": "2026-12-12T19:00:53Z",
-     "retard_min": 1,
-     "pinnacle": {
-      "1": 2.37,
-      "N": 3.67,
-      "2": 3.02
-     },
-     "winamax": {
-      "1": 2.25,
-      "N": 3.55,
-      "2": 2.65
-     },
-     "maj_pinnacle": "2026-12-12T19:00:46Z"
-    }
-   },
-   "compos": null,
-   "compos_essais": [],
-   "absents": null,
-   "feux": {
-    "issues": {
-     "1": {
-      "feu": "vert",
-      "fleche": "baisse",
-      "pct": -1.7,
-      "ampleur": 1.4,
-      "raisons": []
-     },
-     "N": {
-      "feu": "vert",
-      "fleche": "hausse",
-      "pct": 0.3,
-      "ampleur": 0.2,
-      "raisons": []
-     },
-     "2": {
-      "feu": "orange",
-      "fleche": "hausse",
-      "pct": 3.1,
-      "ampleur": 2.3,
-      "raisons": []
-     }
-    },
-    "base": "H12-H45",
-    "provisoire": false,
-    "partielle": false
-   },
-   "marche": {
-    "pari": null,
-    "phrase": "Le marché annonce : pas de mouvement net",
-    "incoherent": false,
-    "deplacement": {
-     "1": 0.84,
-     "N": 0.03,
-     "2": -0.87
-    },
-    "marge": [
-     2.95,
-     2.55
-    ]
-   },
-   "score": null
-  },
-  {
    "id": "52a005e23716872fc40b6471bdfcc80f",
    "competition": "LIGA",
    "coup_envoi": "2026-12-12T20:00:00Z",
@@ -1973,5 +1973,5 @@
    "score": null
   }
  ],
- "maj": "2026-12-12T19:15:55Z"
+ "maj": "2026-12-12T19:45:55Z"
 }
