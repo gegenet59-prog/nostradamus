@@ -1026,7 +1026,20 @@
     },
     "H45": {
      "prevu": "2026-12-12T15:30:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-12T15:30:56Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 1.55,
+      "N": 4.77,
+      "2": 5.64
+     },
+     "winamax": {
+      "1": 1.45,
+      "N": 4.85,
+      "2": 5.25
+     },
+     "maj_pinnacle": "2026-12-12T15:30:44Z"
     }
    },
    "compos": null,
@@ -1035,29 +1048,33 @@
    "feux": {
     "issues": {
      "1": {
-      "feu": "orange",
+      "feu": "rouge",
       "fleche": "hausse",
-      "pct": 4.1,
-      "ampleur": 5.9,
-      "raisons": []
+      "pct": 6.2,
+      "ampleur": 8.8,
+      "raisons": [
+       "petite cote : mouvement plus fort qu'il n'y paraît"
+      ]
      },
      "N": {
-      "feu": "orange",
+      "feu": "rouge",
       "fleche": "baisse",
-      "pct": -6.4,
-      "ampleur": 4.2,
+      "pct": -9.8,
+      "ampleur": 6.6,
       "raisons": []
      },
      "2": {
-      "feu": "orange",
+      "feu": "rouge",
       "fleche": "baisse",
-      "pct": -6.1,
-      "ampleur": 3.8,
-      "raisons": []
+      "pct": -10.0,
+      "ampleur": 6.5,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
@@ -1065,13 +1082,13 @@
     "phrase": "Le marché annonce : Paris Saint Germain ne gagne pas (N2)",
     "incoherent": false,
     "deplacement": {
-     "1": -2.38,
-     "N": 1.33,
-     "2": 1.06
+     "1": -3.77,
+     "N": 2.02,
+     "2": 1.75
     },
     "marge": [
      3.35,
-     2.97
+     3.21
     ]
    },
    "score": null
@@ -1566,5 +1583,5 @@
    "score": null
   }
  ],
- "maj": "2026-12-12T14:30:56Z"
+ "maj": "2026-12-12T15:30:56Z"
 }
