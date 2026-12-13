@@ -45,7 +45,20 @@
     },
     "H45": {
      "prevu": "2026-12-13T12:15:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-13T12:15:54Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 1.4,
+      "N": 5.0,
+      "2": 9.0
+     },
+     "winamax": {
+      "1": 1.33,
+      "N": 4.9,
+      "2": 7.5
+     },
+     "maj_pinnacle": "2026-12-13T12:15:52Z"
     }
    },
    "compos": null,
@@ -63,36 +76,37 @@
      "N": {
       "feu": "orange",
       "fleche": "baisse",
-      "pct": -5.5,
-      "ampleur": 3.6,
+      "pct": -4.8,
+      "ampleur": 3.1,
       "raisons": []
      },
      "2": {
-      "feu": "orange",
+      "feu": "rouge",
       "fleche": "hausse",
-      "pct": 1.9,
-      "ampleur": 1.1,
+      "pct": 6.9,
+      "ampleur": 3.8,
       "raisons": [
-       "Pinnacle et Winamax en sens opposé"
+       "Pinnacle et Winamax en sens opposé",
+       "plus de 4 % entre H-3 et H-45"
       ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
-    "pari": "N2",
-    "phrase": "Le marché annonce : Atlético Madrid ne gagne pas (N2)",
+    "pari": "1N",
+    "phrase": "Le marché annonce : Valencia ne gagne pas (1N)",
     "incoherent": false,
     "deplacement": {
-     "1": -0.91,
-     "N": 1.1,
-     "2": -0.2
+     "1": -0.43,
+     "N": 1.08,
+     "2": -0.65
     },
     "marge": [
      3.39,
-     3.24
+     2.54
     ]
    },
    "score": null
@@ -594,7 +608,20 @@
     },
     "H3": {
      "prevu": "2026-12-13T12:15:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-13T12:15:54Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 3.61,
+      "N": 3.42,
+      "2": 2.2
+     },
+     "winamax": {
+      "1": 3.2,
+      "N": 3.35,
+      "2": 2.0
+     },
+     "maj_pinnacle": "2026-12-13T12:15:52Z"
     },
     "H45": {
      "prevu": "2026-12-13T14:30:00Z",
@@ -604,8 +631,50 @@
    "compos": null,
    "compos_essais": [],
    "absents": null,
-   "feux": null,
-   "marche": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "orange",
+      "fleche": "hausse",
+      "pct": 6.5,
+      "ampleur": 4.4,
+      "raisons": []
+     },
+     "N": {
+      "feu": "orange",
+      "fleche": "baisse",
+      "pct": -3.1,
+      "ampleur": 2.2,
+      "raisons": [
+       "Pinnacle et Winamax en sens opposé"
+      ]
+     },
+     "2": {
+      "feu": "vert",
+      "fleche": "baisse",
+      "pct": -0.5,
+      "ampleur": 0.4,
+      "raisons": []
+     }
+    },
+    "base": "H12-H3",
+    "provisoire": true,
+    "partielle": false
+   },
+   "marche": {
+    "pari": "N2",
+    "phrase": "Le marché annonce : Deportivo La Coruña ne gagne pas (N2)",
+    "incoherent": false,
+    "deplacement": {
+     "1": -1.57,
+     "N": 1.07,
+     "2": 0.49
+    },
+    "marge": [
+     3.08,
+     2.4
+    ]
+   },
    "score": null
   },
   {
@@ -937,5 +1006,5 @@
    "score": null
   }
  ],
- "maj": "2026-12-13T11:30:55Z"
+ "maj": "2026-12-13T12:15:54Z"
 }
