@@ -1458,7 +1458,20 @@
     },
     "H45": {
      "prevu": "2026-12-13T19:00:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-13T19:00:55Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 2.3,
+      "N": 3.5,
+      "2": 3.27
+     },
+     "winamax": {
+      "1": 2.15,
+      "N": 3.45,
+      "2": 3.05
+     },
+     "maj_pinnacle": "2026-12-13T19:00:47Z"
     }
    },
    "compos": null,
@@ -1467,43 +1480,43 @@
    "feux": {
     "issues": {
      "1": {
-      "feu": "vert",
+      "feu": "orange",
       "fleche": "hausse",
-      "pct": 1.8,
-      "ampleur": 1.6,
+      "pct": 3.1,
+      "ampleur": 2.7,
       "raisons": []
      },
      "N": {
       "feu": "vert",
       "fleche": "hausse",
-      "pct": 0.6,
-      "ampleur": 0.4,
+      "pct": 0.3,
+      "ampleur": 0.2,
       "raisons": []
      },
      "2": {
-      "feu": "vert",
+      "feu": "orange",
       "fleche": "baisse",
-      "pct": -1.5,
-      "ampleur": 1.0,
+      "pct": -3.5,
+      "ampleur": 2.6,
       "raisons": []
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
-    "pari": null,
-    "phrase": "Le marché annonce : pas de mouvement net",
+    "pari": "N2",
+    "phrase": "Le marché annonce : Lyon ne gagne pas (N2)",
     "incoherent": false,
     "deplacement": {
-     "1": -0.55,
-     "N": -0.02,
-     "2": 0.57
+     "1": -1.18,
+     "N": 0.02,
+     "2": 1.16
     },
     "marge": [
      2.99,
-     2.48
+     2.63
     ]
    },
    "score": null
@@ -1603,5 +1616,5 @@
    "score": null
   }
  ],
- "maj": "2026-12-13T18:15:56Z"
+ "maj": "2026-12-13T19:00:55Z"
 }
