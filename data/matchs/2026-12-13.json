@@ -583,7 +583,20 @@
     },
     "H45": {
      "prevu": "2026-12-13T13:45:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-13T13:45:54Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 2.57,
+      "N": 3.4,
+      "2": 2.93
+     },
+     "winamax": {
+      "1": 2.3,
+      "N": 3.3,
+      "2": 2.65
+     },
+     "maj_pinnacle": "2026-12-13T13:45:38Z"
     }
    },
    "compos": null,
@@ -592,43 +605,43 @@
    "feux": {
     "issues": {
      "1": {
-      "feu": "vert",
+      "feu": "orange",
       "fleche": "hausse",
-      "pct": 1.6,
-      "ampleur": 1.3,
+      "pct": 3.6,
+      "ampleur": 2.9,
       "raisons": []
      },
      "N": {
       "feu": "orange",
       "fleche": "baisse",
-      "pct": -5.0,
-      "ampleur": 3.6,
+      "pct": -6.1,
+      "ampleur": 4.4,
       "raisons": []
      },
      "2": {
       "feu": "orange",
       "fleche": "hausse",
-      "pct": 4.6,
-      "ampleur": 3.4,
+      "pct": 3.2,
+      "ampleur": 2.4,
       "raisons": []
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
-    "pari": "1N",
-    "phrase": "Le marché annonce : SC Freiburg ne gagne pas (1N)",
+    "pari": "N",
+    "phrase": "Le marché annonce : match nul (N)",
     "incoherent": false,
     "deplacement": {
-     "1": -0.34,
-     "N": 1.6,
-     "2": -1.26
+     "1": -1.11,
+     "N": 1.93,
+     "2": -0.82
     },
     "marge": [
      3.16,
-     2.42
+     2.45
     ]
    },
    "score": null
@@ -1217,5 +1230,5 @@
    "score": null
   }
  ],
- "maj": "2026-12-13T13:30:54Z"
+ "maj": "2026-12-13T13:45:54Z"
 }
