@@ -45,7 +45,20 @@
     },
     "H45": {
      "prevu": "2026-12-14T19:15:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-14T19:15:56Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 2.91,
+      "N": 3.19,
+      "2": 2.68
+     },
+     "winamax": {
+      "1": 2.65,
+      "N": 3.05,
+      "2": 2.5
+     },
+     "maj_pinnacle": "2026-12-14T19:15:53Z"
     }
    },
    "compos": null,
@@ -54,11 +67,13 @@
    "feux": {
     "issues": {
      "1": {
-      "feu": "orange",
+      "feu": "rouge",
       "fleche": "hausse",
-      "pct": 3.4,
-      "ampleur": 2.6,
-      "raisons": []
+      "pct": 9.8,
+      "ampleur": 7.5,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      },
      "N": {
       "feu": "vert",
@@ -68,15 +83,17 @@
       "raisons": []
      },
      "2": {
-      "feu": "vert",
+      "feu": "rouge",
       "fleche": "baisse",
-      "pct": -2.7,
-      "ampleur": 2.1,
-      "raisons": []
+      "pct": -10.1,
+      "ampleur": 8.4,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
@@ -84,13 +101,13 @@
     "phrase": "Le marché annonce : Espanyol ne gagne pas (N2)",
     "incoherent": false,
     "deplacement": {
-     "1": -0.96,
-     "N": -0.17,
-     "2": 1.13
+     "1": -3.27,
+     "N": -0.38,
+     "2": 3.65
     },
     "marge": [
      3.04,
-     2.33
+     3.03
     ]
    },
    "score": null
@@ -139,7 +156,20 @@
     },
     "H45": {
      "prevu": "2026-12-14T19:15:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-14T19:15:56Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 4.6,
+      "N": 3.55,
+      "2": 1.88
+     },
+     "winamax": {
+      "1": 4.0,
+      "N": 3.45,
+      "2": 1.78
+     },
+     "maj_pinnacle": "2026-12-14T19:15:40Z"
     }
    },
    "compos": null,
@@ -148,29 +178,29 @@
    "feux": {
     "issues": {
      "1": {
-      "feu": "orange",
+      "feu": "rouge",
       "fleche": "hausse",
-      "pct": 6.2,
-      "ampleur": 3.9,
+      "pct": 9.3,
+      "ampleur": 5.8,
       "raisons": []
      },
      "N": {
-      "feu": "vert",
+      "feu": "orange",
       "fleche": "baisse",
-      "pct": -2.2,
-      "ampleur": 1.5,
+      "pct": -3.0,
+      "ampleur": 2.1,
       "raisons": []
      },
      "2": {
       "feu": "vert",
       "fleche": "baisse",
-      "pct": -1.0,
-      "ampleur": 1.1,
+      "pct": -2.1,
+      "ampleur": 2.2,
       "raisons": []
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
@@ -178,17 +208,17 @@
     "phrase": "Le marché annonce : Hull City ne gagne pas (N2)",
     "incoherent": false,
     "deplacement": {
-     "1": -1.29,
-     "N": 0.65,
-     "2": 0.64
+     "1": -1.94,
+     "N": 0.84,
+     "2": 1.1
     },
     "marge": [
      3.16,
-     2.94
+     3.1
     ]
    },
    "score": null
   }
  ],
- "maj": "2026-12-14T17:01:55Z"
+ "maj": "2026-12-14T19:15:56Z"
 }
