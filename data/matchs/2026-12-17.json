@@ -1,0 +1,510 @@
+{
+ "date": "2026-12-17",
+ "matchs": [
+  {
+   "id": "ed54680a77b530cac7b71cd152fb638d",
+   "competition": "ECL",
+   "coup_envoi": "2026-12-17T20:00:00Z",
+   "domicile": "AS Monaco",
+   "exterieur": "Lincoln Red Imps FC",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-17T08:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-17T17:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-17T19:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "227b2860f45200bd1ffd98bf92f1b785",
+   "competition": "ECL",
+   "coup_envoi": "2026-12-17T20:00:00Z",
+   "domicile": "Ajax",
+   "exterieur": "Getafe",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-17T08:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-17T17:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-17T19:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "6dc9acb91f2df51f94f63a8ddc2a6b3f",
+   "competition": "ECL",
+   "coup_envoi": "2026-12-17T20:00:00Z",
+   "domicile": "Atalanta BC",
+   "exterieur": "Mjällby AIF",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-17T08:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-17T17:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-17T19:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "3c1656f648edd2a10ed8707c55655af2",
+   "competition": "ECL",
+   "coup_envoi": "2026-12-17T20:00:00Z",
+   "domicile": "FC Lugano",
+   "exterieur": "Sint Truiden",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-17T08:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-17T17:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-17T19:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "9ad4edc5fa3c819130b3664c02160aff",
+   "competition": "ECL",
+   "coup_envoi": "2026-12-17T20:00:00Z",
+   "domicile": "FC Midtjylland",
+   "exterieur": "Hajduk Split",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-17T08:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-17T17:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-17T19:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "10fd5c497504ede7ee05ca45e9a5beef",
+   "competition": "ECL",
+   "coup_envoi": "2026-12-17T20:00:00Z",
+   "domicile": "FC Nordsjaelland",
+   "exterieur": "KuPS Kuopio",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-17T08:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-17T17:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-17T19:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "769ad7f91029eea484eeac72017fe866",
+   "competition": "ECL",
+   "coup_envoi": "2026-12-17T20:00:00Z",
+   "domicile": "FC Twente Enschede",
+   "exterieur": "FC Kairat",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-17T08:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-17T17:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-17T19:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "c4529f036d46ff186e78e6caad4e0852",
+   "competition": "ECL",
+   "coup_envoi": "2026-12-17T20:00:00Z",
+   "domicile": "FK Borac Banja Luka",
+   "exterieur": "Riga FC",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-17T08:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-17T17:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-17T19:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "a0238702c5db76bd4be4524c5416f7e3",
+   "competition": "ECL",
+   "coup_envoi": "2026-12-17T20:00:00Z",
+   "domicile": "FK Jablonec",
+   "exterieur": "FC Iberia 1999",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-17T08:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-17T17:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-17T19:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "85570e402012366d07aac06816743d91",
+   "competition": "ECL",
+   "coup_envoi": "2026-12-17T20:00:00Z",
+   "domicile": "FK Kauno Žalgiris",
+   "exterieur": "SC Freiburg",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-17T08:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-17T17:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-17T19:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "1357e9782cf16f6d9cc532bd9ce260bf",
+   "competition": "ECL",
+   "coup_envoi": "2026-12-17T20:00:00Z",
+   "domicile": "Gent",
+   "exterieur": "SK Brann",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-17T08:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-17T17:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-17T19:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "1bd7aa1e3f60563a1a32de29f80587e9",
+   "competition": "ECL",
+   "coup_envoi": "2026-12-17T20:00:00Z",
+   "domicile": "Inter Club d'Escaldes",
+   "exterieur": "AGF Aarhus",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-17T08:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-17T17:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-17T19:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "e5a9bc88e18d49fd74c1336bb8f9ba01",
+   "competition": "ECL",
+   "coup_envoi": "2026-12-17T20:00:00Z",
+   "domicile": "PFC CSKA Sofia",
+   "exterieur": "FC Thun",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-17T08:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-17T17:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-17T19:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "41479351149319309a91b42fafd352b6",
+   "competition": "ECL",
+   "coup_envoi": "2026-12-17T20:00:00Z",
+   "domicile": "Pafos FC",
+   "exterieur": "Hearts",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-17T08:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-17T17:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-17T19:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "51e2451bc77c91fa96dad326642e22a9",
+   "competition": "ECL",
+   "coup_envoi": "2026-12-17T20:00:00Z",
+   "domicile": "Panathinaikos FC",
+   "exterieur": "Brighton and Hove Albion",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-17T08:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-17T17:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-17T19:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "5d6ee5c808bd63367280e97a4d7c4c5a",
+   "competition": "ECL",
+   "coup_envoi": "2026-12-17T20:00:00Z",
+   "domicile": "Red Star Belgrade",
+   "exterieur": "Trabzonspor",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-17T08:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-17T17:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-17T19:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "1540d70c35405743fea662bf56aecd3b",
+   "competition": "ECL",
+   "coup_envoi": "2026-12-17T20:00:00Z",
+   "domicile": "SC Braga",
+   "exterieur": "KF Egnatia",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-17T08:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-17T17:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-17T19:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "250ed6ff49707e9c39e57916d695d6e7",
+   "competition": "ECL",
+   "coup_envoi": "2026-12-17T20:00:00Z",
+   "domicile": "Universitatea Craiova",
+   "exterieur": "FC Copenhagen",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-17T08:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-17T17:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-17T19:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  }
+ ],
+ "maj": "2026-12-15T15:53:49Z"
+}
