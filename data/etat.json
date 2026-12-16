@@ -26,18 +26,15 @@
    "2026-12-12": 282,
    "2026-12-13": 238,
    "2026-12-14": 224,
-   "2026-12-15": 220
+   "2026-12-15": 220,
+   "2026-12-16": 220
   }
  },
  "foot": {
-  "jour": "2026-12-15",
+  "jour": "2026-12-16",
   "reste": null
  },
  "jours_foot": {
-  "2026-12-10": {
-   "lien_jour": "2026-12-10",
-   "lien_heure": 20
-  },
   "2026-12-11": {
    "lien_jour": "2026-12-11",
    "lien_heure": 16
@@ -177,15 +174,12 @@
    "texte": "API-Football : matchs du 2026-12-07 indisponibles (Your account is suspended, check on https://dashboard.api-football.com.)"
   }
  ],
- "planning_fait_a": "2026-12-15T15:53:49Z",
- "dernier_passage_utile": "2026-12-15T15:53:49Z",
+ "planning_fait_a": "2026-12-16T07:37:33Z",
+ "dernier_passage_utile": "2026-12-16T07:37:33Z",
  "reveil": {
   "dernier": "2026-12-14T20:00:00Z",
   "muet": false,
   "verifie_a": "2026-12-14T20:00:57Z"
  },
- "scores_odds": {
-  "LIGA": "2026-12-15",
-  "PL": "2026-12-15"
- }
+ "scores_odds": {}
 }
