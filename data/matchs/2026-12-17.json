@@ -29,7 +29,16 @@
     },
     "H45": {
      "prevu": "2026-12-17T19:15:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-17T19:16:03Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 1.02,
+      "N": 19.31,
+      "2": 31.48
+     },
+     "winamax": null,
+     "maj_pinnacle": "2026-12-17T19:15:48Z"
     }
    },
    "compos": null,
@@ -75,7 +84,16 @@
     },
     "H45": {
      "prevu": "2026-12-17T19:15:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-17T19:16:03Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 1.48,
+      "N": 4.8,
+      "2": 6.31
+     },
+     "winamax": null,
+     "maj_pinnacle": "2026-12-17T19:15:48Z"
     }
    },
    "compos": null,
@@ -84,31 +102,31 @@
    "feux": {
     "issues": {
      "1": {
-      "feu": "rouge",
+      "feu": "orange",
       "fleche": "hausse",
-      "pct": 6.3,
-      "ampleur": 9.0,
-      "raisons": [
-       "petite cote : mouvement plus fort qu'il n'y paraît"
-      ]
+      "pct": 3.5,
+      "ampleur": 5.1,
+      "raisons": []
      },
      "N": {
-      "feu": "rouge",
+      "feu": "orange",
       "fleche": "baisse",
-      "pct": -7.4,
-      "ampleur": 4.9,
+      "pct": -4.4,
+      "ampleur": 2.8,
       "raisons": []
      },
      "2": {
       "feu": "rouge",
       "fleche": "baisse",
-      "pct": -9.7,
-      "ampleur": 6.2,
-      "raisons": []
+      "pct": -4.2,
+      "ampleur": 2.6,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
@@ -116,13 +134,13 @@
     "phrase": "Le marché annonce : Ajax ne gagne pas (N2)",
     "incoherent": false,
     "deplacement": {
-     "1": -3.39,
-     "N": 1.69,
-     "2": 1.7
+     "1": -1.77,
+     "N": 1.02,
+     "2": 0.75
     },
     "marge": [
      5.02,
-     4.1
+     4.25
     ]
    },
    "score": null
@@ -163,7 +181,16 @@
     },
     "H45": {
      "prevu": "2026-12-17T19:15:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-17T19:16:03Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 1.14,
+      "N": 9.13,
+      "2": 16.71
+     },
+     "winamax": null,
+     "maj_pinnacle": "2026-12-17T19:15:48Z"
     }
    },
    "compos": null,
@@ -174,8 +201,8 @@
      "1": {
       "feu": "rouge",
       "fleche": "baisse",
-      "pct": -3.4,
-      "ampleur": 10.6,
+      "pct": -2.6,
+      "ampleur": 7.6,
       "raisons": [
        "petite cote : mouvement plus fort qu'il n'y paraît"
       ]
@@ -183,20 +210,24 @@
      "N": {
       "feu": "violet",
       "fleche": "hausse",
-      "pct": 22.0,
-      "ampleur": 11.8,
-      "raisons": []
+      "pct": 16.8,
+      "ampleur": 9.1,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      },
      "2": {
       "feu": "violet",
       "fleche": "hausse",
-      "pct": 28.7,
-      "ampleur": 14.3,
-      "raisons": []
+      "pct": 16.7,
+      "ampleur": 8.6,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
@@ -204,13 +235,13 @@
     "phrase": "Le marché annonce : Atalanta BC gagne (1)",
     "incoherent": false,
     "deplacement": {
-     "1": 3.55,
-     "N": -2.11,
-     "2": -1.44
+     "1": 2.6,
+     "N": -1.69,
+     "2": -0.92
     },
     "marge": [
      5.24,
-     4.4
+     4.66
     ]
    },
    "score": null
@@ -251,7 +282,16 @@
     },
     "H45": {
      "prevu": "2026-12-17T19:15:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-17T19:16:03Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 2.24,
+      "N": 3.6,
+      "2": 3.21
+     },
+     "winamax": null,
+     "maj_pinnacle": "2026-12-17T19:15:48Z"
     }
    },
    "compos": null,
@@ -262,27 +302,31 @@
      "1": {
       "feu": "rouge",
       "fleche": "hausse",
-      "pct": 7.8,
-      "ampleur": 6.7,
-      "raisons": []
+      "pct": 2.8,
+      "ampleur": 2.4,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      },
      "N": {
-      "feu": "vert",
+      "feu": "orange",
       "fleche": "baisse",
-      "pct": -2.7,
-      "ampleur": 1.8,
+      "pct": -4.3,
+      "ampleur": 3.0,
       "raisons": []
      },
      "2": {
-      "feu": "orange",
-      "fleche": "baisse",
-      "pct": -6.0,
-      "ampleur": 4.6,
-      "raisons": []
+      "feu": "rouge",
+      "fleche": "hausse",
+      "pct": 1.9,
+      "ampleur": 1.4,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
@@ -290,13 +334,13 @@
     "phrase": "Le marché annonce : FC Lugano ne gagne pas (N2)",
     "incoherent": false,
     "deplacement": {
-     "1": -2.97,
-     "N": 0.84,
-     "2": 2.13
+     "1": -0.91,
+     "N": 1.3,
+     "2": -0.38
     },
     "marge": [
      4.21,
-     3.66
+     3.57
     ]
    },
    "score": null
@@ -337,7 +381,16 @@
     },
     "H45": {
      "prevu": "2026-12-17T19:15:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-17T19:16:03Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 1.54,
+      "N": 4.55,
+      "2": 5.87
+     },
+     "winamax": null,
+     "maj_pinnacle": "2026-12-17T19:15:48Z"
     }
    },
    "compos": null,
@@ -348,41 +401,43 @@
      "1": {
       "feu": "vert",
       "fleche": "baisse",
-      "pct": -1.9,
-      "ampleur": 2.6,
+      "pct": -0.6,
+      "ampleur": 0.9,
       "raisons": []
      },
      "N": {
-      "feu": "orange",
+      "feu": "rouge",
       "fleche": "hausse",
-      "pct": 6.8,
-      "ampleur": 4.2,
-      "raisons": []
+      "pct": 2.5,
+      "ampleur": 1.6,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      },
      "2": {
       "feu": "orange",
       "fleche": "hausse",
-      "pct": 3.0,
-      "ampleur": 1.8,
+      "pct": 4.1,
+      "ampleur": 2.4,
       "raisons": []
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
-    "pari": "12",
-    "phrase": "Le marché annonce : pas de match nul (12)",
+    "pari": null,
+    "phrase": "Le marché annonce : pas de mouvement net",
     "incoherent": false,
     "deplacement": {
-     "1": 1.62,
-     "N": -1.23,
-     "2": -0.39
+     "1": 0.89,
+     "N": -0.35,
+     "2": -0.53
     },
     "marge": [
      4.77,
-     4.1
+     3.95
     ]
    },
    "score": null
@@ -423,7 +478,16 @@
     },
     "H45": {
      "prevu": "2026-12-17T19:15:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-17T19:16:03Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 1.1,
+      "N": 11.84,
+      "2": 22.83
+     },
+     "winamax": null,
+     "maj_pinnacle": "2026-12-17T19:15:48Z"
     }
    },
    "compos": null,
@@ -434,29 +498,34 @@
      "1": {
       "feu": "rouge",
       "fleche": "baisse",
-      "pct": -2.7,
-      "ampleur": 11.2,
+      "pct": -0.9,
+      "ampleur": 3.4,
       "raisons": [
-       "petite cote : mouvement plus fort qu'il n'y paraît"
+       "petite cote : mouvement plus fort qu'il n'y paraît",
+       "plus de 4 % entre H-3 et H-45"
       ]
      },
      "N": {
-      "feu": "violet",
+      "feu": "rouge",
       "fleche": "hausse",
-      "pct": 20.7,
-      "ampleur": 10.8,
-      "raisons": []
+      "pct": 13.6,
+      "ampleur": 7.2,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      },
      "2": {
       "feu": "violet",
       "fleche": "hausse",
-      "pct": 32.2,
-      "ampleur": 15.7,
-      "raisons": []
+      "pct": 18.0,
+      "ampleur": 9.0,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
@@ -464,13 +533,13 @@
     "phrase": "Le marché annonce : FC Nordsjaelland gagne (1)",
     "incoherent": false,
     "deplacement": {
-     "1": 2.73,
-     "N": -1.54,
-     "2": -1.19
+     "1": 1.72,
+     "N": -1.01,
+     "2": -0.71
     },
     "marge": [
      4.85,
-     4.45
+     3.74
     ]
    },
    "score": null
@@ -511,7 +580,16 @@
     },
     "H45": {
      "prevu": "2026-12-17T19:15:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-17T19:16:03Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 1.16,
+      "N": 8.68,
+      "2": 15.18
+     },
+     "winamax": null,
+     "maj_pinnacle": "2026-12-17T19:15:48Z"
     }
    },
    "compos": null,
@@ -521,28 +599,30 @@
     "issues": {
      "1": {
       "feu": "vert",
-      "fleche": "stable",
-      "pct": 0.0,
-      "ampleur": 0.0,
+      "fleche": "hausse",
+      "pct": 0.9,
+      "ampleur": 2.5,
       "raisons": []
      },
      "N": {
-      "feu": "orange",
+      "feu": "vert",
       "fleche": "hausse",
-      "pct": 4.0,
-      "ampleur": 2.2,
+      "pct": 2.6,
+      "ampleur": 1.5,
       "raisons": []
      },
      "2": {
-      "feu": "vert",
-      "fleche": "hausse",
-      "pct": 2.3,
-      "ampleur": 1.2,
-      "raisons": []
+      "feu": "rouge",
+      "fleche": "baisse",
+      "pct": -2.4,
+      "ampleur": 1.3,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
@@ -550,13 +630,13 @@
     "phrase": "Le marché annonce : pas de mouvement net",
     "incoherent": false,
     "deplacement": {
-     "1": 0.47,
-     "N": -0.37,
-     "2": -0.1
+     "1": -0.01,
+     "N": -0.19,
+     "2": 0.2
     },
     "marge": [
      5.21,
-     4.61
+     4.32
     ]
    },
    "score": null
@@ -597,7 +677,16 @@
     },
     "H45": {
      "prevu": "2026-12-17T19:15:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-17T19:16:03Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 1.87,
+      "N": 4.01,
+      "2": 3.94
+     },
+     "winamax": null,
+     "maj_pinnacle": "2026-12-17T19:15:48Z"
     }
    },
    "compos": null,
@@ -606,43 +695,45 @@
    "feux": {
     "issues": {
      "1": {
-      "feu": "vert",
+      "feu": "orange",
       "fleche": "baisse",
-      "pct": -0.5,
-      "ampleur": 0.5,
+      "pct": -3.6,
+      "ampleur": 3.8,
       "raisons": []
      },
      "N": {
-      "feu": "vert",
+      "feu": "orange",
       "fleche": "hausse",
-      "pct": 2.3,
-      "ampleur": 1.5,
+      "pct": 3.4,
+      "ampleur": 2.2,
       "raisons": []
      },
      "2": {
-      "feu": "vert",
+      "feu": "rouge",
       "fleche": "hausse",
-      "pct": 0.5,
-      "ampleur": 0.4,
-      "raisons": []
+      "pct": 6.8,
+      "ampleur": 4.5,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
-    "pari": null,
-    "phrase": "Le marché annonce : pas de mouvement net",
+    "pari": "1",
+    "phrase": "Le marché annonce : FK Borac Banja Luka gagne (1)",
     "incoherent": false,
     "deplacement": {
-     "1": 0.48,
-     "N": -0.45,
-     "2": -0.02
+     "1": 2.16,
+     "N": -0.66,
+     "2": -1.5
     },
     "marge": [
      4.42,
-     3.96
+     3.79
     ]
    },
    "score": null
@@ -683,7 +774,16 @@
     },
     "H45": {
      "prevu": "2026-12-17T19:15:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-17T19:16:03Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 1.36,
+      "N": 5.23,
+      "2": 8.79
+     },
+     "winamax": null,
+     "maj_pinnacle": "2026-12-17T19:15:48Z"
     }
    },
    "compos": null,
@@ -692,31 +792,36 @@
    "feux": {
     "issues": {
      "1": {
-      "feu": "violet",
+      "feu": "rouge",
       "fleche": "baisse",
-      "pct": -9.0,
-      "ampleur": 16.4,
+      "pct": -6.2,
+      "ampleur": 10.5,
       "raisons": [
-       "petite cote : mouvement plus fort qu'il n'y paraît"
+       "petite cote : mouvement plus fort qu'il n'y paraît",
+       "plus de 4 % entre H-3 et H-45"
       ]
      },
      "N": {
-      "feu": "violet",
+      "feu": "rouge",
       "fleche": "hausse",
-      "pct": 17.8,
-      "ampleur": 10.7,
-      "raisons": []
+      "pct": 12.5,
+      "ampleur": 7.6,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      },
      "2": {
       "feu": "violet",
       "fleche": "hausse",
-      "pct": 39.2,
-      "ampleur": 20.6,
-      "raisons": []
+      "pct": 26.8,
+      "ampleur": 14.5,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
@@ -724,13 +829,13 @@
     "phrase": "Le marché annonce : FK Jablonec gagne (1)",
     "incoherent": false,
     "deplacement": {
-     "1": 6.84,
-     "N": -3.02,
-     "2": -3.83
+     "1": 4.94,
+     "N": -2.12,
+     "2": -2.82
     },
     "marge": [
      4.9,
-     4.37
+     4.03
     ]
    },
    "score": null
@@ -771,7 +876,16 @@
     },
     "H45": {
      "prevu": "2026-12-17T19:15:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-17T19:16:03Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 18.18,
+      "N": 6.95,
+      "2": 1.18
+     },
+     "winamax": null,
+     "maj_pinnacle": "2026-12-17T19:15:48Z"
     }
    },
    "compos": null,
@@ -782,29 +896,33 @@
      "1": {
       "feu": "violet",
       "fleche": "hausse",
-      "pct": 45.1,
-      "ampleur": 21.9,
-      "raisons": []
+      "pct": 37.2,
+      "ampleur": 18.4,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      },
      "N": {
-      "feu": "violet",
+      "feu": "rouge",
       "fleche": "hausse",
-      "pct": 18.4,
-      "ampleur": 10.3,
-      "raisons": []
+      "pct": 12.3,
+      "ampleur": 7.0,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      },
      "2": {
       "feu": "rouge",
       "fleche": "baisse",
-      "pct": -4.9,
-      "ampleur": 12.9,
+      "pct": -4.1,
+      "ampleur": 10.4,
       "raisons": [
        "petite cote : mouvement plus fort qu'il n'y paraît"
       ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
@@ -812,13 +930,13 @@
     "phrase": "Le marché annonce : SC Freiburg gagne (2)",
     "incoherent": false,
     "deplacement": {
-     "1": -2.2,
-     "N": -2.31,
-     "2": 4.51
+     "1": -1.93,
+     "N": -1.63,
+     "2": 3.56
     },
     "marge": [
      5.0,
-     4.32
+     4.63
     ]
    },
    "score": null
@@ -859,7 +977,16 @@
     },
     "H45": {
      "prevu": "2026-12-17T19:15:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-17T19:16:03Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 1.9,
+      "N": 3.79,
+      "2": 4.04
+     },
+     "winamax": null,
+     "maj_pinnacle": "2026-12-17T19:15:48Z"
     }
    },
    "compos": null,
@@ -868,29 +995,35 @@
    "feux": {
     "issues": {
      "1": {
-      "feu": "violet",
+      "feu": "rouge",
       "fleche": "hausse",
-      "pct": 18.2,
-      "ampleur": 18.3,
-      "raisons": []
+      "pct": 8.0,
+      "ampleur": 8.4,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      },
      "N": {
       "feu": "rouge",
       "fleche": "baisse",
-      "pct": -10.1,
-      "ampleur": 7.4,
-      "raisons": []
+      "pct": -6.4,
+      "ampleur": 4.5,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      },
      "2": {
-      "feu": "violet",
+      "feu": "rouge",
       "fleche": "baisse",
-      "pct": -18.6,
-      "ampleur": 14.6,
-      "raisons": []
+      "pct": -7.1,
+      "ampleur": 4.9,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
@@ -898,13 +1031,13 @@
     "phrase": "Le marché annonce : Gent ne gagne pas (N2)",
     "incoherent": false,
     "deplacement": {
-     "1": -8.05,
-     "N": 2.84,
-     "2": 5.22
+     "1": -3.65,
+     "N": 1.8,
+     "2": 1.85
     },
     "marge": [
      4.5,
-     3.8
+     3.77
     ]
    },
    "score": null
@@ -945,7 +1078,16 @@
     },
     "H45": {
      "prevu": "2026-12-17T19:15:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-17T19:16:03Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 8.34,
+      "N": 5.5,
+      "2": 1.35
+     },
+     "winamax": null,
+     "maj_pinnacle": "2026-12-17T19:15:48Z"
     }
    },
    "compos": null,
@@ -956,15 +1098,15 @@
      "1": {
       "feu": "violet",
       "fleche": "hausse",
-      "pct": 42.2,
-      "ampleur": 22.7,
+      "pct": 42.6,
+      "ampleur": 22.8,
       "raisons": []
      },
      "N": {
       "feu": "violet",
       "fleche": "hausse",
-      "pct": 15.1,
-      "ampleur": 9.0,
+      "pct": 15.3,
+      "ampleur": 9.1,
       "raisons": []
      },
      "2": {
@@ -977,8 +1119,8 @@
       ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
@@ -986,13 +1128,13 @@
     "phrase": "Le marché annonce : AGF Aarhus gagne (2)",
     "incoherent": false,
     "deplacement": {
-     "1": -4.8,
-     "N": -2.56,
-     "2": 7.36
+     "1": -4.82,
+     "N": -2.58,
+     "2": 7.4
     },
     "marge": [
      4.73,
-     4.31
+     4.25
     ]
    },
    "score": null
@@ -1033,7 +1175,16 @@
     },
     "H45": {
      "prevu": "2026-12-17T19:15:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-17T19:16:03Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 1.57,
+      "N": 4.71,
+      "2": 5.22
+     },
+     "winamax": null,
+     "maj_pinnacle": "2026-12-17T19:15:48Z"
     }
    },
    "compos": null,
@@ -1042,45 +1193,48 @@
    "feux": {
     "issues": {
      "1": {
-      "feu": "orange",
+      "feu": "rouge",
       "fleche": "baisse",
-      "pct": -3.0,
-      "ampleur": 3.7,
+      "pct": -6.0,
+      "ampleur": 7.9,
       "raisons": [
-       "petite cote : mouvement plus fort qu'il n'y paraît"
+       "petite cote : mouvement plus fort qu'il n'y paraît",
+       "plus de 4 % entre H-3 et H-45"
       ]
      },
      "N": {
       "feu": "rouge",
       "fleche": "hausse",
-      "pct": 10.3,
-      "ampleur": 6.5,
+      "pct": 12.7,
+      "ampleur": 7.9,
       "raisons": []
      },
      "2": {
-      "feu": "vert",
-      "fleche": "baisse",
-      "pct": -0.6,
-      "ampleur": 0.4,
-      "raisons": []
+      "feu": "rouge",
+      "fleche": "hausse",
+      "pct": 7.6,
+      "ampleur": 4.6,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
-    "pari": "12",
-    "phrase": "Le marché annonce : pas de match nul (12)",
+    "pari": "1",
+    "phrase": "Le marché annonce : PFC CSKA Sofia gagne (1)",
     "incoherent": false,
     "deplacement": {
-     "1": 1.91,
-     "N": -2.09,
-     "2": 0.17
+     "1": 3.85,
+     "N": -2.51,
+     "2": -1.34
     },
     "marge": [
      4.42,
-     4.17
+     4.08
     ]
    },
    "score": null
@@ -1121,7 +1275,16 @@
     },
     "H45": {
      "prevu": "2026-12-17T19:15:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-17T19:16:03Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 2.8,
+      "N": 3.79,
+      "2": 2.41
+     },
+     "winamax": null,
+     "maj_pinnacle": "2026-12-17T19:15:48Z"
     }
    },
    "compos": null,
@@ -1132,27 +1295,29 @@
      "1": {
       "feu": "violet",
       "fleche": "hausse",
-      "pct": 21.4,
-      "ampleur": 16.3,
-      "raisons": []
+      "pct": 15.2,
+      "ampleur": 11.9,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      },
      "N": {
-      "feu": "orange",
+      "feu": "vert",
       "fleche": "baisse",
-      "pct": -3.4,
-      "ampleur": 2.3,
+      "pct": -2.3,
+      "ampleur": 1.6,
       "raisons": []
      },
      "2": {
       "feu": "rouge",
       "fleche": "baisse",
-      "pct": -13.4,
-      "ampleur": 12.5,
+      "pct": -10.1,
+      "ampleur": 8.9,
       "raisons": []
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
@@ -1160,13 +1325,13 @@
     "phrase": "Le marché annonce : Pafos FC ne gagne pas (N2)",
     "incoherent": false,
     "deplacement": {
-     "1": -6.78,
-     "N": 1.0,
-     "2": 5.78
+     "1": -5.0,
+     "N": 0.74,
+     "2": 4.26
     },
     "marge": [
      4.24,
-     3.67
+     3.59
     ]
    },
    "score": null
@@ -1207,7 +1372,16 @@
     },
     "H45": {
      "prevu": "2026-12-17T19:15:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-17T19:16:03Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 4.47,
+      "N": 3.85,
+      "2": 1.8
+     },
+     "winamax": null,
+     "maj_pinnacle": "2026-12-17T19:15:48Z"
     }
    },
    "compos": null,
@@ -1217,42 +1391,46 @@
     "issues": {
      "1": {
       "feu": "rouge",
-      "fleche": "baisse",
-      "pct": -8.7,
-      "ampleur": 6.1,
-      "raisons": []
+      "fleche": "hausse",
+      "pct": 5.2,
+      "ampleur": 3.3,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      },
      "N": {
       "feu": "vert",
       "fleche": "hausse",
-      "pct": 1.1,
-      "ampleur": 0.7,
+      "pct": 2.9,
+      "ampleur": 2.0,
       "raisons": []
      },
      "2": {
-      "feu": "orange",
-      "fleche": "hausse",
-      "pct": 4.9,
-      "ampleur": 4.9,
-      "raisons": []
+      "feu": "rouge",
+      "fleche": "baisse",
+      "pct": -2.7,
+      "ampleur": 2.9,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
-    "pari": "1N",
-    "phrase": "Le marché annonce : Brighton and Hove Albion ne gagne pas (1N)",
+    "pari": "2",
+    "phrase": "Le marché annonce : Brighton and Hove Albion gagne (2)",
     "incoherent": false,
     "deplacement": {
-     "1": 2.28,
-     "N": -0.14,
-     "2": -2.14
+     "1": -1.02,
+     "N": -0.63,
+     "2": 1.65
     },
     "marge": [
      4.32,
-     3.77
+     3.9
     ]
    },
    "score": null
@@ -1293,7 +1471,16 @@
     },
     "H45": {
      "prevu": "2026-12-17T19:15:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-17T19:16:03Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 2.0,
+      "N": 3.67,
+      "2": 3.77
+     },
+     "winamax": null,
+     "maj_pinnacle": "2026-12-17T19:15:48Z"
     }
    },
    "compos": null,
@@ -1302,29 +1489,33 @@
    "feux": {
     "issues": {
      "1": {
-      "feu": "orange",
+      "feu": "rouge",
       "fleche": "baisse",
-      "pct": -5.0,
-      "ampleur": 4.7,
-      "raisons": []
+      "pct": -9.5,
+      "ampleur": 9.6,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      },
      "N": {
-      "feu": "orange",
+      "feu": "vert",
       "fleche": "baisse",
-      "pct": -3.8,
-      "ampleur": 2.7,
+      "pct": -0.8,
+      "ampleur": 0.6,
       "raisons": []
      },
      "2": {
-      "feu": "rouge",
+      "feu": "violet",
       "fleche": "hausse",
-      "pct": 14.1,
-      "ampleur": 9.7,
-      "raisons": []
+      "pct": 20.4,
+      "ampleur": 13.8,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
@@ -1332,13 +1523,13 @@
     "phrase": "Le marché annonce : Trabzonspor ne gagne pas (1N)",
     "incoherent": false,
     "deplacement": {
-     "1": 2.5,
-     "N": 1.15,
-     "2": -3.65
+     "1": 4.77,
+     "N": 0.33,
+     "2": -5.09
     },
     "marge": [
      4.22,
-     3.72
+     3.77
     ]
    },
    "score": null
@@ -1379,7 +1570,16 @@
     },
     "H45": {
      "prevu": "2026-12-17T19:15:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-17T19:16:03Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 1.24,
+      "N": 6.35,
+      "2": 12.35
+     },
+     "winamax": null,
+     "maj_pinnacle": "2026-12-17T19:15:48Z"
     }
    },
    "compos": null,
@@ -1388,29 +1588,33 @@
    "feux": {
     "issues": {
      "1": {
-      "feu": "vert",
+      "feu": "orange",
       "fleche": "hausse",
-      "pct": 0.8,
-      "ampleur": 1.8,
-      "raisons": []
+      "pct": 1.6,
+      "ampleur": 3.6,
+      "raisons": [
+       "petite cote : mouvement plus fort qu'il n'y paraît"
+      ]
      },
      "N": {
       "feu": "vert",
       "fleche": "baisse",
-      "pct": -0.3,
-      "ampleur": 0.2,
+      "pct": -1.4,
+      "ampleur": 0.8,
       "raisons": []
      },
      "2": {
-      "feu": "orange",
-      "fleche": "hausse",
-      "pct": 4.0,
-      "ampleur": 2.2,
-      "raisons": []
+      "feu": "rouge",
+      "fleche": "baisse",
+      "pct": -2.5,
+      "ampleur": 1.4,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
@@ -1418,13 +1622,13 @@
     "phrase": "Le marché annonce : pas de mouvement net",
     "incoherent": false,
     "deplacement": {
-     "1": 0.05,
-     "N": 0.18,
-     "2": -0.23
+     "1": -0.6,
+     "N": 0.34,
+     "2": 0.26
     },
     "marge": [
      5.39,
-     4.46
+     4.49
     ]
    },
    "score": null
@@ -1465,7 +1669,16 @@
     },
     "H45": {
      "prevu": "2026-12-17T19:15:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-17T19:16:03Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 2.57,
+      "N": 3.41,
+      "2": 2.83
+     },
+     "winamax": null,
+     "maj_pinnacle": "2026-12-17T19:15:48Z"
     }
    },
    "compos": null,
@@ -1474,47 +1687,51 @@
    "feux": {
     "issues": {
      "1": {
-      "feu": "vert",
+      "feu": "rouge",
       "fleche": "hausse",
-      "pct": 1.7,
-      "ampleur": 1.4,
-      "raisons": []
+      "pct": 8.0,
+      "ampleur": 6.5,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      },
      "N": {
       "feu": "vert",
-      "fleche": "hausse",
-      "pct": 0.3,
+      "fleche": "baisse",
+      "pct": -0.3,
       "ampleur": 0.2,
       "raisons": []
      },
      "2": {
-      "feu": "vert",
-      "fleche": "stable",
-      "pct": 0.0,
-      "ampleur": 0.0,
-      "raisons": []
+      "feu": "rouge",
+      "fleche": "baisse",
+      "pct": -6.6,
+      "ampleur": 5.2,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
-    "pari": null,
-    "phrase": "Le marché annonce : pas de mouvement net",
+    "pari": "N2",
+    "phrase": "Le marché annonce : Universitatea Craiova ne gagne pas (N2)",
     "incoherent": false,
     "deplacement": {
-     "1": -0.37,
-     "N": 0.13,
-     "2": 0.24
+     "1": -2.73,
+     "N": 0.27,
+     "2": 2.46
     },
     "marge": [
      4.26,
-     3.48
+     3.57
     ]
    },
    "score": null
   }
  ],
- "maj": "2026-12-17T18:20:57Z"
+ "maj": "2026-12-17T19:16:03Z"
 }
