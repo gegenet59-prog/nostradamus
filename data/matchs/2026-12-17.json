@@ -20,7 +20,7 @@
     },
     "H3": {
      "prevu": "2026-12-17T17:00:00Z",
-     "etat": "vide",
+     "etat": "vide_definitif",
      "fait_a": "2026-12-17T17:00:59Z",
      "retard_min": 1,
      "pinnacle": null,
@@ -1516,5 +1516,5 @@
    "score": null
   }
  ],
- "maj": "2026-12-17T17:00:59Z"
+ "maj": "2026-12-17T18:20:57Z"
 }
