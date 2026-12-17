@@ -11,7 +11,7 @@
    "releves": {
     "H12": {
      "prevu": "2026-12-17T08:00:00Z",
-     "etat": "vide",
+     "etat": "vide_definitif",
      "fait_a": "2026-12-17T08:00:54Z",
      "retard_min": 1,
      "pinnacle": null,
@@ -664,5 +664,5 @@
    "score": null
   }
  ],
- "maj": "2026-12-17T08:00:54Z"
+ "maj": "2026-12-17T12:01:02Z"
 }
