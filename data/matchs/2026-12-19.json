@@ -1,0 +1,370 @@
+{
+ "date": "2026-12-19",
+ "matchs": [
+  {
+   "id": "fc73f0c76cc7c7d2a4c371486578dddd",
+   "competition": "PL",
+   "coup_envoi": "2026-12-19T12:30:00Z",
+   "domicile": "Brentford",
+   "exterieur": "Newcastle United",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-19T00:30:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-19T09:30:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-19T11:45:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "4e063d889e9d5d8bc623315204500961",
+   "competition": "LIGA",
+   "coup_envoi": "2026-12-19T13:00:00Z",
+   "domicile": "Sevilla",
+   "exterieur": "Real Racing Club de Santander",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-19T01:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-19T10:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-19T12:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "89ba6600a4435ce9f3105249d817181f",
+   "competition": "BL",
+   "coup_envoi": "2026-12-19T14:30:00Z",
+   "domicile": "Augsburg",
+   "exterieur": "SC Paderborn",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-19T02:30:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-19T11:30:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-19T13:45:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "93366399c3dcfe51628430ae56bb543d",
+   "competition": "BL",
+   "coup_envoi": "2026-12-19T14:30:00Z",
+   "domicile": "Bayer Leverkusen",
+   "exterieur": "Eintracht Frankfurt",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-19T02:30:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-19T11:30:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-19T13:45:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "49b6a52e56428849ae93399bf72cae75",
+   "competition": "BL",
+   "coup_envoi": "2026-12-19T14:30:00Z",
+   "domicile": "Elversberg",
+   "exterieur": "Hamburger SV",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-19T02:30:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-19T11:30:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-19T13:45:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "592b678b0f51776333175cc4990ca4fd",
+   "competition": "BL",
+   "coup_envoi": "2026-12-19T14:30:00Z",
+   "domicile": "FSV Mainz 05",
+   "exterieur": "1. FC Köln",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-19T02:30:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-19T11:30:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-19T13:45:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "f5e520d67f4c776f3b24ba967e835d4c",
+   "competition": "PL",
+   "coup_envoi": "2026-12-19T15:00:00Z",
+   "domicile": "Bournemouth",
+   "exterieur": "Coventry City",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-19T03:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-19T12:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-19T14:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "66284619d2539becc21eabc92bcfdc67",
+   "competition": "PL",
+   "coup_envoi": "2026-12-19T15:00:00Z",
+   "domicile": "Leeds United",
+   "exterieur": "Fulham",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-19T03:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-19T12:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-19T14:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "071f9e0e91b0a046d4ea64ceb0634310",
+   "competition": "PL",
+   "coup_envoi": "2026-12-19T15:00:00Z",
+   "domicile": "Manchester City",
+   "exterieur": "Hull City",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-19T03:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-19T12:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-19T14:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "3e1b08cd98612c721defb58a375b1920",
+   "competition": "LIGA",
+   "coup_envoi": "2026-12-19T15:15:00Z",
+   "domicile": "Valencia",
+   "exterieur": "Espanyol",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-19T03:15:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-19T12:15:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-19T14:30:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "97932228df42d4a81f22f3863058756c",
+   "competition": "BL",
+   "coup_envoi": "2026-12-19T17:30:00Z",
+   "domicile": "RB Leipzig",
+   "exterieur": "Borussia Dortmund",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-19T05:30:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-19T14:30:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-19T16:45:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "031ed5df797e224f00ff459e454c7013",
+   "competition": "LIGA",
+   "coup_envoi": "2026-12-19T17:30:00Z",
+   "domicile": "CA Osasuna",
+   "exterieur": "Villarreal",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-19T05:30:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-19T14:30:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-19T16:45:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "6a21bda9a4928a268d1cf1c325cc4c2e",
+   "competition": "PL",
+   "coup_envoi": "2026-12-19T17:30:00Z",
+   "domicile": "Liverpool",
+   "exterieur": "Tottenham Hotspur",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-19T05:30:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-19T14:30:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-19T16:45:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  }
+ ],
+ "maj": "2026-12-17T06:29:19Z"
+}
