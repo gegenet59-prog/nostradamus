@@ -364,7 +364,35 @@
    "feux": null,
    "marche": null,
    "score": null
+  },
+  {
+   "id": "c12d606772a0fb6a8391f1fb99b89f91",
+   "competition": "LIGA",
+   "coup_envoi": "2026-12-19T20:00:00Z",
+   "domicile": "Barcelona",
+   "exterieur": "Real Sociedad",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-19T08:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-19T17:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-19T19:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
   }
  ],
- "maj": "2026-12-17T06:29:19Z"
+ "maj": "2026-12-17T13:41:32Z"
 }
