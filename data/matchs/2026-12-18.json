@@ -113,8 +113,13 @@
      2.94
     ]
    },
-   "score": null
+   "score": {
+    "domicile": 2,
+    "exterieur": 0,
+    "issue": "1",
+    "statut": "FT"
+   }
   }
  ],
- "maj": "2026-12-18T18:46:01Z"
+ "maj": "2026-12-18T22:33:11Z"
 }
