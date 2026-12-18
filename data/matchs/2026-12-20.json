@@ -308,7 +308,35 @@
    "feux": null,
    "marche": null,
    "score": null
+  },
+  {
+   "id": "f39ad3b2d7ee539f8c661ce41b931a29",
+   "competition": "LIGA",
+   "coup_envoi": "2026-12-20T20:00:00Z",
+   "domicile": "Deportivo La Coruña",
+   "exterieur": "Real Madrid",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-20T08:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-20T17:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-20T19:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
   }
  ],
- "maj": "2026-12-18T07:17:28Z"
+ "maj": "2026-12-18T14:04:50Z"
 }
