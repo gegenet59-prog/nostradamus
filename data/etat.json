@@ -29,19 +29,16 @@
    "2026-12-15": 220,
    "2026-12-16": 220,
    "2026-12-17": 215,
-   "2026-12-18": 210
+   "2026-12-18": 210,
+   "2026-12-19": 210
   }
  },
  "foot": {
-  "jour": "2026-12-18",
+  "jour": "2026-12-19",
   "reste": null,
-  "suspendu": "2026-12-18"
+  "suspendu": "2026-12-19"
  },
  "jours_foot": {
-  "2026-12-13": {
-   "lien_jour": "2026-12-13",
-   "lien_heure": 18
-  },
   "2026-12-14": {
    "lien_jour": "2026-12-14",
    "lien_heure": 16
@@ -53,9 +50,21 @@
   "2026-12-18": {
    "lien_jour": "2026-12-18",
    "lien_heure": 22
+  },
+  "2026-12-19": {
+   "lien_jour": "2026-12-19",
+   "lien_heure": 0
   }
  },
  "alertes": [
+  {
+   "quand": "2026-12-19T00:29:58Z",
+   "texte": "API-Football : compte suspendu — plus aucun score, compo ni absent ne rentrera tant qu'il n'est pas réactivé sur dashboard.api-football.com"
+  },
+  {
+   "quand": "2026-12-19T00:29:58Z",
+   "texte": "API-Football : matchs du 2026-12-19 indisponibles (Your account is suspended, check on https://dashboard.api-football.com.)"
+  },
   {
    "quand": "2026-12-18T22:33:11Z",
    "texte": "API-Football : matchs du 2026-12-18 indisponibles (Your account is suspended, check on https://dashboard.api-football.com.)"
@@ -167,24 +176,14 @@
   {
    "quand": "2026-12-10T20:00:58Z",
    "texte": "API-Football : matchs du 2026-12-10 indisponibles (Your account is suspended, check on https://dashboard.api-football.com.)"
-  },
-  {
-   "quand": "2026-12-10T14:44:59Z",
-   "texte": "API-Football : matchs du 2026-12-10 indisponibles (Your account is suspended, check on https://dashboard.api-football.com.)"
-  },
-  {
-   "quand": "2026-12-10T05:44:56Z",
-   "texte": "API-Football : compte suspendu — plus aucun score, compo ni absent ne rentrera tant qu'il n'est pas réactivé sur dashboard.api-football.com"
   }
  ],
  "planning_fait_a": "2026-12-18T22:33:11Z",
- "dernier_passage_utile": "2026-12-18T22:33:11Z",
+ "dernier_passage_utile": "2026-12-19T00:29:58Z",
  "reveil": {
-  "dernier": "2026-12-18T19:30:00Z",
+  "dernier": "2026-12-19T00:15:00Z",
   "muet": false,
-  "verifie_a": "2026-12-18T19:30:59Z"
+  "verifie_a": "2026-12-19T00:29:58Z"
  },
- "scores_odds": {
-  "BL": "2026-12-18"
- }
+ "scores_odds": {}
 }
