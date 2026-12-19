@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-21",
+ "matchs": [
+  {
+   "id": "757d17128db67ba3b3eb351149229ff8",
+   "competition": "LIGA",
+   "coup_envoi": "2026-12-21T20:00:00Z",
+   "domicile": "Athletic Bilbao",
+   "exterieur": "Real Betis",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-21T08:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-21T17:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-21T19:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "99bda48fd8bed04e7157ac15a1b50a9a",
+   "competition": "PL",
+   "coup_envoi": "2026-12-21T20:00:00Z",
+   "domicile": "Chelsea",
+   "exterieur": "Aston Villa",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-21T08:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-21T17:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-21T19:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  }
+ ],
+ "maj": "2026-12-19T11:29:57Z"
+}
