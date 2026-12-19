@@ -697,7 +697,20 @@
     },
     "H45": {
      "prevu": "2026-12-19T14:15:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-19T14:15:08Z",
+     "retard_min": 0,
+     "pinnacle": {
+      "1": 1.42,
+      "N": 5.0,
+      "2": 8.05
+     },
+     "winamax": {
+      "1": 1.37,
+      "N": 4.7,
+      "2": 6.75
+     },
+     "maj_pinnacle": "2026-12-19T14:15:00Z"
     }
    },
    "compos": null,
@@ -714,21 +727,21 @@
      },
      "N": {
       "feu": "vert",
-      "fleche": "stable",
-      "pct": 0.0,
-      "ampleur": 0.0,
-      "raisons": []
-     },
-     "2": {
-      "feu": "vert",
       "fleche": "baisse",
       "pct": -0.4,
       "ampleur": 0.2,
       "raisons": []
+     },
+     "2": {
+      "feu": "vert",
+      "fleche": "hausse",
+      "pct": 1.9,
+      "ampleur": 1.1,
+      "raisons": []
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
@@ -736,13 +749,13 @@
     "phrase": "Le marché annonce : pas de mouvement net",
     "incoherent": false,
     "deplacement": {
-     "1": -0.18,
-     "N": 0.08,
-     "2": 0.1
+     "1": -0.05,
+     "N": 0.2,
+     "2": -0.15
     },
     "marge": [
      3.5,
-     3.05
+     2.84
     ]
    },
    "score": null
@@ -791,7 +804,20 @@
     },
     "H45": {
      "prevu": "2026-12-19T14:15:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-19T14:15:08Z",
+     "retard_min": 0,
+     "pinnacle": {
+      "1": 1.91,
+      "N": 3.37,
+      "2": 4.87
+     },
+     "winamax": {
+      "1": 1.82,
+      "N": 3.35,
+      "2": 4.4
+     },
+     "maj_pinnacle": "2026-12-19T14:15:00Z"
     }
    },
    "compos": null,
@@ -802,41 +828,45 @@
      "1": {
       "feu": "orange",
       "fleche": "hausse",
-      "pct": 3.8,
-      "ampleur": 4.0,
+      "pct": 4.4,
+      "ampleur": 4.5,
       "raisons": []
      },
      "N": {
-      "feu": "orange",
+      "feu": "rouge",
       "fleche": "baisse",
-      "pct": -6.3,
-      "ampleur": 4.6,
-      "raisons": []
+      "pct": -10.8,
+      "ampleur": 8.2,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      },
      "2": {
-      "feu": "vert",
+      "feu": "rouge",
       "fleche": "hausse",
-      "pct": 2.0,
-      "ampleur": 1.3,
-      "raisons": []
+      "pct": 8.2,
+      "ampleur": 5.1,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
-    "pari": "N2",
-    "phrase": "Le marché annonce : Leeds United ne gagne pas (N2)",
+    "pari": "N",
+    "phrase": "Le marché annonce : match nul (N)",
     "incoherent": false,
     "deplacement": {
-     "1": -1.62,
-     "N": 1.91,
-     "2": -0.29
+     "1": -1.84,
+     "N": 3.33,
+     "2": -1.49
     },
     "marge": [
      3.32,
-     2.67
+     2.56
     ]
    },
    "score": null
@@ -885,7 +915,20 @@
     },
     "H45": {
      "prevu": "2026-12-19T14:15:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-19T14:15:08Z",
+     "retard_min": 0,
+     "pinnacle": {
+      "1": 1.22,
+      "N": 7.75,
+      "2": 12.0
+     },
+     "winamax": {
+      "1": 1.18,
+      "N": 7.25,
+      "2": 10.0
+     },
+     "maj_pinnacle": "2026-12-19T14:15:00Z"
     }
    },
    "compos": null,
@@ -903,34 +946,36 @@
      "N": {
       "feu": "orange",
       "fleche": "hausse",
-      "pct": 3.4,
-      "ampleur": 1.9,
+      "pct": 5.6,
+      "ampleur": 3.2,
       "raisons": []
      },
      "2": {
-      "feu": "violet",
+      "feu": "rouge",
       "fleche": "hausse",
-      "pct": 17.6,
-      "ampleur": 9.2,
-      "raisons": []
+      "pct": 10.2,
+      "ampleur": 5.4,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
-    "pari": "1N",
-    "phrase": "Le marché annonce : Hull City ne gagne pas (1N)",
+    "pari": "1",
+    "phrase": "Le marché annonce : Manchester City gagne (1)",
     "incoherent": false,
     "deplacement": {
-     "1": 1.53,
-     "N": -0.29,
-     "2": -1.24
+     "1": 1.33,
+     "N": -0.58,
+     "2": -0.75
     },
     "marge": [
      4.11,
-     2.95
+     3.2
     ]
    },
    "score": null
@@ -1194,5 +1239,5 @@
    "score": null
   }
  ],
- "maj": "2026-12-19T13:45:59Z"
+ "maj": "2026-12-19T14:15:08Z"
 }
