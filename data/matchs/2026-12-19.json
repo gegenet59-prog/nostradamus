@@ -45,7 +45,20 @@
     },
     "H45": {
      "prevu": "2026-12-19T11:45:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-19T11:45:59Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 2.04,
+      "N": 3.81,
+      "2": 3.61
+     },
+     "winamax": {
+      "1": 1.92,
+      "N": 3.8,
+      "2": 3.25
+     },
+     "maj_pinnacle": "2026-12-19T11:45:42Z"
     }
    },
    "compos": null,
@@ -56,27 +69,29 @@
      "1": {
       "feu": "orange",
       "fleche": "hausse",
-      "pct": 5.6,
-      "ampleur": 5.4,
+      "pct": 4.1,
+      "ampleur": 4.0,
       "raisons": []
      },
      "N": {
       "feu": "orange",
       "fleche": "baisse",
-      "pct": -3.3,
-      "ampleur": 2.3,
-      "raisons": []
+      "pct": -3.5,
+      "ampleur": 2.4,
+      "raisons": [
+       "Pinnacle et Winamax en sens opposé"
+      ]
      },
      "2": {
-      "feu": "orange",
+      "feu": "vert",
       "fleche": "baisse",
-      "pct": -5.6,
-      "ampleur": 4.0,
+      "pct": -3.0,
+      "ampleur": 2.1,
       "raisons": []
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
@@ -84,13 +99,13 @@
     "phrase": "Le marché annonce : Brentford ne gagne pas (N2)",
     "incoherent": false,
     "deplacement": {
-     "1": -2.52,
-     "N": 0.89,
-     "2": 1.62
+     "1": -1.82,
+     "N": 0.96,
+     "2": 0.86
     },
     "marge": [
      3.22,
-     2.98
+     2.97
     ]
    },
    "score": null
@@ -898,5 +913,5 @@
    "score": null
   }
  ],
- "maj": "2026-12-19T11:31:05Z"
+ "maj": "2026-12-19T11:45:59Z"
 }
