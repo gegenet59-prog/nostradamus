@@ -263,7 +263,20 @@
     },
     "H45": {
      "prevu": "2026-12-19T13:45:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-19T13:45:59Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 1.52,
+      "N": 4.96,
+      "2": 5.83
+     },
+     "winamax": {
+      "1": 1.45,
+      "N": 4.9,
+      "2": 4.5
+     },
+     "maj_pinnacle": "2026-12-19T13:45:52Z"
     }
    },
    "compos": null,
@@ -274,27 +287,29 @@
      "1": {
       "feu": "orange",
       "fleche": "baisse",
-      "pct": -3.8,
-      "ampleur": 5.2,
+      "pct": -4.4,
+      "ampleur": 6.1,
       "raisons": []
      },
      "N": {
       "feu": "orange",
       "fleche": "hausse",
-      "pct": 6.1,
-      "ampleur": 3.8,
+      "pct": 4.4,
+      "ampleur": 2.7,
       "raisons": []
      },
      "2": {
       "feu": "rouge",
       "fleche": "hausse",
-      "pct": 8.4,
-      "ampleur": 5.1,
-      "raisons": []
+      "pct": 14.3,
+      "ampleur": 8.5,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
@@ -302,13 +317,13 @@
     "phrase": "Le marché annonce : Augsburg gagne (1)",
     "incoherent": false,
     "deplacement": {
-     "1": 2.55,
-     "N": -1.12,
-     "2": -1.43
+     "1": 3.07,
+     "N": -0.78,
+     "2": -2.3
     },
     "marge": [
      3.55,
-     3.28
+     3.1
     ]
    },
    "score": null
@@ -357,7 +372,20 @@
     },
     "H45": {
      "prevu": "2026-12-19T13:45:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-19T13:45:59Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 1.43,
+      "N": 5.77,
+      "2": 6.2
+     },
+     "winamax": {
+      "1": 1.37,
+      "N": 5.3,
+      "2": 4.9
+     },
+     "maj_pinnacle": "2026-12-19T13:45:52Z"
     }
    },
    "compos": null,
@@ -367,30 +395,28 @@
     "issues": {
      "1": {
       "feu": "vert",
-      "fleche": "hausse",
-      "pct": 0.7,
-      "ampleur": 1.1,
+      "fleche": "stable",
+      "pct": 0.0,
+      "ampleur": 0.0,
       "raisons": []
      },
      "N": {
       "feu": "vert",
-      "fleche": "baisse",
-      "pct": -0.5,
-      "ampleur": 0.3,
+      "fleche": "hausse",
+      "pct": 0.2,
+      "ampleur": 0.1,
       "raisons": []
      },
      "2": {
-      "feu": "orange",
-      "fleche": "baisse",
-      "pct": -1.3,
-      "ampleur": 0.8,
-      "raisons": [
-       "Pinnacle et Winamax en sens opposé"
-      ]
+      "feu": "vert",
+      "fleche": "hausse",
+      "pct": 0.6,
+      "ampleur": 0.4,
+      "raisons": []
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
@@ -398,13 +424,13 @@
     "phrase": "Le marché annonce : pas de mouvement net",
     "incoherent": false,
     "deplacement": {
-     "1": -0.35,
-     "N": 0.12,
-     "2": 0.23
+     "1": 0.09,
+     "N": -0.01,
+     "2": -0.08
     },
     "marge": [
      3.52,
-     3.34
+     3.39
     ]
    },
    "score": null
@@ -453,7 +479,20 @@
     },
     "H45": {
      "prevu": "2026-12-19T13:45:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-19T13:45:59Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 1.7,
+      "N": 4.26,
+      "2": 4.8
+     },
+     "winamax": {
+      "1": 1.64,
+      "N": 4.1,
+      "2": 4.0
+     },
+     "maj_pinnacle": "2026-12-19T13:45:52Z"
     }
    },
    "compos": null,
@@ -462,29 +501,33 @@
    "feux": {
     "issues": {
      "1": {
-      "feu": "vert",
+      "feu": "orange",
       "fleche": "baisse",
-      "pct": -2.3,
-      "ampleur": 2.7,
-      "raisons": []
+      "pct": -2.9,
+      "ampleur": 3.4,
+      "raisons": [
+       "petite cote : mouvement plus fort qu'il n'y paraît"
+      ]
      },
      "N": {
-      "feu": "vert",
+      "feu": "orange",
       "fleche": "baisse",
-      "pct": -0.5,
-      "ampleur": 0.3,
-      "raisons": []
+      "pct": -1.6,
+      "ampleur": 1.1,
+      "raisons": [
+       "Pinnacle et Winamax en sens opposé"
+      ]
      },
      "2": {
-      "feu": "orange",
+      "feu": "rouge",
       "fleche": "hausse",
-      "pct": 6.6,
-      "ampleur": 4.2,
+      "pct": 9.8,
+      "ampleur": 6.1,
       "raisons": []
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
@@ -492,13 +535,13 @@
     "phrase": "Le marché annonce : Hamburger SV ne gagne pas (1N)",
     "incoherent": false,
     "deplacement": {
-     "1": 1.29,
-     "N": 0.1,
-     "2": -1.38
+     "1": 1.62,
+     "N": 0.37,
+     "2": -1.99
     },
     "marge": [
      3.12,
-     3.14
+     3.13
     ]
    },
    "score": null
@@ -547,7 +590,20 @@
     },
     "H45": {
      "prevu": "2026-12-19T13:45:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-19T13:45:59Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 2.13,
+      "N": 3.88,
+      "2": 3.34
+     },
+     "winamax": {
+      "1": 1.96,
+      "N": 3.85,
+      "2": 2.9
+     },
+     "maj_pinnacle": "2026-12-19T13:45:52Z"
     }
    },
    "compos": null,
@@ -556,43 +612,43 @@
    "feux": {
     "issues": {
      "1": {
-      "feu": "vert",
+      "feu": "orange",
       "fleche": "hausse",
-      "pct": 2.0,
-      "ampleur": 1.8,
+      "pct": 3.9,
+      "ampleur": 3.6,
       "raisons": []
      },
      "N": {
       "feu": "vert",
       "fleche": "hausse",
-      "pct": 0.8,
-      "ampleur": 0.5,
+      "pct": 0.3,
+      "ampleur": 0.2,
       "raisons": []
      },
      "2": {
-      "feu": "vert",
+      "feu": "orange",
       "fleche": "baisse",
-      "pct": -2.3,
-      "ampleur": 1.6,
+      "pct": -4.8,
+      "ampleur": 3.5,
       "raisons": []
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
-    "pari": null,
-    "phrase": "Le marché annonce : pas de mouvement net",
+    "pari": "N2",
+    "phrase": "Le marché annonce : FSV Mainz 05 ne gagne pas (N2)",
     "incoherent": false,
     "deplacement": {
-     "1": -0.69,
-     "N": -0.08,
-     "2": 0.77
+     "1": -1.58,
+     "N": 0.04,
+     "2": 1.53
     },
     "marge": [
      3.11,
-     2.64
+     2.66
     ]
    },
    "score": null
@@ -1138,5 +1194,5 @@
    "score": null
   }
  ],
- "maj": "2026-12-19T12:15:57Z"
+ "maj": "2026-12-19T13:45:59Z"
 }
