@@ -53,10 +53,14 @@
   },
   "2026-12-19": {
    "lien_jour": "2026-12-19",
-   "lien_heure": 0
+   "lien_heure": 6
   }
  },
  "alertes": [
+  {
+   "quand": "2026-12-19T06:58:30Z",
+   "texte": "API-Football : matchs du 2026-12-19 indisponibles (Your account is suspended, check on https://dashboard.api-football.com.)"
+  },
   {
    "quand": "2026-12-19T00:29:58Z",
    "texte": "API-Football : compte suspendu — plus aucun score, compo ni absent ne rentrera tant qu'il n'est pas réactivé sur dashboard.api-football.com"
@@ -172,14 +176,10 @@
   {
    "quand": "2026-12-11T01:41:58Z",
    "texte": "API-Football : matchs du 2026-12-11 indisponibles (Your account is suspended, check on https://dashboard.api-football.com.)"
-  },
-  {
-   "quand": "2026-12-10T20:00:58Z",
-   "texte": "API-Football : matchs du 2026-12-10 indisponibles (Your account is suspended, check on https://dashboard.api-football.com.)"
   }
  ],
  "planning_fait_a": "2026-12-19T05:29:57Z",
- "dernier_passage_utile": "2026-12-19T05:31:59Z",
+ "dernier_passage_utile": "2026-12-19T06:58:30Z",
  "reveil": {
   "dernier": "2026-12-19T05:30:00Z",
   "muet": false,
