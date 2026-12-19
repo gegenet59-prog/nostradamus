@@ -1452,7 +1452,20 @@
     },
     "H3": {
      "prevu": "2026-12-19T17:00:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-19T17:00:00Z",
+     "retard_min": 0,
+     "pinnacle": {
+      "1": 1.14,
+      "N": 10.44,
+      "2": 15.76
+     },
+     "winamax": {
+      "1": 1.12,
+      "N": 9.0,
+      "2": 11.0
+     },
+     "maj_pinnacle": "2026-12-19T16:59:47Z"
     },
     "H45": {
      "prevu": "2026-12-19T19:15:00Z",
@@ -1462,10 +1475,54 @@
    "compos": null,
    "compos_essais": [],
    "absents": null,
-   "feux": null,
-   "marche": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "vert",
+      "fleche": "baisse",
+      "pct": -0.9,
+      "ampleur": 2.8,
+      "raisons": []
+     },
+     "N": {
+      "feu": "orange",
+      "fleche": "hausse",
+      "pct": 4.9,
+      "ampleur": 2.7,
+      "raisons": [
+       "Pinnacle et Winamax en sens opposé"
+      ]
+     },
+     "2": {
+      "feu": "rouge",
+      "fleche": "hausse",
+      "pct": 10.9,
+      "ampleur": 5.7,
+      "raisons": [
+       "Pinnacle et Winamax en sens opposé"
+      ]
+     }
+    },
+    "base": "H12-H3",
+    "provisoire": true,
+    "partielle": false
+   },
+   "marche": {
+    "pari": "1N",
+    "phrase": "Le marché annonce : Real Sociedad ne gagne pas (1N)",
+    "incoherent": false,
+    "deplacement": {
+     "1": 1.06,
+     "N": -0.42,
+     "2": -0.64
+    },
+    "marge": [
+     4.04,
+     3.64
+    ]
+   },
    "score": null
   }
  ],
- "maj": "2026-12-19T16:45:11Z"
+ "maj": "2026-12-19T17:00:00Z"
 }
