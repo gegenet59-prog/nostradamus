@@ -28,7 +28,20 @@
     },
     "H3": {
      "prevu": "2026-12-20T10:00:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-20T10:01:58Z",
+     "retard_min": 2,
+     "pinnacle": {
+      "1": 1.52,
+      "N": 4.63,
+      "2": 6.42
+     },
+     "winamax": {
+      "1": 1.46,
+      "N": 4.5,
+      "2": 5.4
+     },
+     "maj_pinnacle": "2026-12-20T10:01:53Z"
     },
     "H45": {
      "prevu": "2026-12-20T12:15:00Z",
@@ -38,8 +51,50 @@
    "compos": null,
    "compos_essais": [],
    "absents": null,
-   "feux": null,
-   "marche": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "orange",
+      "fleche": "baisse",
+      "pct": -2.6,
+      "ampleur": 3.5,
+      "raisons": [
+       "petite cote : mouvement plus fort qu'il n'y paraît"
+      ]
+     },
+     "N": {
+      "feu": "vert",
+      "fleche": "hausse",
+      "pct": 2.4,
+      "ampleur": 1.5,
+      "raisons": []
+     },
+     "2": {
+      "feu": "rouge",
+      "fleche": "hausse",
+      "pct": 10.9,
+      "ampleur": 6.3,
+      "raisons": []
+     }
+    },
+    "base": "H12-H3",
+    "provisoire": true,
+    "partielle": false
+   },
+   "marche": {
+    "pari": "1N",
+    "phrase": "Le marché annonce : Málaga ne gagne pas (1N)",
+    "incoherent": false,
+    "deplacement": {
+     "1": 1.96,
+     "N": -0.4,
+     "2": -1.56
+    },
+    "marge": [
+     3.5,
+     2.96
+    ]
+   },
    "score": null
   },
   {
@@ -494,5 +549,5 @@
    "score": null
   }
  ],
- "maj": "2026-12-20T08:00:59Z"
+ "maj": "2026-12-20T10:01:58Z"
 }
