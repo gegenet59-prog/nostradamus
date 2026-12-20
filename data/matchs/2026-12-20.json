@@ -124,7 +124,20 @@
     },
     "H3": {
      "prevu": "2026-12-20T11:00:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-20T11:01:58Z",
+     "retard_min": 2,
+     "pinnacle": {
+      "1": 1.31,
+      "N": 5.9,
+      "2": 10.23
+     },
+     "winamax": {
+      "1": 1.27,
+      "N": 5.7,
+      "2": 8.5
+     },
+     "maj_pinnacle": "2026-12-20T11:01:55Z"
     },
     "H45": {
      "prevu": "2026-12-20T13:15:00Z",
@@ -134,8 +147,48 @@
    "compos": null,
    "compos_essais": [],
    "absents": null,
-   "feux": null,
-   "marche": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "vert",
+      "fleche": "baisse",
+      "pct": -0.8,
+      "ampleur": 1.4,
+      "raisons": []
+     },
+     "N": {
+      "feu": "vert",
+      "fleche": "hausse",
+      "pct": 2.4,
+      "ampleur": 1.4,
+      "raisons": []
+     },
+     "2": {
+      "feu": "orange",
+      "fleche": "hausse",
+      "pct": 6.0,
+      "ampleur": 3.3,
+      "raisons": []
+     }
+    },
+    "base": "H12-H3",
+    "provisoire": true,
+    "partielle": false
+   },
+   "marche": {
+    "pari": null,
+    "phrase": "Le marché annonce : pas de mouvement net",
+    "incoherent": false,
+    "deplacement": {
+     "1": 0.86,
+     "N": -0.33,
+     "2": -0.53
+    },
+    "marge": [
+     3.48,
+     3.06
+    ]
+   },
    "score": null
   },
   {
@@ -165,7 +218,20 @@
     },
     "H3": {
      "prevu": "2026-12-20T11:00:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-20T11:01:58Z",
+     "retard_min": 2,
+     "pinnacle": {
+      "1": 2.31,
+      "N": 3.27,
+      "2": 3.5
+     },
+     "winamax": {
+      "1": 2.2,
+      "N": 3.2,
+      "2": 3.15
+     },
+     "maj_pinnacle": "2026-12-20T11:01:55Z"
     },
     "H45": {
      "prevu": "2026-12-20T13:15:00Z",
@@ -175,8 +241,48 @@
    "compos": null,
    "compos_essais": [],
    "absents": null,
-   "feux": null,
-   "marche": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "orange",
+      "fleche": "hausse",
+      "pct": 4.5,
+      "ampleur": 4.0,
+      "raisons": []
+     },
+     "N": {
+      "feu": "vert",
+      "fleche": "baisse",
+      "pct": -2.1,
+      "ampleur": 1.5,
+      "raisons": []
+     },
+     "2": {
+      "feu": "vert",
+      "fleche": "baisse",
+      "pct": -2.5,
+      "ampleur": 1.8,
+      "raisons": []
+     }
+    },
+    "base": "H12-H3",
+    "provisoire": true,
+    "partielle": false
+   },
+   "marche": {
+    "pari": "N2",
+    "phrase": "Le marché annonce : Nottingham Forest ne gagne pas (N2)",
+    "incoherent": false,
+    "deplacement": {
+     "1": -1.65,
+     "N": 0.8,
+     "2": 0.86
+    },
+    "marge": [
+     3.04,
+     2.44
+    ]
+   },
    "score": null
   },
   {
@@ -206,7 +312,20 @@
     },
     "H3": {
      "prevu": "2026-12-20T11:00:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-20T11:01:58Z",
+     "retard_min": 2,
+     "pinnacle": {
+      "1": 2.48,
+      "N": 3.27,
+      "2": 3.18
+     },
+     "winamax": {
+      "1": 2.35,
+      "N": 3.2,
+      "2": 2.85
+     },
+     "maj_pinnacle": "2026-12-20T11:01:55Z"
     },
     "H45": {
      "prevu": "2026-12-20T13:15:00Z",
@@ -216,8 +335,50 @@
    "compos": null,
    "compos_essais": [],
    "absents": null,
-   "feux": null,
-   "marche": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "vert",
+      "fleche": "hausse",
+      "pct": 1.6,
+      "ampleur": 1.4,
+      "raisons": []
+     },
+     "N": {
+      "feu": "vert",
+      "fleche": "baisse",
+      "pct": -1.8,
+      "ampleur": 1.3,
+      "raisons": []
+     },
+     "2": {
+      "feu": "orange",
+      "fleche": "hausse",
+      "pct": 1.6,
+      "ampleur": 1.2,
+      "raisons": [
+       "Pinnacle et Winamax en sens opposé"
+      ]
+     }
+    },
+    "base": "H12-H3",
+    "provisoire": true,
+    "partielle": false
+   },
+   "marche": {
+    "pari": null,
+    "phrase": "Le marché annonce : pas de mouvement net",
+    "incoherent": false,
+    "deplacement": {
+     "1": -0.41,
+     "N": 0.71,
+     "2": -0.31
+    },
+    "marge": [
+     2.96,
+     2.35
+    ]
+   },
    "score": null
   },
   {
@@ -549,5 +710,5 @@
    "score": null
   }
  ],
- "maj": "2026-12-20T10:01:58Z"
+ "maj": "2026-12-20T11:01:58Z"
 }
