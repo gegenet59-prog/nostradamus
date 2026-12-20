@@ -592,7 +592,20 @@
     },
     "H45": {
      "prevu": "2026-12-20T14:30:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-20T14:30:59Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 4.18,
+      "N": 3.45,
+      "2": 2.01
+     },
+     "winamax": {
+      "1": 3.9,
+      "N": 3.35,
+      "2": 1.9
+     },
+     "maj_pinnacle": "2026-12-20T14:30:57Z"
     }
    },
    "compos": null,
@@ -601,45 +614,47 @@
    "feux": {
     "issues": {
      "1": {
-      "feu": "orange",
+      "feu": "rouge",
       "fleche": "hausse",
-      "pct": 5.1,
-      "ampleur": 3.4,
-      "raisons": []
+      "pct": 12.1,
+      "ampleur": 7.8,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      },
      "N": {
       "feu": "vert",
       "fleche": "hausse",
-      "pct": 0.9,
-      "ampleur": 0.6,
+      "pct": 2.4,
+      "ampleur": 1.7,
       "raisons": []
      },
      "2": {
-      "feu": "orange",
+      "feu": "rouge",
       "fleche": "baisse",
-      "pct": -1.9,
-      "ampleur": 1.8,
+      "pct": -6.1,
+      "ampleur": 6.1,
       "raisons": [
-       "Pinnacle et Winamax en sens opposé"
+       "plus de 4 % entre H-3 et H-45"
       ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
-    "pari": "N2",
-    "phrase": "Le marché annonce : Celta Vigo ne gagne pas (N2)",
+    "pari": "2",
+    "phrase": "Le marché annonce : Atlético Madrid gagne (2)",
     "incoherent": false,
     "deplacement": {
-     "1": -1.1,
-     "N": -0.07,
-     "2": 1.16
+     "1": -2.67,
+     "N": -0.52,
+     "2": 3.19
     },
     "marge": [
      3.21,
-     2.54
+     2.66
     ]
    },
    "score": null
@@ -859,7 +874,20 @@
     },
     "H3": {
      "prevu": "2026-12-20T14:30:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-20T14:30:59Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 1.85,
+      "N": 3.67,
+      "2": 4.69
+     },
+     "winamax": {
+      "1": 1.74,
+      "N": 3.5,
+      "2": 4.3
+     },
+     "maj_pinnacle": "2026-12-20T14:30:57Z"
     },
     "H45": {
      "prevu": "2026-12-20T16:45:00Z",
@@ -869,8 +897,48 @@
    "compos": null,
    "compos_essais": [],
    "absents": null,
-   "feux": null,
-   "marche": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "vert",
+      "fleche": "hausse",
+      "pct": 1.6,
+      "ampleur": 1.7,
+      "raisons": []
+     },
+     "N": {
+      "feu": "vert",
+      "fleche": "baisse",
+      "pct": -0.8,
+      "ampleur": 0.6,
+      "raisons": []
+     },
+     "2": {
+      "feu": "vert",
+      "fleche": "baisse",
+      "pct": -0.4,
+      "ampleur": 0.3,
+      "raisons": []
+     }
+    },
+    "base": "H12-H3",
+    "provisoire": true,
+    "partielle": false
+   },
+   "marche": {
+    "pari": null,
+    "phrase": "Le marché annonce : pas de mouvement net",
+    "incoherent": false,
+    "deplacement": {
+     "1": -0.57,
+     "N": 0.36,
+     "2": 0.2
+    },
+    "marge": [
+     3.2,
+     2.62
+    ]
+   },
    "score": null
   },
   {
@@ -900,7 +968,20 @@
     },
     "H3": {
      "prevu": "2026-12-20T14:30:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-20T14:30:59Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 2.45,
+      "N": 3.25,
+      "2": 3.23
+     },
+     "winamax": {
+      "1": 2.3,
+      "N": 3.05,
+      "2": 3.0
+     },
+     "maj_pinnacle": "2026-12-20T14:30:57Z"
     },
     "H45": {
      "prevu": "2026-12-20T16:45:00Z",
@@ -910,8 +991,48 @@
    "compos": null,
    "compos_essais": [],
    "absents": null,
-   "feux": null,
-   "marche": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "vert",
+      "fleche": "baisse",
+      "pct": -1.6,
+      "ampleur": 1.3,
+      "raisons": []
+     },
+     "N": {
+      "feu": "vert",
+      "fleche": "hausse",
+      "pct": 0.9,
+      "ampleur": 0.7,
+      "raisons": []
+     },
+     "2": {
+      "feu": "vert",
+      "fleche": "hausse",
+      "pct": 2.9,
+      "ampleur": 2.1,
+      "raisons": []
+     }
+    },
+    "base": "H12-H3",
+    "provisoire": true,
+    "partielle": false
+   },
+   "marche": {
+    "pari": null,
+    "phrase": "Le marché annonce : pas de mouvement net",
+    "incoherent": false,
+    "deplacement": {
+     "1": 0.84,
+     "N": -0.13,
+     "2": -0.71
+    },
+    "marge": [
+     3.06,
+     2.55
+    ]
+   },
    "score": null
   },
   {
@@ -997,5 +1118,5 @@
    "score": null
   }
  ],
- "maj": "2026-12-20T14:00:59Z"
+ "maj": "2026-12-20T14:30:59Z"
 }
