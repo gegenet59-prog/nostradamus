@@ -703,7 +703,20 @@
     },
     "H45": {
      "prevu": "2026-12-20T15:45:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-20T15:46:14Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 4.51,
+      "N": 4.38,
+      "2": 1.73
+     },
+     "winamax": {
+      "1": 3.75,
+      "N": 4.2,
+      "2": 1.64
+     },
+     "maj_pinnacle": "2026-12-20T15:46:13Z"
     }
    },
    "compos": null,
@@ -712,29 +725,31 @@
    "feux": {
     "issues": {
      "1": {
-      "feu": "orange",
+      "feu": "violet",
       "fleche": "hausse",
-      "pct": 7.0,
-      "ampleur": 4.5,
-      "raisons": []
+      "pct": 16.2,
+      "ampleur": 10.3,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      },
      "N": {
       "feu": "vert",
       "fleche": "baisse",
-      "pct": -1.1,
-      "ampleur": 0.7,
+      "pct": -1.8,
+      "ampleur": 1.2,
       "raisons": []
      },
      "2": {
-      "feu": "vert",
+      "feu": "orange",
       "fleche": "baisse",
-      "pct": -1.1,
-      "ampleur": 1.2,
+      "pct": -4.4,
+      "ampleur": 5.1,
       "raisons": []
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
@@ -742,13 +757,13 @@
     "phrase": "Le marché annonce : Union Berlin ne gagne pas (N2)",
     "incoherent": false,
     "deplacement": {
-     "1": -1.44,
-     "N": 0.42,
-     "2": 1.02
+     "1": -3.35,
+     "N": 0.53,
+     "2": 2.82
     },
     "marge": [
      3.44,
-     2.64
+     2.81
     ]
    },
    "score": null
@@ -797,7 +812,20 @@
     },
     "H45": {
      "prevu": "2026-12-20T15:45:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-20T15:46:14Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 1.42,
+      "N": 5.5,
+      "2": 7.0
+     },
+     "winamax": {
+      "1": 1.37,
+      "N": 5.3,
+      "2": 5.9
+     },
+     "maj_pinnacle": "2026-12-20T15:46:01Z"
     }
    },
    "compos": null,
@@ -807,28 +835,31 @@
     "issues": {
      "1": {
       "feu": "vert",
-      "fleche": "baisse",
-      "pct": -0.7,
-      "ampleur": 1.2,
+      "fleche": "hausse",
+      "pct": 1.4,
+      "ampleur": 2.3,
       "raisons": []
      },
      "N": {
       "feu": "vert",
       "fleche": "hausse",
-      "pct": 1.7,
-      "ampleur": 1.0,
+      "pct": 0.9,
+      "ampleur": 0.6,
       "raisons": []
      },
      "2": {
-      "feu": "vert",
-      "fleche": "hausse",
-      "pct": 2.9,
-      "ampleur": 1.6,
-      "raisons": []
+      "feu": "rouge",
+      "fleche": "baisse",
+      "pct": -4.8,
+      "ampleur": 2.9,
+      "raisons": [
+       "Pinnacle et Winamax en sens opposé",
+       "plus de 4 % entre H-3 et H-45"
+      ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
@@ -836,13 +867,13 @@
     "phrase": "Le marché annonce : pas de mouvement net",
     "incoherent": false,
     "deplacement": {
-     "1": 0.61,
-     "N": -0.26,
-     "2": -0.35
+     "1": -0.65,
+     "N": -0.08,
+     "2": 0.72
     },
     "marge": [
      3.38,
-     3.22
+     2.89
     ]
    },
    "score": null
@@ -1171,5 +1202,5 @@
    "score": null
   }
  ],
- "maj": "2026-12-20T15:31:00Z"
+ "maj": "2026-12-20T15:46:14Z"
 }
