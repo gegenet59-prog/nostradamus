@@ -408,7 +408,20 @@
     },
     "H3": {
      "prevu": "2026-12-20T11:30:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-20T11:30:00Z",
+     "retard_min": 0,
+     "pinnacle": {
+      "1": 2.12,
+      "N": 3.69,
+      "2": 3.55
+     },
+     "winamax": {
+      "1": 1.94,
+      "N": 3.55,
+      "2": 3.2
+     },
+     "maj_pinnacle": "2026-12-20T11:29:58Z"
     },
     "H45": {
      "prevu": "2026-12-20T13:45:00Z",
@@ -418,8 +431,48 @@
    "compos": null,
    "compos_essais": [],
    "absents": null,
-   "feux": null,
-   "marche": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "orange",
+      "fleche": "hausse",
+      "pct": 4.4,
+      "ampleur": 4.2,
+      "raisons": []
+     },
+     "N": {
+      "feu": "vert",
+      "fleche": "baisse",
+      "pct": -0.3,
+      "ampleur": 0.2,
+      "raisons": []
+     },
+     "2": {
+      "feu": "orange",
+      "fleche": "baisse",
+      "pct": -4.6,
+      "ampleur": 3.2,
+      "raisons": []
+     }
+    },
+    "base": "H12-H3",
+    "provisoire": true,
+    "partielle": false
+   },
+   "marche": {
+    "pari": "N2",
+    "phrase": "Le marché annonce : SC Freiburg ne gagne pas (N2)",
+    "incoherent": false,
+    "deplacement": {
+     "1": -1.7,
+     "N": 0.26,
+     "2": 1.44
+    },
+    "marge": [
+     3.17,
+     2.44
+    ]
+   },
    "score": null
   },
   {
@@ -710,5 +763,5 @@
    "score": null
   }
  ],
- "maj": "2026-12-20T11:01:58Z"
+ "maj": "2026-12-20T11:30:00Z"
 }
