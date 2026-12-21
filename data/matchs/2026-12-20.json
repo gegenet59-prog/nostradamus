@@ -106,7 +106,12 @@
      2.72
     ]
    },
-   "score": null
+   "score": {
+    "domicile": 3,
+    "exterieur": 2,
+    "issue": "1",
+    "statut": "FT"
+   }
   },
   {
    "id": "e659a79df5633ddadf312a6330fbc67b",
@@ -217,7 +222,12 @@
      3.0
     ]
    },
-   "score": null
+   "score": {
+    "domicile": 4,
+    "exterieur": 0,
+    "issue": "1",
+    "statut": "FT"
+   }
   },
   {
    "id": "4f187b95a94aa710c1110225c05a7313",
@@ -328,7 +338,12 @@
      2.57
     ]
    },
-   "score": null
+   "score": {
+    "domicile": 2,
+    "exterieur": 1,
+    "issue": "1",
+    "statut": "FT"
+   }
   },
   {
    "id": "d77966ec6ba0c8de6c15541c939b1485",
@@ -439,7 +454,12 @@
      2.45
     ]
    },
-   "score": null
+   "score": {
+    "domicile": 2,
+    "exterieur": 2,
+    "issue": "N",
+    "statut": "FT"
+   }
   },
   {
    "id": "ee0009f28c6f14f1b2a19ced97417757",
@@ -546,7 +566,12 @@
      2.66
     ]
    },
-   "score": null
+   "score": {
+    "domicile": 2,
+    "exterieur": 1,
+    "issue": "1",
+    "statut": "FT"
+   }
   },
   {
    "id": "26db0f34cd9185b4ee432fa46b96cbcb",
@@ -657,7 +682,12 @@
      2.66
     ]
    },
-   "score": null
+   "score": {
+    "domicile": 0,
+    "exterieur": 2,
+    "issue": "2",
+    "statut": "FT"
+   }
   },
   {
    "id": "2e239394231e332cde58e71075761dab",
@@ -766,7 +796,12 @@
      2.81
     ]
    },
-   "score": null
+   "score": {
+    "domicile": 1,
+    "exterieur": 5,
+    "issue": "2",
+    "statut": "FT"
+   }
   },
   {
    "id": "62a071dd8ec7c330800083b0cec9f74c",
@@ -876,7 +911,12 @@
      2.89
     ]
    },
-   "score": null
+   "score": {
+    "domicile": 3,
+    "exterieur": 2,
+    "issue": "1",
+    "statut": "FT"
+   }
   },
   {
    "id": "b6df888a4e89e3e431437e7d5bc8c56b",
@@ -985,7 +1025,12 @@
      2.53
     ]
    },
-   "score": null
+   "score": {
+    "domicile": 2,
+    "exterieur": 0,
+    "issue": "1",
+    "statut": "FT"
+   }
   },
   {
    "id": "e37452b3e3fadd50727efd890672c99b",
@@ -1096,7 +1141,12 @@
      2.51
     ]
    },
-   "score": null
+   "score": {
+    "domicile": 1,
+    "exterieur": 0,
+    "issue": "1",
+    "statut": "FT"
+   }
   },
   {
    "id": "005d267794d4bac59dfb8b4e7231c828",
@@ -1203,7 +1253,12 @@
      2.53
     ]
    },
-   "score": null
+   "score": {
+    "domicile": 2,
+    "exterieur": 1,
+    "issue": "1",
+    "statut": "FT"
+   }
   },
   {
    "id": "f39ad3b2d7ee539f8c661ce41b931a29",
@@ -1312,8 +1367,13 @@
      2.69
     ]
    },
-   "score": null
+   "score": {
+    "domicile": 0,
+    "exterieur": 3,
+    "issue": "2",
+    "statut": "FT"
+   }
   }
  ],
- "maj": "2026-12-20T19:15:58Z"
+ "maj": "2026-12-21T01:16:23Z"
 }
