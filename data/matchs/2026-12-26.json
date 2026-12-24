@@ -1,0 +1,34 @@
+{
+ "date": "2026-12-26",
+ "matchs": [
+  {
+   "id": "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
+   "competition": "PL",
+   "coup_envoi": "2026-12-26T12:30:00Z",
+   "domicile": "Aston Villa",
+   "exterieur": "Leeds United",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-26T00:30:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-26T09:30:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-26T11:45:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  }
+ ],
+ "maj": "2026-12-24T02:41:51Z"
+}
