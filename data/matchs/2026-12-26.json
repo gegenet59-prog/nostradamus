@@ -28,7 +28,175 @@
    "feux": null,
    "marche": null,
    "score": null
+  },
+  {
+   "id": "7064340b123ba9c9621fc6e531258efa",
+   "competition": "PL",
+   "coup_envoi": "2026-12-26T15:00:00Z",
+   "domicile": "Everton",
+   "exterieur": "Sunderland",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-26T03:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-26T12:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-26T14:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "e2a2fa09d2bd02cdc67c863c701b4d39",
+   "competition": "PL",
+   "coup_envoi": "2026-12-26T15:00:00Z",
+   "domicile": "Fulham",
+   "exterieur": "Brighton and Hove Albion",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-26T03:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-26T12:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-26T14:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "a9308d139486c3c9767c76add61aada4",
+   "competition": "PL",
+   "coup_envoi": "2026-12-26T15:00:00Z",
+   "domicile": "Ipswich Town",
+   "exterieur": "Brentford",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-26T03:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-26T12:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-26T14:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "0b8ecdf8f5e3a8d2aed9fb8c890c0f25",
+   "competition": "PL",
+   "coup_envoi": "2026-12-26T15:00:00Z",
+   "domicile": "Tottenham Hotspur",
+   "exterieur": "Bournemouth",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-26T03:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-26T12:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-26T14:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "680ffa7384c1137e4ff2049506e55af2",
+   "competition": "PL",
+   "coup_envoi": "2026-12-26T17:30:00Z",
+   "domicile": "Hull City",
+   "exterieur": "Liverpool",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-26T05:30:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-26T14:30:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-26T16:45:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "ea74062cacb8d0c5b9267b578f2c63db",
+   "competition": "PL",
+   "coup_envoi": "2026-12-26T20:00:00Z",
+   "domicile": "Newcastle United",
+   "exterieur": "Manchester City",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-26T08:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-26T17:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-26T19:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
   }
  ],
- "maj": "2026-12-24T02:41:51Z"
+ "maj": "2026-12-24T09:27:20Z"
 }
