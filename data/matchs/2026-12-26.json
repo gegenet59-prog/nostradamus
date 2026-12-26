@@ -687,7 +687,20 @@
     },
     "H3": {
      "prevu": "2026-12-26T17:00:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-26T17:01:02Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 3.83,
+      "N": 3.93,
+      "2": 1.96
+     },
+     "winamax": {
+      "1": 3.25,
+      "N": 3.85,
+      "2": 1.82
+     },
+     "maj_pinnacle": "2026-12-26T17:00:46Z"
     },
     "H45": {
      "prevu": "2026-12-26T19:15:00Z",
@@ -697,10 +710,50 @@
    "compos": null,
    "compos_essais": [],
    "absents": null,
-   "feux": null,
-   "marche": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "orange",
+      "fleche": "hausse",
+      "pct": 5.2,
+      "ampleur": 3.5,
+      "raisons": []
+     },
+     "N": {
+      "feu": "vert",
+      "fleche": "baisse",
+      "pct": -1.5,
+      "ampleur": 1.0,
+      "raisons": []
+     },
+     "2": {
+      "feu": "vert",
+      "fleche": "baisse",
+      "pct": -0.5,
+      "ampleur": 0.5,
+      "raisons": []
+     }
+    },
+    "base": "H12-H3",
+    "provisoire": true,
+    "partielle": false
+   },
+   "marche": {
+    "pari": "N2",
+    "phrase": "Le marché annonce : Newcastle United ne gagne pas (N2)",
+    "incoherent": false,
+    "deplacement": {
+     "1": -1.14,
+     "N": 0.54,
+     "2": 0.6
+    },
+    "marge": [
+     3.3,
+     2.58
+    ]
+   },
    "score": null
   }
  ],
- "maj": "2026-12-26T16:45:15Z"
+ "maj": "2026-12-26T17:01:02Z"
 }
