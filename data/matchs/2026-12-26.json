@@ -591,7 +591,20 @@
     },
     "H45": {
      "prevu": "2026-12-26T16:45:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-26T16:45:15Z",
+     "retard_min": 0,
+     "pinnacle": {
+      "1": 5.4,
+      "N": 4.4,
+      "2": 1.62
+     },
+     "winamax": {
+      "1": 4.8,
+      "N": 4.3,
+      "2": 1.52
+     },
+     "maj_pinnacle": "2026-12-26T16:45:09Z"
     }
    },
    "compos": null,
@@ -600,39 +613,45 @@
    "feux": {
     "issues": {
      "1": {
-      "feu": "orange",
-      "fleche": "hausse",
-      "pct": 3.6,
-      "ampleur": 2.1,
-      "raisons": []
+      "feu": "rouge",
+      "fleche": "baisse",
+      "pct": -12.2,
+      "ampleur": 8.1,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      },
      "N": {
-      "feu": "vert",
-      "fleche": "hausse",
-      "pct": 1.8,
-      "ampleur": 1.1,
-      "raisons": []
+      "feu": "rouge",
+      "fleche": "baisse",
+      "pct": -9.7,
+      "ampleur": 6.6,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      },
      "2": {
-      "feu": "vert",
-      "fleche": "baisse",
-      "pct": -0.7,
-      "ampleur": 1.0,
-      "raisons": []
+      "feu": "rouge",
+      "fleche": "hausse",
+      "pct": 8.0,
+      "ampleur": 10.7,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
-    "pari": null,
-    "phrase": "Le marché annonce : pas de mouvement net",
+    "pari": "1N",
+    "phrase": "Le marché annonce : Liverpool ne gagne pas (1N)",
     "incoherent": false,
     "deplacement": {
-     "1": -0.47,
-     "N": -0.27,
-     "2": 0.74
+     "1": 2.27,
+     "N": 2.22,
+     "2": -4.49
     },
     "marge": [
      3.46,
@@ -683,5 +702,5 @@
    "score": null
   }
  ],
- "maj": "2026-12-26T14:30:16Z"
+ "maj": "2026-12-26T16:45:15Z"
 }
