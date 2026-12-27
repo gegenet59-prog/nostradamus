@@ -246,7 +246,20 @@
     },
     "H3": {
      "prevu": "2026-12-27T16:00:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-27T16:01:00Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 8.94,
+      "N": 5.16,
+      "2": 1.38
+     },
+     "winamax": {
+      "1": 7.25,
+      "N": 4.8,
+      "2": 1.35
+     },
+     "maj_pinnacle": "2026-12-27T16:00:52Z"
     },
     "H45": {
      "prevu": "2026-12-27T18:15:00Z",
@@ -256,10 +269,52 @@
    "compos": null,
    "compos_essais": [],
    "absents": null,
-   "feux": null,
-   "marche": null,
+   "feux": {
+    "issues": {
+     "1": {
+      "feu": "rouge",
+      "fleche": "hausse",
+      "pct": 8.4,
+      "ampleur": 4.6,
+      "raisons": []
+     },
+     "N": {
+      "feu": "orange",
+      "fleche": "hausse",
+      "pct": 3.8,
+      "ampleur": 2.3,
+      "raisons": [
+       "Pinnacle et Winamax en sens opposé"
+      ]
+     },
+     "2": {
+      "feu": "vert",
+      "fleche": "baisse",
+      "pct": -1.4,
+      "ampleur": 2.4,
+      "raisons": []
+     }
+    },
+    "base": "H12-H3",
+    "provisoire": true,
+    "partielle": false
+   },
+   "marche": {
+    "pari": "2",
+    "phrase": "Le marché annonce : Arsenal gagne (2)",
+    "incoherent": false,
+    "deplacement": {
+     "1": -0.84,
+     "N": -0.6,
+     "2": 1.43
+    },
+    "marge": [
+     3.67,
+     3.03
+    ]
+   },
    "score": null
   }
  ],
- "maj": "2026-12-27T15:45:00Z"
+ "maj": "2026-12-27T16:01:00Z"
 }
