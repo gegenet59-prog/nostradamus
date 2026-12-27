@@ -263,7 +263,20 @@
     },
     "H45": {
      "prevu": "2026-12-27T18:15:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-27T18:15:04Z",
+     "retard_min": 0,
+     "pinnacle": {
+      "1": 8.0,
+      "N": 4.7,
+      "2": 1.45
+     },
+     "winamax": {
+      "1": 6.5,
+      "N": 4.3,
+      "2": 1.43
+     },
+     "maj_pinnacle": "2026-12-27T18:14:53Z"
     }
    },
    "compos": null,
@@ -273,48 +286,53 @@
     "issues": {
      "1": {
       "feu": "rouge",
-      "fleche": "hausse",
-      "pct": 8.4,
-      "ampleur": 4.6,
-      "raisons": []
+      "fleche": "baisse",
+      "pct": -3.0,
+      "ampleur": 1.8,
+      "raisons": [
+       "Pinnacle et Winamax en sens opposé",
+       "plus de 4 % entre H-3 et H-45"
+      ]
      },
      "N": {
-      "feu": "orange",
-      "fleche": "hausse",
-      "pct": 3.8,
-      "ampleur": 2.3,
+      "feu": "rouge",
+      "fleche": "baisse",
+      "pct": -5.4,
+      "ampleur": 3.6,
       "raisons": [
-       "Pinnacle et Winamax en sens opposé"
+       "plus de 4 % entre H-3 et H-45"
       ]
      },
      "2": {
-      "feu": "vert",
-      "fleche": "baisse",
-      "pct": -1.4,
-      "ampleur": 2.4,
-      "raisons": []
+      "feu": "rouge",
+      "fleche": "hausse",
+      "pct": 3.6,
+      "ampleur": 5.6,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
-    "pari": "2",
-    "phrase": "Le marché annonce : Arsenal gagne (2)",
+    "pari": "1N",
+    "phrase": "Le marché annonce : Arsenal ne gagne pas (1N)",
     "incoherent": false,
     "deplacement": {
-     "1": -0.84,
-     "N": -0.6,
-     "2": 1.43
+     "1": 0.47,
+     "N": 1.3,
+     "2": -1.77
     },
     "marge": [
      3.67,
-     3.03
+     2.74
     ]
    },
    "score": null
   }
  ],
- "maj": "2026-12-27T16:01:00Z"
+ "maj": "2026-12-27T18:15:04Z"
 }
