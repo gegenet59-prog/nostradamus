@@ -45,7 +45,20 @@
     },
     "H45": {
      "prevu": "2026-12-27T13:15:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-27T13:15:58Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 5.45,
+      "N": 4.2,
+      "2": 1.65
+     },
+     "winamax": {
+      "1": 4.6,
+      "N": 4.1,
+      "2": 1.58
+     },
+     "maj_pinnacle": "2026-12-27T13:15:46Z"
     }
    },
    "compos": null,
@@ -56,27 +69,29 @@
      "1": {
       "feu": "rouge",
       "fleche": "hausse",
-      "pct": 7.5,
-      "ampleur": 4.6,
-      "raisons": []
+      "pct": 14.0,
+      "ampleur": 8.4,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      },
      "N": {
-      "feu": "vert",
+      "feu": "orange",
       "fleche": "baisse",
-      "pct": -2.8,
-      "ampleur": 1.8,
+      "pct": -3.7,
+      "ampleur": 2.4,
       "raisons": []
      },
      "2": {
       "feu": "vert",
       "fleche": "baisse",
-      "pct": -0.6,
-      "ampleur": 0.7,
+      "pct": -1.8,
+      "ampleur": 2.2,
       "raisons": []
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
@@ -84,13 +99,13 @@
     "phrase": "Le marché annonce : Coventry City ne gagne pas (N2)",
     "incoherent": false,
     "deplacement": {
-     "1": -1.33,
-     "N": 0.73,
-     "2": 0.6
+     "1": -2.38,
+     "N": 0.98,
+     "2": 1.4
     },
     "marge": [
      3.38,
-     2.92
+     2.76
     ]
    },
    "score": null
@@ -178,5 +193,5 @@
    "score": null
   }
  ],
- "maj": "2026-12-27T11:01:18Z"
+ "maj": "2026-12-27T13:15:58Z"
 }
