@@ -154,7 +154,20 @@
     },
     "H45": {
      "prevu": "2026-12-27T15:45:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2026-12-27T15:45:00Z",
+     "retard_min": 0,
+     "pinnacle": {
+      "1": 2.04,
+      "N": 3.79,
+      "2": 3.72
+     },
+     "winamax": {
+      "1": 1.9,
+      "N": 3.65,
+      "2": 3.35
+     },
+     "maj_pinnacle": "2026-12-27T15:44:57Z"
     }
    },
    "compos": null,
@@ -163,29 +176,31 @@
    "feux": {
     "issues": {
      "1": {
-      "feu": "vert",
-      "fleche": "stable",
-      "pct": 0.0,
-      "ampleur": 0.0,
+      "feu": "orange",
+      "fleche": "baisse",
+      "pct": -3.3,
+      "ampleur": 3.2,
       "raisons": []
      },
      "N": {
       "feu": "vert",
-      "fleche": "baisse",
-      "pct": -2.1,
-      "ampleur": 1.5,
+      "fleche": "hausse",
+      "pct": 0.5,
+      "ampleur": 0.4,
       "raisons": []
      },
      "2": {
-      "feu": "orange",
+      "feu": "rouge",
       "fleche": "hausse",
-      "pct": 4.4,
-      "ampleur": 3.0,
-      "raisons": []
+      "pct": 9.1,
+      "ampleur": 6.2,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
@@ -193,13 +208,13 @@
     "phrase": "Le marché annonce : Nottingham Forest ne gagne pas (1N)",
     "incoherent": false,
     "deplacement": {
-     "1": 0.3,
-     "N": 0.73,
-     "2": -1.02
+     "1": 2.02,
+     "N": 0.1,
+     "2": -2.12
     },
     "marge": [
      3.24,
-     2.58
+     2.29
     ]
    },
    "score": null
@@ -246,5 +261,5 @@
    "score": null
   }
  ],
- "maj": "2026-12-27T13:30:57Z"
+ "maj": "2026-12-27T15:45:00Z"
 }
