@@ -1,0 +1,202 @@
+{
+ "date": "2026-12-30",
+ "matchs": [
+  {
+   "id": "59173e89b34c91bdb63264dfe7bc8d44",
+   "competition": "PL",
+   "coup_envoi": "2026-12-30T19:30:00Z",
+   "domicile": "Coventry City",
+   "exterieur": "Brentford",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-30T07:30:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-30T16:30:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-30T18:45:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "614e16c3fea8e90c03ccb61f5f66eea7",
+   "competition": "PL",
+   "coup_envoi": "2026-12-30T19:30:00Z",
+   "domicile": "Crystal Palace",
+   "exterieur": "Bournemouth",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-30T07:30:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-30T16:30:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-30T18:45:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "dd26c58d8d16d61459d2f466db206ed5",
+   "competition": "PL",
+   "coup_envoi": "2026-12-30T19:30:00Z",
+   "domicile": "Fulham",
+   "exterieur": "Arsenal",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-30T07:30:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-30T16:30:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-30T18:45:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "f75d58e41afc77de7f5e1fbf892a579d",
+   "competition": "PL",
+   "coup_envoi": "2026-12-30T19:30:00Z",
+   "domicile": "Manchester United",
+   "exterieur": "Sunderland",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-30T07:30:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-30T16:30:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-30T18:45:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "7173e037440dfe4d2677523af25d7a9c",
+   "competition": "PL",
+   "coup_envoi": "2026-12-30T19:30:00Z",
+   "domicile": "Newcastle United",
+   "exterieur": "Nottingham Forest",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-30T07:30:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-30T16:30:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-30T18:45:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "3a22512dccf13c475e6592e80fc898e3",
+   "competition": "PL",
+   "coup_envoi": "2026-12-30T20:15:00Z",
+   "domicile": "Aston Villa",
+   "exterieur": "Liverpool",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-30T08:15:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-30T17:15:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-30T19:30:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "9c2249676e25040a6e28e430b8067ed3",
+   "competition": "PL",
+   "coup_envoi": "2026-12-30T20:15:00Z",
+   "domicile": "Ipswich Town",
+   "exterieur": "Chelsea",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2026-12-30T08:15:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2026-12-30T17:15:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2026-12-30T19:30:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  }
+ ],
+ "maj": "2026-12-28T12:14:11Z"
+}
