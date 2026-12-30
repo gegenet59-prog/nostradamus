@@ -64,10 +64,14 @@
   },
   "2026-12-30": {
    "lien_jour": "2026-12-30",
-   "lien_heure": 16
+   "lien_heure": 22
   }
  },
  "alertes": [
+  {
+   "quand": "2026-12-30T22:28:13Z",
+   "texte": "API-Football : matchs du 2026-12-30 indisponibles (Your account is suspended, check on https://dashboard.api-football.com.)"
+  },
   {
    "quand": "2026-12-30T16:30:11Z",
    "texte": "API-Football : matchs du 2026-12-30 indisponibles (Your account is suspended, check on https://dashboard.api-football.com.)"
@@ -183,14 +187,10 @@
   {
    "quand": "2026-12-19T18:30:59Z",
    "texte": "API-Football : matchs du 2026-12-19 indisponibles (Your account is suspended, check on https://dashboard.api-football.com.)"
-  },
-  {
-   "quand": "2026-12-19T12:00:58Z",
-   "texte": "API-Football : matchs du 2026-12-19 indisponibles (Your account is suspended, check on https://dashboard.api-football.com.)"
   }
  ],
  "planning_fait_a": "2026-12-30T16:30:11Z",
- "dernier_passage_utile": "2026-12-30T20:16:01Z",
+ "dernier_passage_utile": "2026-12-30T22:28:13Z",
  "reveil": {
   "dernier": "2026-12-30T20:15:00Z",
   "muet": false,
