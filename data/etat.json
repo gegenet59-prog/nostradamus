@@ -1,8 +1,8 @@
 {
  "odds": {
   "mode": "complet",
-  "reste": 99,
-  "maj": "2026-12-29T19:30:03Z",
+  "reste": 97,
+  "maj": "2026-12-30T01:39:55Z",
   "jours": {
    "2026-11-23": 363,
    "2026-11-24": 350,
@@ -40,13 +40,14 @@
    "2026-12-26": 118,
    "2026-12-27": 107,
    "2026-12-28": 105,
-   "2026-12-29": 99
+   "2026-12-29": 99,
+   "2026-12-30": 97
   }
  },
  "foot": {
-  "jour": "2026-12-29",
+  "jour": "2026-12-30",
   "reste": null,
-  "suspendu": "2026-12-29"
+  "suspendu": "2026-12-30"
  },
  "jours_foot": {
   "2026-12-26": {
@@ -60,9 +61,21 @@
   "2026-12-29": {
    "lien_jour": "2026-12-29",
    "lien_heure": 18
+  },
+  "2026-12-30": {
+   "lien_jour": "2026-12-30",
+   "lien_heure": 1
   }
  },
  "alertes": [
+  {
+   "quand": "2026-12-30T01:39:55Z",
+   "texte": "API-Football : compte suspendu — plus aucun score, compo ni absent ne rentrera tant qu'il n'est pas réactivé sur dashboard.api-football.com"
+  },
+  {
+   "quand": "2026-12-30T01:39:55Z",
+   "texte": "API-Football : matchs du 2026-12-30 indisponibles (Your account is suspended, check on https://dashboard.api-football.com.)"
+  },
   {
    "quand": "2026-12-29T18:01:00Z",
    "texte": "API-Football : matchs du 2026-12-29 indisponibles (Your account is suspended, check on https://dashboard.api-football.com.)"
@@ -174,22 +187,16 @@
   {
    "quand": "2026-12-19T00:29:58Z",
    "texte": "API-Football : compte suspendu — plus aucun score, compo ni absent ne rentrera tant qu'il n'est pas réactivé sur dashboard.api-football.com"
-  },
-  {
-   "quand": "2026-12-19T00:29:58Z",
-   "texte": "API-Football : matchs du 2026-12-19 indisponibles (Your account is suspended, check on https://dashboard.api-football.com.)"
-  },
-  {
-   "quand": "2026-12-18T22:33:11Z",
-   "texte": "API-Football : matchs du 2026-12-18 indisponibles (Your account is suspended, check on https://dashboard.api-football.com.)"
   }
  ],
- "planning_fait_a": "2026-12-29T16:30:19Z",
- "dernier_passage_utile": "2026-12-29T20:16:01Z",
+ "planning_fait_a": "2026-12-30T01:39:55Z",
+ "dernier_passage_utile": "2026-12-30T01:39:55Z",
  "reveil": {
   "dernier": "2026-12-29T20:15:00Z",
   "muet": false,
   "verifie_a": "2026-12-29T20:16:01Z"
  },
- "scores_odds": {}
+ "scores_odds": {
+  "PL": "2026-12-30"
+ }
 }
