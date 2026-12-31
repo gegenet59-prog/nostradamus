@@ -1,0 +1,62 @@
+{
+ "date": "2027-01-02",
+ "matchs": [
+  {
+   "id": "463e4b62d1ce56e5db8c960ad4543782",
+   "competition": "PL",
+   "coup_envoi": "2027-01-02T12:30:00Z",
+   "domicile": "Brighton and Hove Albion",
+   "exterieur": "Manchester United",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2027-01-02T00:30:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2027-01-02T09:30:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2027-01-02T11:45:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "ff08e916069f446df13d7d0f27d89022",
+   "competition": "LIGA",
+   "coup_envoi": "2027-01-02T13:00:00Z",
+   "domicile": "Rayo Vallecano",
+   "exterieur": "Atlético Madrid",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2027-01-02T01:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2027-01-02T10:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2027-01-02T12:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  }
+ ],
+ "maj": "2026-12-31T02:58:40Z"
+}
