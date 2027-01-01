@@ -112,7 +112,203 @@
    "feux": null,
    "marche": null,
    "score": null
+  },
+  {
+   "id": "98c1ced08a0ac8a0b3456f9d863eaae4",
+   "competition": "L1",
+   "coup_envoi": "2027-01-03T16:15:00Z",
+   "domicile": "Lille",
+   "exterieur": "Strasbourg",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2027-01-03T04:15:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2027-01-03T13:15:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2027-01-03T15:30:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "21a1e2ea6ee3772f08e760905c541ce9",
+   "competition": "L1",
+   "coup_envoi": "2027-01-03T16:15:00Z",
+   "domicile": "Paris FC",
+   "exterieur": "Le Havre",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2027-01-03T04:15:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2027-01-03T13:15:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2027-01-03T15:30:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "71ae98755d91051c7f0644ef3f811520",
+   "competition": "PL",
+   "coup_envoi": "2027-01-03T16:30:00Z",
+   "domicile": "Manchester City",
+   "exterieur": "Tottenham Hotspur",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2027-01-03T04:30:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2027-01-03T13:30:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2027-01-03T15:45:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "b8be5d6fc3274b3e4ab7f0d8b405a186",
+   "competition": "LIGA",
+   "coup_envoi": "2027-01-03T17:30:00Z",
+   "domicile": "Málaga",
+   "exterieur": "Elche CF",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2027-01-03T05:30:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2027-01-03T14:30:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2027-01-03T16:45:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "b5903f892ee330960d3215c42390d6af",
+   "competition": "LIGA",
+   "coup_envoi": "2027-01-03T17:30:00Z",
+   "domicile": "Real Racing Club de Santander",
+   "exterieur": "Athletic Bilbao",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2027-01-03T05:30:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2027-01-03T14:30:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2027-01-03T16:45:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "38cfbed2cdabbe641819359c89c516a3",
+   "competition": "L1",
+   "coup_envoi": "2027-01-03T19:45:00Z",
+   "domicile": "RC Lens",
+   "exterieur": "Paris Saint Germain",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2027-01-03T07:45:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2027-01-03T16:45:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2027-01-03T19:00:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "6c6e37e9f543534624f7d133c221021f",
+   "competition": "LIGA",
+   "coup_envoi": "2027-01-03T20:00:00Z",
+   "domicile": "Celta Vigo",
+   "exterieur": "Deportivo La Coruña",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2027-01-03T08:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2027-01-03T17:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2027-01-03T19:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
   }
  ],
- "maj": "2027-01-01T03:59:12Z"
+ "maj": "2027-01-01T12:35:22Z"
 }

@@ -66,10 +66,14 @@
   },
   "2027-01-01": {
    "lien_jour": "2027-01-01",
-   "lien_heure": 3
+   "lien_heure": 12
   }
  },
  "alertes": [
+  {
+   "quand": "2027-01-01T12:35:22Z",
+   "texte": "API-Football : matchs du 2027-01-01 indisponibles (Your account is suspended, check on https://dashboard.api-football.com.)"
+  },
   {
    "quand": "2027-01-01T08:00:55Z",
    "texte": "Crédits en baisse : les relevés H-3 sont sacrifiés"
@@ -185,14 +189,10 @@
   {
    "quand": "2026-12-20T12:00:59Z",
    "texte": "API-Football : matchs du 2026-12-20 indisponibles (Your account is suspended, check on https://dashboard.api-football.com.)"
-  },
-  {
-   "quand": "2026-12-20T06:29:59Z",
-   "texte": "API-Football : matchs du 2026-12-20 indisponibles (Your account is suspended, check on https://dashboard.api-football.com.)"
   }
  ],
- "planning_fait_a": "2027-01-01T03:59:12Z",
- "dernier_passage_utile": "2027-01-01T08:00:55Z",
+ "planning_fait_a": "2027-01-01T12:35:22Z",
+ "dernier_passage_utile": "2027-01-01T12:35:22Z",
  "reveil": {
   "dernier": "2027-01-01T08:00:00Z",
   "muet": false,
