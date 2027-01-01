@@ -1,8 +1,8 @@
 {
  "odds": {
-  "mode": "complet",
-  "reste": 89,
-  "maj": "2026-12-31T02:58:40Z",
+  "mode": "sans_H3",
+  "reste": 499,
+  "maj": "2027-01-01T08:00:55Z",
   "jours": {
    "2026-11-23": 363,
    "2026-11-24": 350,
@@ -43,7 +43,7 @@
    "2026-12-29": 99,
    "2026-12-30": 91,
    "2026-12-31": 89,
-   "2027-01-01": 89
+   "2027-01-01": 499
   }
  },
  "foot": {
@@ -70,6 +70,10 @@
   }
  },
  "alertes": [
+  {
+   "quand": "2027-01-01T08:00:55Z",
+   "texte": "Crédits en baisse : les relevés H-3 sont sacrifiés"
+  },
   {
    "quand": "2027-01-01T03:59:12Z",
    "texte": "API-Football : compte suspendu — plus aucun score, compo ni absent ne rentrera tant qu'il n'est pas réactivé sur dashboard.api-football.com"
@@ -185,18 +189,14 @@
   {
    "quand": "2026-12-20T06:29:59Z",
    "texte": "API-Football : matchs du 2026-12-20 indisponibles (Your account is suspended, check on https://dashboard.api-football.com.)"
-  },
-  {
-   "quand": "2026-12-20T00:59:59Z",
-   "texte": "API-Football : compte suspendu — plus aucun score, compo ni absent ne rentrera tant qu'il n'est pas réactivé sur dashboard.api-football.com"
   }
  ],
  "planning_fait_a": "2027-01-01T03:59:12Z",
- "dernier_passage_utile": "2027-01-01T07:59:54Z",
+ "dernier_passage_utile": "2027-01-01T08:00:55Z",
  "reveil": {
-  "dernier": "2027-01-01T07:45:00Z",
+  "dernier": "2027-01-01T08:00:00Z",
   "muet": false,
-  "verifie_a": "2027-01-01T07:59:54Z"
+  "verifie_a": "2027-01-01T08:00:55Z"
  },
  "scores_odds": {}
 }
