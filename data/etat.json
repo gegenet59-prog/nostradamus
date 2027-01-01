@@ -192,11 +192,11 @@
   }
  ],
  "planning_fait_a": "2027-01-01T03:59:12Z",
- "dernier_passage_utile": "2027-01-01T03:59:12Z",
+ "dernier_passage_utile": "2027-01-01T07:59:54Z",
  "reveil": {
-  "dernier": "2026-12-30T20:15:00Z",
+  "dernier": "2027-01-01T07:45:00Z",
   "muet": false,
-  "verifie_a": "2026-12-30T20:16:01Z"
+  "verifie_a": "2027-01-01T07:59:54Z"
  },
  "scores_odds": {}
 }
