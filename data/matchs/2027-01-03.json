@@ -1,0 +1,118 @@
+{
+ "date": "2027-01-03",
+ "matchs": [
+  {
+   "id": "53155e04237a95a51fdf43b877839d10",
+   "competition": "LIGA",
+   "coup_envoi": "2027-01-03T13:00:00Z",
+   "domicile": "Villarreal",
+   "exterieur": "Sevilla",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2027-01-03T01:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2027-01-03T10:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2027-01-03T12:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "16d4202a7f755779fa815ff5d73699b1",
+   "competition": "L1",
+   "coup_envoi": "2027-01-03T14:00:00Z",
+   "domicile": "Le Mans FC",
+   "exterieur": "Lyon",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2027-01-03T02:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2027-01-03T11:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2027-01-03T13:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "6776264263d5e568f589adf3611aea7b",
+   "competition": "PL",
+   "coup_envoi": "2027-01-03T14:00:00Z",
+   "domicile": "Chelsea",
+   "exterieur": "Newcastle United",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2027-01-03T02:00:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2027-01-03T11:00:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2027-01-03T13:15:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  },
+  {
+   "id": "fc024ad509a94c943ee4a8f95afbd47a",
+   "competition": "LIGA",
+   "coup_envoi": "2027-01-03T15:15:00Z",
+   "domicile": "Real Madrid",
+   "exterieur": "Getafe",
+   "foot": null,
+   "releves": {
+    "H12": {
+     "prevu": "2027-01-03T03:15:00Z",
+     "etat": "attente"
+    },
+    "H3": {
+     "prevu": "2027-01-03T12:15:00Z",
+     "etat": "attente"
+    },
+    "H45": {
+     "prevu": "2027-01-03T14:30:00Z",
+     "etat": "attente"
+    }
+   },
+   "compos": null,
+   "compos_essais": [],
+   "absents": null,
+   "feux": null,
+   "marche": null,
+   "score": null
+  }
+ ],
+ "maj": "2027-01-01T03:59:12Z"
+}
