@@ -45,7 +45,20 @@
     },
     "H45": {
      "prevu": "2027-01-02T11:45:00Z",
-     "etat": "attente"
+     "etat": "fait",
+     "fait_a": "2027-01-02T11:45:54Z",
+     "retard_min": 1,
+     "pinnacle": {
+      "1": 1.72,
+      "N": 4.31,
+      "2": 4.58
+     },
+     "winamax": {
+      "1": 1.66,
+      "N": 4.1,
+      "2": 4.0
+     },
+     "maj_pinnacle": "2027-01-02T11:45:39Z"
     }
    },
    "compos": null,
@@ -54,45 +67,47 @@
    "feux": {
     "issues": {
      "1": {
-      "feu": "orange",
-      "fleche": "hausse",
-      "pct": 2.8,
-      "ampleur": 3.0,
+      "feu": "rouge",
+      "fleche": "baisse",
+      "pct": -3.4,
+      "ampleur": 3.9,
       "raisons": [
-       "petite cote : mouvement plus fort qu'il n'y paraît"
+       "plus de 4 % entre H-3 et H-45"
       ]
      },
      "N": {
       "feu": "vert",
-      "fleche": "baisse",
-      "pct": -1.9,
-      "ampleur": 1.2,
+      "fleche": "hausse",
+      "pct": 1.7,
+      "ampleur": 1.1,
       "raisons": []
      },
      "2": {
-      "feu": "orange",
-      "fleche": "baisse",
-      "pct": -3.1,
-      "ampleur": 2.0,
-      "raisons": []
+      "feu": "rouge",
+      "fleche": "hausse",
+      "pct": 7.8,
+      "ampleur": 4.9,
+      "raisons": [
+       "plus de 4 % entre H-3 et H-45"
+      ]
      }
     },
-    "base": "H12-H3",
-    "provisoire": true,
+    "base": "H12-H45",
+    "provisoire": false,
     "partielle": false
    },
    "marche": {
-    "pari": "N2",
-    "phrase": "Le marché annonce : Brighton and Hove Albion ne gagne pas (N2)",
+    "pari": "1N",
+    "phrase": "Le marché annonce : Manchester United ne gagne pas (1N)",
     "incoherent": false,
     "deplacement": {
-     "1": -1.31,
-     "N": 0.52,
-     "2": 0.8
+     "1": 1.96,
+     "N": -0.35,
+     "2": -1.62
     },
     "marge": [
      3.29,
-     2.96
+     3.18
     ]
    },
    "score": null
@@ -762,5 +777,5 @@
    "score": null
   }
  ],
- "maj": "2027-01-02T10:01:55Z"
+ "maj": "2027-01-02T11:45:54Z"
 }
