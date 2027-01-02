@@ -1,8 +1,8 @@
 {
  "odds": {
   "mode": "complet",
-  "reste": 481,
-  "maj": "2027-01-02T12:15:56Z",
+  "reste": 480,
+  "maj": "2027-01-02T13:00:55Z",
   "jours": {
    "2026-11-23": 363,
    "2026-11-24": 350,
@@ -44,7 +44,7 @@
    "2026-12-30": 91,
    "2026-12-31": 89,
    "2027-01-01": 497,
-   "2027-01-02": 481
+   "2027-01-02": 480
   }
  },
  "foot": {
@@ -67,10 +67,14 @@
   },
   "2027-01-02": {
    "lien_jour": "2027-01-02",
-   "lien_heure": 7
+   "lien_heure": 13
   }
  },
  "alertes": [
+  {
+   "quand": "2027-01-02T13:00:55Z",
+   "texte": "API-Football : matchs du 2027-01-02 indisponibles (Your account is suspended, check on https://dashboard.api-football.com.)"
+  },
   {
    "quand": "2027-01-02T07:59:54Z",
    "texte": "API-Football : matchs du 2027-01-02 indisponibles (Your account is suspended, check on https://dashboard.api-football.com.)"
@@ -186,18 +190,14 @@
   {
    "quand": "2026-12-21T17:00:00Z",
    "texte": "API-Football : matchs du 2026-12-21 indisponibles (Your account is suspended, check on https://dashboard.api-football.com.)"
-  },
-  {
-   "quand": "2026-12-21T07:23:45Z",
-   "texte": "API-Football : matchs du 2026-12-21 indisponibles (Your account is suspended, check on https://dashboard.api-football.com.)"
   }
  ],
  "planning_fait_a": "2027-01-02T07:59:54Z",
- "dernier_passage_utile": "2027-01-02T12:45:54Z",
+ "dernier_passage_utile": "2027-01-02T13:00:55Z",
  "reveil": {
-  "dernier": "2027-01-02T12:45:00Z",
+  "dernier": "2027-01-02T13:00:00Z",
   "muet": false,
-  "verifie_a": "2027-01-02T12:45:54Z"
+  "verifie_a": "2027-01-02T13:00:55Z"
  },
  "scores_odds": {
   "PL": "2027-01-02"
