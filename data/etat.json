@@ -192,12 +192,12 @@
    "texte": "API-Football : compte suspendu — plus aucun score, compo ni absent ne rentrera tant qu'il n'est pas réactivé sur dashboard.api-football.com"
   }
  ],
- "planning_fait_a": "2027-01-01T18:35:54Z",
- "dernier_passage_utile": "2027-01-02T00:30:55Z",
+ "planning_fait_a": "2027-01-02T00:59:55Z",
+ "dernier_passage_utile": "2027-01-02T00:59:55Z",
  "reveil": {
-  "dernier": "2027-01-02T00:30:00Z",
+  "dernier": "2027-01-02T00:45:00Z",
   "muet": false,
-  "verifie_a": "2027-01-02T00:30:55Z"
+  "verifie_a": "2027-01-02T00:59:55Z"
  },
  "scores_odds": {
   "PL": "2027-01-02"
