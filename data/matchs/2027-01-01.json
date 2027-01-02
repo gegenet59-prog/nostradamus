@@ -106,8 +106,13 @@
      2.88
     ]
    },
-   "score": null
+   "score": {
+    "domicile": 3,
+    "exterieur": 1,
+    "issue": "1",
+    "statut": "FT"
+   }
   }
  ],
- "maj": "2027-01-01T19:15:55Z"
+ "maj": "2027-01-02T00:29:55Z"
 }
